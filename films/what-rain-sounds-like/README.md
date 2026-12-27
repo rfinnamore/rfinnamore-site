@@ -1,0 +1,10 @@
+# What Rain Sounds Like
+
+A 60 second pixel art Short, drawn in code. `DECISIONS.md` holds the look and the rules.
+
+The engine is [pixelcore](https://github.com/xikhar/pixelcore) (MIT, commit `d136d71`) and is not committed. To restore it, copy
+`skills/pixelcore/assets/engine` from that repository to `engine/` here. Shot planning follows
+[DirectorSKILL](https://github.com/wuwangzhang1216/DirectorSKILL).
+
+- `art/` characters and text, `dirs/` one file per art direction, `concepts/` delivered pictures
+- `index.html?dir=a|b|c` shows a direction; `&safe=1` marks the Shorts interface, `&text=0` hides the subtitle, `&raw=1` skips the palette
