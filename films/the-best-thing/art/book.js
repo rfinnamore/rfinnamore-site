@@ -1,0 +1,30 @@
+// The book of everything someone did. Hangs before the angel, tilted to whoever asked.
+import { clamp, lerp, hash, smooth } from '../../what-rain-sounds-like/art/canvas.js'; import { add, norm, cross } from '../../what-rain-sounds-like/art/stage.js';
+const PAGE = { ramp: [0x5a3470, 0x9c5a68, 0xd8986c, 0xf4cc94, 0xffe8c0, 0xfff8e4], amb: 0.42, day: 0.3, lamp: 0.55, keep: true }, COVER = { ramp: [0x140f3a, 0x201a5c, 0x342a84, 0x5a44a0, 0x9068b0, 0xe0a080], amb: 0.2, day: 0.4, lamp: 0.8, keep: true };
+const INKS = { d: 0x4e2478, m: 0x9c5a78, r: 0xf04c3c, y: 0xe8a030, b: 0x3f7cd8, g: 0x3a8650, w: 0xfff8e4 };
+/** handwriting: short strokes in lines. u, v 0..1 */
+const words = (seed, from = 0.1, to = 0.9) => (u, v) => { const r = Math.floor((v - from) / 0.062), y = (v - from) / 0.062 - r; if (v < from || v > to || u < 0.1 || u > 0.9 || y < 0.25 || y > 0.62) return null; const end = hash(r, seed) * 0.35 + 0.6; if (u > (r % 5 === 4 ? end : 0.92)) return null; const c = Math.floor(u * 26); return hash(c, r, seed) > 0.2 ? INKS.m : null; };
+const box = (u, v, x, y, w, h) => u > x && u < x + w && v > y && v < y + h;
+export const PICTURES = {
+  words1: words(1), words2: words(2),
+  house: (u, v) => { if (v < 0.78 && v > 0.12) { const w = Math.abs(u - 0.5); if (v < 0.36 && v > 0.14 && w < (v - 0.14) * 1.55) return v > 0.33 || w > (v - 0.14) * 1.55 - 0.05 ? INKS.d : INKS.r; if (box(u, v, 0.68, 0.16, 0.07, 0.14)) return INKS.d; if (box(u, v, 0.22, 0.36, 0.56, 0.34)) { if (!box(u, v, 0.25, 0.36, 0.5, 0.32)) return INKS.d; if (box(u, v, 0.44, 0.5, 0.13, 0.18)) return INKS.b; for (const x of [0.29, 0.62]) if (box(u, v, x, 0.43, 0.1, 0.09)) return INKS.y; return null; } if (v > 0.7 && v < 0.72 && w < 0.4) return INKS.g; } return words(3, 0.8, 0.94)(u, v); },
+  light: (u, v) => { if (v < 0.72) { if (box(u, v, 0.36, 0.08, 0.28, 0.46)) { for (const [i, c] of [INKS.r, INKS.m, INKS.m].entries()) { const d = Math.hypot(u - 0.5, (v - 0.16 - i * 0.145) * 1.25); if (d < 0.078) return i === 0 && d < 0.03 ? INKS.w : c; } return INKS.d; } if (box(u, v, 0.47, 0.54, 0.06, 0.16)) return INKS.d; if (v > 0.69 && u > 0.12 && u < 0.88) return INKS.d; const X = 0.76, w = Math.abs(u - X); if (v > 0.62 && v < 0.67 && w < 0.12) return INKS.b; if (v > 0.575 && v <= 0.62 && w < 0.07) return INKS.b; if (Math.min(Math.hypot(u - X + 0.06, v - 0.675), Math.hypot(u - X - 0.06, v - 0.675)) < 0.022) return INKS.d; return null; } return words(5, 0.77, 0.94)(u, v); } };
+/** the cover: a gold line, and an eye. The strip hands over u from the spine, v from the top */
+const COVERPIC = (u, v) => { const e = Math.min(1 - u, u, v, 1 - v), x = (u - 0.52) / 0.3, y = (v - 0.5) / 0.13, a = Math.abs(y) - (1 - x * x); if (e > 0.05 && e < 0.075) return 0xe8a030; if (Math.abs(x) < 1 && a < 0) { const d = Math.hypot(x * 0.3, y * 0.13 * 1.3); return d < 0.035 ? 0x140f3a : d < 0.085 ? 0xf0924e : a > -0.3 ? 0xe8a030 : 0xffe8c0; } return null; };
+/** o: { at: middle of the spine, w: a page's width, h, tilt, close 0..1, left, right: pictures, turn: [0..1 …] pages in the air, yaw } */
+export function book(S, o) {
+  const { at, w = 7.4, h = 9.6, tilt = 0.62, open = 1, turn = [] } = o, cy = Math.cos(o.yaw ?? 0), sy = Math.sin(o.yaw ?? 0), rot = ([x, y, z]) => [x * cy + z * sy, y, -x * sy + z * cy], X = rot([1, 0, 0]), V = rot([0, Math.sin(tilt), Math.cos(tilt)]), N = rot([0, Math.cos(tilt), -Math.sin(tilt)]), T = 1.15;
+  // a leaf swung to angle a about the spine: 0 lies right, π lies left; u along it, lifted near the spine
+  const P = (a, u, v, up = 0, bend = 0) => { const b = a + bend * u * u, x = Math.cos(b) * u * w, n = Math.sin(b) * u * w + up; return [0, 1, 2].map((i) => at[i] + X[i] * x + N[i] * n + V[i] * (v - 0.5) * h); };
+  const lift = 2.6 * T * (o.close ?? 0), swell = (u) => 0.55 * Math.sin(Math.min(1, u * 1.25) * Math.PI) * (1 - u * 0.5), n = 12;
+  const strip = (f, m, pic, side) => { for (let i = 0; i < n; i++) { const a = f(i / n, 0), b = f((i + 1) / n, 0), c = f((i + 1) / n, 1), d = f(i / n, 1), nn = norm(cross([b[0] - a[0], b[1] - a[1], b[2] - a[2]], [d[0] - a[0], d[1] - a[1], d[2] - a[2]])), NN = nn[0] * N[0] + nn[1] * N[1] + nn[2] * N[2] < 0 ? nn.map((q) => -q) : nn;
+      const E = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], el = E[0] ** 2 + E[1] ** 2 + E[2] ** 2; S.quad(a, b, c, d, { ...m, tex: (x, y, z) => { const q = [x - a[0], y - a[1], z - a[2]], u = (i + clamp((q[0] * E[0] + q[1] * E[1] + q[2] * E[2]) / el, 0, 1)) / n, v = 1 - (q[0] * V[0] + q[1] * V[1] + q[2] * V[2]) / h, k = pic?.(side < 0 ? 1 - u : u, v); if (k != null) return { c: k }; const e = Math.min(1 - u, v, 1 - v); return (u < 0.07 ? -1.4 : u < 0.14 ? -0.6 : 0) + (pic && e > 0.035 && e < 0.045 ? -0.8 : 0); } }, NN); } };
+  const close = o.close ?? 0, L = Math.PI * (1 - close), R = 0;   // the left half comes over and down onto the right
+  for (const [a, s, pic] of [[R, 1, o.right], [L, -1, o.left]]) {
+    const cov = (u, v) => add(P(a, u * 1.05, 0.5 + (v - 0.5) * 1.06, 0), N, s < 0 ? lift : 0); strip(cov, COVER, s < 0 ? COVERPIC : null, 1);
+    const off = (f) => (u, v) => add(add(P(a, u, v), N, s < 0 ? lift : 0), norm([0, 1, 2].map((i) => N[i] * Math.cos(a) * s + X[i] * Math.sin(a) * -s)), f(u)); strip(off((u) => T * open + 0.14 + swell(u) * open), PAGE, pic ?? words(s + 4), s);
+    const top = off((u) => T * open + 0.14 + swell(u) * open), low = off(() => 0.1); const EDGE = { ...PAGE, tex: (x, y, z) => (Math.floor(((x - at[0]) * N[0] + (y - at[1]) * N[1] + (z - at[2]) * N[2]) * 5.5) % 2 ? -1.1 : -0.3) };
+    S.quad(top(1, 0), top(1, 1), low(1, 1), low(1, 0), EDGE); for (let i = 0; i < n; i++) S.quad(top(i / n, 0), top((i + 1) / n, 0), low((i + 1) / n, 0), low(i / n, 0), EDGE); }
+  for (const [i, q] of turn.entries()) { const a = lerp(0.12, Math.PI - 0.12, smooth(q)); strip((u, v) => P(a, u * 0.98, v, T + 0.2, Math.sin(q * Math.PI) * -0.7), PAGE, words(i + 7), Math.cos(a) > 0 ? 1 : -1); }
+  const [x, y, Z, k] = S.project(add(at, N, 1.5)); if (o.glow !== 0) S.glow(x, y, k * w * 1.25, 0xffc878, 0.28 * (o.glow ?? 1) * open, { squash: 0.7, steps: 8 });
+}
