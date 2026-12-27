@@ -4,7 +4,7 @@ import { createApp, setFrame, setStyle, withUrlEnv, bakeScene, registerPalette, 
 const Q = new URLSearchParams(globalThis.location?.search ?? ''), dir = Q.get('dir') ?? 'a', W = 270, H = 480;
 setFrame(W, H); setStyle({ seed: 7 });
 const D = await import(`./dirs/${dir}.js`).then((m) => m.create({ W, H, Q }));
-let env = D.env; const FIT = Q.get('raw') === '1' ? null : await import(`./dirs/palette_${dir}.js`).then((m) => m.PALETTE).catch(() => null);   // tone.mjs fit --params "dir=a&raw=1"
+let env = D.env; const FIT = Q.get('raw') === '1' || D.palette === false ? null : await import(`./dirs/palette_${dir}.js`).then((m) => m.PALETTE).catch(() => null);   // tone.mjs fit --params "dir=a&raw=1"
 if (FIT) { registerPalette('look', FIT); env = { ...env, palette: 'look', grade: { ...env.grade, dither: 0.05, ditherFar: 0.05 } }; }
 const ENV = withUrlEnv(env), TEXT = Q.get('text') !== '0', SAFE = Q.get('safe') === '1';
 /** @param {any} app */

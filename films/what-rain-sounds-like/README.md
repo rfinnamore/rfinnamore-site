@@ -8,3 +8,6 @@ The engine is [pixelcore](https://github.com/xikhar/pixelcore) (MIT, commit `d13
 
 - `art/` characters and text, `dirs/` one file per art direction, `concepts/` delivered pictures
 - `index.html?dir=a|b|c` shows a direction; `&safe=1` marks the Shorts interface, `&text=0` hides the subtitle, `&raw=1` skips the palette
+
+## Round 2 (the 3D world)
+`?dir=world&shot=open|wide|hum|made|dims|rain|ghost|angel|angel_eye&u=0..1` draws one frame of a shot, `u` along its camera move. `tools/shot.sh <shot> [u] [scale]` for a quick look, `tools/all.sh out.png` for all of them.

@@ -26,3 +26,14 @@ Status: Phase 1, round 1. Three art directions rendered, waiting for a pick. Not
 Clouds `paintLobes heaped()`, `mottled()`; sky `skyGradient`, `starField`; planes `layerStack`; palettes `tone.mjs fit`.
 By hand (no kit has them): the eye, the feather-by-feather wings, the ghost, the gates, the manuscript ornament.
 Not used: pixelcore's timed look rounds (`round.mjs`). Frames were judged by eye at 1x, 3x and phone size instead.
+
+## Round 2: B, as a paradise, in 3D
+The user picked B and asked for "more paradise" (trees, waterfalls, gold clouds), more 3D throughout, and camera pans.
+- **A real 3D space** replaces the flat layers (`art/stage.js`: one z-buffer, light computed per px and snapped to a material's ramp, drawn at 270 x 480). One world for every shot (`art/world.js`); a shot is a camera move (`art/shots.js`, `u` 0..1).
+- **The angel is still the lamp:** trees, grass and clouds take its light, so when its glow dims, heaven dims.
+- **Nothing falls in heaven:** petals hang in the air. The falls are light, not water. Rain is the first thing that truly comes down.
+- **The hum** is one straight line of light that leaves the frame. It breaks into the first drops.
+- **Blue** stays the ghost's: still water mirrors gold and rose; rain is the only other blue.
+- Ghost: larger head, slimmer body than round 1, turns through a full circle (`art/spirit.js`). Angel: same eye and feathers, joints now have depth (`art/angel.js`).
+- No fitted palette for the world: the snap cut the soft glow into hard discs. The layer's `finish` is off: the engine's join pass erases 1 px streaks.
+- Pictures: `concepts/round2/`. Waiting for approval; nothing is animated.

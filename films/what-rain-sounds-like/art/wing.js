@@ -8,7 +8,7 @@ export function feather(C, bx, by, ang, len, wid, o) {
   const x0 = Math.floor(Math.min(bx, bx + ca * len) - wid - Math.abs(bend)), x1 = Math.ceil(Math.max(bx, bx + ca * len) + wid + Math.abs(bend));
   const y0 = Math.floor(Math.min(by, by + sa * len) - wid - Math.abs(bend)), y1 = Math.ceil(Math.max(by, by + sa * len) + wid + Math.abs(bend));
   if (R < 2) return;
-  for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) {
+  for (let y = Math.max(0, y0); y <= Math.min(C.h - 1, y1); y++) for (let x = Math.max(0, x0); x <= Math.min(C.w - 1, x1); x++) {
     const dx = x + 0.5 - bx, dy = y + 0.5 - by, u = (dx * ca + dy * sa) / len; if (u < 0 || u > 1) continue;
     const v = (-dx * sa + dy * ca) * s - bend * s * u * u;
     const tip = o.point ?? 0.7, hw = (wid / 2) * Math.min(1, 0.55 + u * 2.4) * (u < tip ? 1 : Math.sqrt(Math.max(0, 1 - ((u - tip) / (1 - tip)) ** 2)));
@@ -17,6 +17,7 @@ export function feather(C, bx, by, ang, len, wid, o) {
     if (v > hw - 1.15) t -= o.gap ?? 2;                                   // the line where the next one lies over it
     else if (v < -hw + 1.1) t += o.lead ?? 1;                             // its lit leading edge
     else if (Math.abs(v + 0.2) < 0.5 && u > 0.2 && u < 0.9 && wid > 5) t += o.shaft ?? 0.6;
+    if (wid > 17 && Math.abs(v) > 1.5) { const b = Math.floor((u * len - Math.abs(v) * 1.1) / 3), h = Math.abs(Math.sin(b * 12.9898 + (v > 0 ? 4 : 0)) * 43758.5) % 1; t += h > 0.72 ? 0.7 : h < 0.2 ? -0.7 : 0; if (u > 0.3 && Math.abs(v) > hw - 5 && h > 0.93) continue; }   // barbs, once one is close enough to see them
     if (u < (o.root ?? 0.25)) t -= 1;
     if (o.tipTone && u > (o.tipFrom ?? 0.8)) t += o.tipTone;
     t += o.light ? o.light(x, y) : 0;

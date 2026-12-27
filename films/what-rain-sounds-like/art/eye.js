@@ -7,17 +7,17 @@ export function eye(C, o) {
   const arc = (x) => { const t = Math.abs(x + 0.5 - cx) / w; return t >= 1 ? 0 : Math.pow(1 - t * t, o.pow ?? 0.85); };
   const y0 = cy + 0.12 * h, topO = (x) => y0 - 1.12 * h * arc(x), botO = (x) => y0 + 0.8 * h * arc(x), seam = (x) => y0 + 0.52 * h * arc(x);
   const ease = (a, b) => a + (b - a) * open, top = (x) => ease(seam(x), topO(x)), bot = (x) => ease(seam(x), botO(x));
-  for (let x = Math.floor(cx - w - thick - 2); x <= cx + w + thick + 2; x++) {
+  for (let x = Math.max(0, Math.floor(cx - w - thick - 2)); x <= Math.min(C.w - 1, cx + w + thick + 2); x++) {
     const A = arc(x), T = Math.round(top(x)), B = Math.round(bot(x)), T0 = Math.round(topO(x)), B0 = Math.round(botO(x)), inside = Math.abs(x + 0.5 - cx) < w;
     if (!inside) continue;
-    for (let y = T; y <= B; y++) {
+    for (let y = Math.max(0, T); y <= Math.min(C.h - 1, B); y++) {
       const ix = x + 0.5 - lx, iy = y + 0.5 - ly, d = Math.hypot(ix, iy); let c;
-      const shade = (y - T < 2 ? 2 : y - T < 5 ? 1 : 0) + (Math.hypot((x + 0.5 - cx) / w, (y + 0.5 - cy) / (h * 1.25)) > 0.78 ? 1 : 0);
+      const shade = (y - T < h * 0.07 + 1 ? 2 : y - T < h * 0.17 + 1.5 ? 1 : 0) + (Math.hypot((x + 0.5 - cx) / w, (y + 0.5 - cy) / (h * 1.25)) > 0.78 ? 1 : 0);
       if (d < pr) {                                                           // the pupil holds a small reflection of who it looks at
         c = INK; if (o.reflect != null && d < pr - 1.2 && iy > pr * 0.15 && Math.abs(ix) < pr * 0.42) c = o.reflect[iy > pr * 0.5 ? 0 : 1];
       } else if (d < R) {
         const a = Math.atan2(iy, ix), k = Math.floor(((a / Math.PI + 1) / 2) * n), q = (d - pr) / (R - pr); let t = (IRIS.length - 1) * (0.42 + 0.3 * (iy / R));
-        t += hash(k, 7) * 2.2 - 0.8 + (q < 0.22 ? 1.3 : 0) - (q > 0.82 ? 2.6 : 0); if (q > 0.45 && q < 0.56) t -= 0.8;
+        t += hash(k, 7) * 2.2 - 0.8 + (q < 0.22 ? 1.3 : 0) - (q > 0.82 ? 2.6 : 0); if (q > 0.45 && q < 0.56) t -= 0.8; if (R > 34) { const f = hash(Math.floor(((a / Math.PI + 1) / 2) * n * 3.7), Math.floor(q * 5), 3); t += f > 0.7 ? 1 : f < 0.25 ? -1 : 0; if (q < 0.34 + 0.12 * hash(k, 9)) t += 1.2; }
         c = step(IRIS, (t - shade * 0.7) * (0.35 + 0.65 * g));
       } else c = step(WHITE, (WHITE.length - 1 - shade * 1.1 - (d < R + 1.4 ? 1 : 0)) * (0.45 + 0.55 * g));
       C.emis = d < R && d >= pr ? Math.round(o.emis ?? 0) : 0; C.put(x, y, c); C.emis = 0;
@@ -36,4 +36,5 @@ export function eye(C, o) {
     for (let k = 1; k <= Math.max(1, tk - 1); k++) C.put(x, B0 + k, step(LID, LID.length - 2 - k));
   }
   for (const s of [-1, 1]) { const y = Math.round(y0); for (let k = 0; k < (o.corner ?? 5); k++) { C.put(Math.round(cx + s * (w + k)) - (s < 0 ? 0 : 1), y + (k > 2 ? 1 : 0), step(LID, LID.length - 2 - (k >> 1))); if (k < 2) C.put(Math.round(cx + s * (w + k)) - (s < 0 ? 0 : 1), y + 1, LID[1]); } }
+  if (o.inPupil && open > 0.3) o.inPupil(C, lx, ly, pr, (x) => top(x));
 }
