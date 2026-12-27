@@ -14,3 +14,6 @@ The engine is [pixelcore](https://github.com/xikhar/pixelcore) (MIT, commit `d13
 
 ## The film
 `node film/render.mjs --out out/silent.mp4` (no browser, ~2 min on 4 cores), then `film/master.sh out/what-rain-sounds-like.mp4` for sound. `--stills 3,12.5,40 --cols 3 --out x.png` for frames, `film/levels.py` for the mix, `film/flicker.mjs` for frame-to-frame steadiness.
+
+## Spoken dialogue
+`node film/voices.mjs --list` prints every line with its id and speaker. Put one recording per id in `film/voices/raw/` (`reborn.mp3`, `stay.wav`, ...; `chuckle` too), run `node film/voices.mjs`, then render and master as above. The film's timing, subtitles, mouth and wings follow the recordings; the blips drop out for any line that has a voice. `BLIPS=1` ignores the recordings.

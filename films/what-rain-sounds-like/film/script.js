@@ -1,5 +1,8 @@
 // The words and their times. Picture and sound both read this, so a blip, a mouth and a letter are the same moment.
-const CPS = 27;
+import { existsSync, readFileSync } from 'node:fs';
+const CPS = 27, VF = new URL('./voices/index.json', import.meta.url);
+/** recorded lines, by id: { len, env: loudness 0..1 at 30 a second }. None: the film speaks in blips */
+export const VOICES = !process.env.BLIPS && existsSync(VF) ? JSON.parse(readFileSync(VF, 'utf8')) : {};
 /** [id, who, lines, hold after the last letter, { pre: rest before it }] or [id, seconds] for a beat without words */
 const SCRIPT = [
   ['shut', 0.45], ['snap', 0.5],
@@ -20,12 +23,13 @@ const SCRIPT = [
   ['really', 'ghost', ['Really? I loved rain!'], 0.6], ['hated', 'ghost', ['Everyone hated', 'when it rained,'], 1.15], ['smell', 'ghost', ['but the smell when it', 'rains in the summer...'], 1.5], ['black', 2.0] ];
 export const T = {}, LINES = []; let now = 0;
 for (const [id, who, lines, hold, o = {}] of SCRIPT) {
-  if (typeof who === 'number') { T[id] = { a: now, b: (now += who) }; continue; }
+  if (typeof who === 'number') { T[id] = { a: now, b: (now += Math.max(who, VOICES[id] ? VOICES[id].len + 0.15 : 0)) }; continue; }
   const a = now + 0.08; let t = a; const at = [], blips = [], text = lines.join('\n'), step = (o.slow ?? 1) / CPS; let k = 0;
   for (let i = 0; i < text.length; i++) { const c = text[i], next = text[i + 1]; if (c === '\n') { t += step * 0.5; continue; } at.push(t); if (/[A-Za-z']/.test(c)) { if (k++ % 2 === 0) blips.push(t); } else if (c === ' ') k = 0; t += step; if (c === '.' && next === '.') t += 0.07; else if (/[.?!;]/.test(c) && next) t += 0.2; else if (c === ',' && next) t += 0.13; }
-  T[id] = { a, typed: t, b: (now = t + hold) }; LINES.push({ id, who, lines, at, blips, a, b: now, typed: t });
+  const V = VOICES[id]; if (V) { const k = (V.len * 0.96) / (t - a), fit = (x) => a + (x - a) * k; at.forEach((x, i) => (at[i] = fit(x))); blips.forEach((x, i) => (blips[i] = fit(x))); t = a + V.len; }   // the words keep pace with the voice
+  T[id] = { a, typed: t, b: (now = t + (V ? Math.max(0.35, hold * 0.6) : hold)) }; LINES.push({ id, who, lines, at, blips, a, b: now, typed: t });
 }
 export const END = now, NOTE = { on: T.hum.a, off: T.hated.typed + 0.25 }, BLINK = T.blink.a + 0.75;
 export const lineAt = (t) => LINES.find((l) => t >= l.a && t < l.b);
 /** how the mouth, or the glow, stands on a letter: { n: which blip, k: 1 → 0 since it } or null */
-export function voice(who, t) { const l = lineAt(t); if (!l || l.who !== who) return null; let n = -1; while (n + 1 < l.blips.length && l.blips[n + 1] <= t) n++; if (n < 0) return null; const d = t - l.blips[n]; return { n, k: Math.max(0, 1 - d / 0.13), talking: d < 0.13 }; }
+export function voice(who, t) { const l = lineAt(t); if (!l || l.who !== who) return null; const V = VOICES[l.id]; if (V) { const e = V.env[Math.floor((t - l.a) * 30)] ?? 0; return { n: Math.floor((t - l.a) * 9), k: e, talking: e > 0.16 }; } let n = -1; while (n + 1 < l.blips.length && l.blips[n + 1] <= t) n++; if (n < 0) return null; const d = t - l.blips[n]; return { n, k: Math.max(0, 1 - d / 0.13), talking: d < 0.13 }; }
