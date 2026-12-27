@@ -46,3 +46,9 @@ Round 2 approved. 63 s, 30 fps, 16 shots, one world. `film/script.js` holds the 
 - **One chord for all of heaven,** never changing. It moves for the first time after the note breaks.
 - Voices: ghost a small high square blip, blue text; angel a low round triangle with a bell, gold text. The chuckle is wings and four bouncing blips, not a word.
 - Moving camera: grass cells change size in octaves, stars are points in the sky, so that detail does not crawl.
+
+## Round 4: dialogue
+78 s with voices (63 s without: `BLIPS=1`). ElevenLabs v4: Charlie is the ghost, Bill the angel, chosen from 23 auditions by a listening model, best of two to five takes a line. Whole sentences were recorded and cut at the subtitle breaks, so the melody of a sentence survives the cut.
+- The voices set the time; the breath after the note breaks keeps its full length.
+- Music, note and rain drop 6 dB under speech, rain 9. `film/voicemix.py` measures it: no line stands less than 9 dB clear.
+- After a fresh clone run `node film/voices.mjs` once: it rebuilds the levelled lines from `film/voices/raw`.

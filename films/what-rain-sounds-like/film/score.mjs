@@ -1,7 +1,7 @@
 // score.mjs out.wav: the sound, written like the picture: a function of the same times (script.js). Chip voices only: pulse, triangle, noise, held at 22 kHz steps, in one big soft room.
 import { writeFileSync, readFileSync } from 'node:fs'; import { VOICES, T, LINES, NOTE, BLINK, END } from './script.js';
 const SR = 44100, N = Math.ceil(END * SR), { PI, sin, exp, min, max, floor, pow } = Math, hz = (m) => 440 * pow(2, (m - 69) / 12);
-const bus = () => [new Float32Array(N), new Float32Array(N)], dry = bus(), wetB = bus(), bed = bus(); let sd = 1; const rnd = () => { sd = (Math.imul(sd, 1664525) + 1013904223) | 0; return (sd >>> 0) / 4294967296; };
+const bus = () => [new Float32Array(N), new Float32Array(N)], dry = bus(), wetB = bus(), bed = bus(), talk = bus(); let sd = 1; const rnd = () => { sd = (Math.imul(sd, 1664525) + 1013904223) | 0; return (sd >>> 0) / 4294967296; };
 const tri = (p) => { const x = p - floor(p); return floor((4 * Math.abs(x - 0.5) - 1) * 8 + 0.5) / 8; }, pulse = (d) => (p) => (p - floor(p) < d ? 1 : -1) - (2 * d - 1), sine = (p) => sin(2 * PI * p);
 const S = (x) => { x = min(1, max(0, x)); return x * x * (3 - 2 * x); };
 /** one voice: f(t) hz, env(t) 0..1 for len seconds from at */
@@ -32,9 +32,9 @@ for (const L of LINES) if (!VOICES[L.id]) L.blips.forEach((t, i) => { const up =
   if (L.who === 'ghost') { const m = 76 + [0, 2, -1][r] + up; voice(t, 0.075, (u) => hz(m) * (1 + 0.04 * exp(-u * 60)), adsr(0.003, 0.07, 0.045), pulse(0.25), L.id === 'smell' ? 0.056 : 0.042, { wet: 0.16, lp: 4200, pan: -0.12 }); }
   else { const soft = L.a > T.dim.a ? 0.8 : 1, m = 57 + [0, 2, -3][r] + up; voice(t, 0.12, (u) => hz(m) * (1 + 0.03 * exp(-u * 50)), adsr(0.006, 0.12, 0.08), tri, 0.125 * soft, { wet: 0.3, pan: 0.12 }); voice(t, 0.2, () => hz(m + 24), pluck(0.05), sine, 0.024 * soft, { wet: 0.55, pan: 0.12 }); } });
 // recorded lines: dry and near for the ghost, larger and further into the room for the angel; everything else steps back while they speak
-const spoken = new Float32Array(N); for (const id in VOICES) { const at = T[id].a, L = LINES.find((l) => l.id === id), who = L?.who ?? 'angel', w = readFileSync(new URL(`./voices/${id}.wav`, import.meta.url)), s = w.indexOf('data') + 8, n = (w.length - s) >> 1, i0 = floor(at * SR), wet = who === 'angel' ? 0.42 : 0.16, pan = who === 'angel' ? 0.08 : -0.08;
-  for (let i = 0; i < n && i0 + i < N; i++) { const v = w.readInt16LE(s + i * 2) / 32768 * 0.8; for (const c of [0, 1]) { const g = 1 + (c ? pan : -pan); dry[c][i0 + i] += v * g; wetB[c][i0 + i] += v * wet * g; } } for (let i = max(0, i0 - 4000); i < min(N, i0 + n + 6000); i++) spoken[i] = 1; }
-{ let k = 1; for (let i = 0; i < N; i++) { k += ((spoken[i] ? 0.6 : 1) - k) * 0.0002; bed[0][i] *= k; bed[1][i] *= k; } }
+const RIDE = { made: 0.68, really: 0.82, ends: 1.3, been: 1.3, more: 1.15, forme: 1.25, smell: 1.12 };   // by hand, line by line
+const spoken = new Float32Array(N); for (const id in VOICES) { const at = T[id].a, L = LINES.find((l) => l.id === id), who = L?.who ?? 'angel', w = readFileSync(new URL(`./voices/${id}.wav`, import.meta.url)), s = w.indexOf('data') + 8, n = (w.length - s) >> 1, i0 = floor(at * SR), wet = who === 'angel' ? 0.3 : 0.14, pan = who === 'angel' ? 0.08 : -0.08;
+  for (let i = 0; i < n && i0 + i < N; i++) { const v = w.readInt16LE(s + i * 2) / 32768 * (RIDE[id] ?? 1); for (const c of [0, 1]) { const g = 1 + (c ? pan : -pan); talk[c][i0 + i] += v * g; wetB[c][i0 + i] += v * wet * g; } } for (let i = max(0, i0 - 4000); i < min(N, i0 + n + 6000); i++) spoken[i] = 1; }
 // ---- what happens
 voice(T.snap.a, 0.5, (t) => 120 * exp(-t * 9) + 46, pluck(0.13), sine, 0.34, { wet: 0.25 }); [62, 69, 74, 78, 81, 86].forEach((m, i) => voice(T.snap.a + 0.02 + i * 0.028, 1.5, () => hz(m), pluck(0.42), pulse(0.25), 0.03, { wet: 0.7, lp: 3800, pan: (i % 2 ? 1 : -1) * 0.5 })); noise(T.snap.a, 0.5, (t) => 5200 * exp(-t * 4) + 500, 0.9, pluck(0.12), 0.09, { wet: 0.5 });
 const wings = (at, len, f0, f1, g, flaps = 1) => { for (let i = 0; i < flaps; i++) noise(at + i * len * 0.8, len, (t) => f0 + (f1 - f0) * S(t / len), 1.2, (t) => sin(PI * min(1, t / len)) ** 1.5, g, { hold: 3, wet: 0.4, pan: i % 2 ? 0.3 : -0.3 }); };
@@ -60,7 +60,10 @@ const comb = [1557, 1617, 1491, 1422, 1277, 1356], ap = [225, 556, 441];
 for (const c of [0, 1]) { const x = wetB[c], y = new Float32Array(N); for (const L0 of comb) { const L = floor(L0 * 1.9) + c * 41, b = new Float32Array(L); let p = 0, lp = 0; for (let i = 0; i < N; i++) { const o = b[p]; lp += 0.32 * (o - lp); b[p] = x[i] + lp * 0.86; y[i] += o / 6; if (++p === L) p = 0; } } for (const L0 of ap) { const L = L0 + c * 23, b = new Float32Array(L); let p = 0; for (let i = 0; i < N; i++) { const o = b[p], v = y[i] + o * 0.5; b[p] = v; y[i] = o - v * 0.5; if (++p === L) p = 0; } } wetB[c] = y; }
 // the room holds its breath when the note breaks
 const hush = curve([[0, 1], [NOTE.off + 0.12, 1], [NOTE.off + 0.36, 0.1], [NOTE.off + 0.6, 0.12], [NOTE.off + 1.3, 1]]); for (const c of [0, 1]) for (let i = floor(NOTE.off * SR); i < N; i++) wetB[c][i] *= hush(i / SR);
+// the world steps back while someone speaks: quick to leave, slow to come back
+{ let k = 1; for (let i = 0; i < N; i++) { const to = spoken[i] ? (i > NOTE.off * SR ? 0.36 : 0.5) : 1; k += (to - k) * (to < k ? 0.0004 : 0.00006); for (const c of [0, 1]) { dry[c][i] *= k; bed[c][i] *= k; wetB[c][i] *= k; } } }
 // ---- together. A little of an old chip's grain, never on the reverb
-const mixd = [0, 1].map((c) => Float32Array.from({ length: N }, (_, i) => Math.tanh((dry[c][i] + bed[c][i] + wetB[c][i] * 1.15) * 1.5) * min(1, i / 400, (N - i) / 2000)));
+const LEVEL = Object.keys(VOICES).length ? 0.48 : 1;   // room for the voices' peaks; master.sh brings both versions to the same loudness
+const mixd = [0, 1].map((c) => Float32Array.from({ length: N }, (_, i) => (Math.tanh((dry[c][i] + bed[c][i] + wetB[c][i] * 1.15) * 1.5) + talk[c][i] * 1.25) * LEVEL * min(1, i / 400, (N - i) / 2000)));
 const out = Buffer.alloc(44 + N * 4); out.write('RIFF', 0); out.writeUInt32LE(36 + N * 4, 4); out.write('WAVEfmt ', 8); out.writeUInt32LE(16, 16); out.writeUInt16LE(1, 20); out.writeUInt16LE(2, 22); out.writeUInt32LE(SR, 24); out.writeUInt32LE(SR * 4, 28); out.writeUInt16LE(4, 32); out.writeUInt16LE(16, 34); out.write('data', 36); out.writeUInt32LE(N * 4, 40);
 for (let i = 0; i < N; i++) for (const c of [0, 1]) out.writeInt16LE(max(-32767, min(32767, Math.round(mixd[c][i] * 32767))), 44 + i * 4 + c * 2); writeFileSync(process.argv[2] ?? 'out/film.wav', out); console.log(`${END.toFixed(2)} s`);

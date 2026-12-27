@@ -2,3 +2,4 @@ engine/
 shots/
 out/
 .t0
+film/voices/*.wav
