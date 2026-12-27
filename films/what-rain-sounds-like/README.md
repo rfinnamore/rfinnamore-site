@@ -11,3 +11,6 @@ The engine is [pixelcore](https://github.com/xikhar/pixelcore) (MIT, commit `d13
 
 ## Round 2 (the 3D world)
 `?dir=world&shot=open|wide|hum|made|dims|rain|ghost|angel|angel_eye&u=0..1` draws one frame of a shot, `u` along its camera move. `tools/shot.sh <shot> [u] [scale]` for a quick look, `tools/all.sh out.png` for all of them.
+
+## The film
+`node film/render.mjs --out out/silent.mp4` (no browser, ~2 min on 4 cores), then `film/master.sh out/what-rain-sounds-like.mp4` for sound. `--stills 3,12.5,40 --cols 3 --out x.png` for frames, `film/levels.py` for the mix, `film/flicker.mjs` for frame-to-frame steadiness.

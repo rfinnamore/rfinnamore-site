@@ -1,8 +1,8 @@
 // The angel's face is this eye. open 0..1, look [x, y] px, pupil r, glow 0..1. Lids are two arcs that meet in points.
-import { clamp, hash, step } from './canvas.js';
+import { clamp, hash, step, mix } from './canvas.js';
 /** o: { cx, cy, w, h (half sizes), open, look, iris, pupil, WHITE, IRIS, LID ramps, INK, SPARK, reflect: colour|null, glow, lashes } */
 export function eye(C, o) {
-  const { cx, cy, w, h, iris: R, pupil: pr, WHITE, IRIS, LID, INK } = o, open = clamp(o.open ?? 1, 0, 1), g = o.glow ?? 1;
+  const { cx, cy, w, h, iris: R, pupil: pr, WHITE, IRIS, INK } = o, dusk = Math.max(0, 1 - (o.glow ?? 1)) * 0.75, LID = dusk ? o.LID.map((c) => mix(c, 0x3a1444, dusk)) : o.LID, open = clamp(o.open ?? 1, 0, 1), g = o.glow ?? 1;
   const lx = cx + (o.look?.[0] ?? 0), ly = cy + (o.look?.[1] ?? 0), n = o.spokes ?? 26, thick = o.lid ?? 3;
   const arc = (x) => { const t = Math.abs(x + 0.5 - cx) / w; return t >= 1 ? 0 : Math.pow(1 - t * t, o.pow ?? 0.85); };
   const y0 = cy + 0.12 * h, topO = (x) => y0 - 1.12 * h * arc(x), botO = (x) => y0 + 0.8 * h * arc(x), seam = (x) => y0 + 0.52 * h * arc(x);
@@ -36,5 +36,5 @@ export function eye(C, o) {
     for (let k = 1; k <= Math.max(1, tk - 1); k++) C.put(x, B0 + k, step(LID, LID.length - 2 - k));
   }
   for (const s of [-1, 1]) { const y = Math.round(y0); for (let k = 0; k < (o.corner ?? 5); k++) { C.put(Math.round(cx + s * (w + k)) - (s < 0 ? 0 : 1), y + (k > 2 ? 1 : 0), step(LID, LID.length - 2 - (k >> 1))); if (k < 2) C.put(Math.round(cx + s * (w + k)) - (s < 0 ? 0 : 1), y + 1, LID[1]); } }
-  if (o.inPupil && open > 0.3) o.inPupil(C, lx, ly, pr, (x) => top(x));
+  if (o.inPupil && open > 0.02) o.inPupil({ put: (x, y, c) => { if (y >= Math.round(top(x)) + 1 && y <= Math.round(bot(x))) C.put(x, y, c); } }, lx, ly, pr);
 }

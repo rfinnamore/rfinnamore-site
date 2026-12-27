@@ -1,0 +1,5 @@
+// flicker.mjs t…: how much of the picture changes from one frame to the next, against what the camera's own motion explains
+import { Stage } from '../art/stage.js'; import { frame } from './film.js'; const S = new Stage(270, 480), W = 270, H = 480, L = (c) => 0.3 * (c >> 16) + 0.59 * ((c >> 8) & 255) + 0.11 * (c & 255);
+for (const t of process.argv.slice(2).map(Number)) { const F = [0, 1, 2].map((i) => { frame(S, t + i / 30); return Float32Array.from(S.c, L); }); let raw = 0, back = 0, best = 0, n = 0;
+  for (let y = 90; y < H - 4; y += 2) for (let x = 4; x < W - 4; x += 2) { const i = y * W + x, a = F[0][i], b = F[1][i], c = F[2][i]; let m = 1e9; for (let v = -4; v <= 4; v++) for (let u = -4; u <= 4; u++) m = Math.min(m, Math.abs(F[0][(y + v) * W + x + u] - b)); raw += Math.abs(b - a); best += m; back += Math.abs(a - c) < 6 && Math.abs(b - a) > 24 ? 1 : 0; n++; }
+  console.log(`t ${t}: change ${(raw / n).toFixed(1)}/255, not found within 4 px ${(best / n).toFixed(2)}, px that blink on and off ${(100 * back / n).toFixed(2)} %`); }

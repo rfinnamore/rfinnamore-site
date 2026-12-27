@@ -37,3 +37,12 @@ The user picked B and asked for "more paradise" (trees, waterfalls, gold clouds)
 - Ghost: larger head, slimmer body than round 1, turns through a full circle (`art/spirit.js`). Angel: same eye and feathers, joints now have depth (`art/angel.js`).
 - No fitted palette for the world: the snap cut the soft glow into hard discs. The layer's `finish` is off: the engine's join pass erases 1 px streaks.
 - Pictures: `concepts/round2/`. Waiting for approval; nothing is animated.
+
+## Round 3: the film
+Round 2 approved. 63 s, 30 fps, 16 shots, one world. `film/script.js` holds the words and their times; picture (`film/film.js`) and sound (`film/score.mjs`) both read it, so a letter, a blip and a mouth are one moment.
+- **The eye is the light:** open, heaven is lit and the chord sounds; shut (first frame, first blink, "I close my eye"), both go dark.
+- **The note is a thing in the world:** once hummed it hangs in every shot that looks its way, and runs to the horizon. It breaks on "when it rained," and there is half a second of almost nothing before the first drop.
+- **Nothing falls until then.** The petals hang still for 57 s, then come down with the rain.
+- **One chord for all of heaven,** never changing. It moves for the first time after the note breaks.
+- Voices: ghost a small high square blip, blue text; angel a low round triangle with a bell, gold text. The chuckle is wings and four bouncing blips, not a word.
+- Moving camera: grass cells change size in octaves, stars are points in the sky, so that detail does not crawl.

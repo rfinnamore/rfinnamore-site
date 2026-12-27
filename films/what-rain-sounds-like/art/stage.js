@@ -29,7 +29,7 @@ export class Stage {
     const h = Math.floor(clamp((Z - L.near) / (L.far - L.near), 0, 1) ** 0.75 * 7) / 7 * L.most; return h ? mix(c, L.haze, h) : c;
   }
   put(x, y, Z, c) { if (x < 0 || y < 0 || x >= this.W || y >= this.H) return; const i = y * this.W + x; if (Z < this.z[i]) { this.z[i] = Z; this.c[i] = c; } }
-  blend(x, y, Z, c, a) { if (x < 0 || y < 0 || x >= this.W || y >= this.H) return; const i = y * this.W + x; if (Z < this.z[i]) this.c[i] = mix(this.c[i], c, a); }
+  blend(x, y, Z, c, a, solid = false) { if (x < 0 || y < 0 || x >= this.W || y >= this.H) return; const i = y * this.W + x; if (Z < this.z[i]) { this.c[i] = mix(this.c[i], c, a); if (solid) this.z[i] = Z; } }
   /** a ball. o: { group: [nx,ny,nz] the form it belongs to, own: share of its own normal, off: tone offset, leaf: broken into leaves, seed, squash } */
   ball(P, r, m, o = {}) {
     const [sx, sy, Z, k] = this.project(P), R = r * k; if (Z < 0.6 || R < 0.6) return; const { W, H, R: rr, U, F } = this, sq = o.squash ?? 1;
@@ -67,5 +67,5 @@ export class Stage {
     for (let j = Math.max(0, Math.floor(y - r)); j < Math.min(H, y + r); j++) for (let i = Math.max(0, Math.floor(x - r)); i < Math.min(W, x + r); i++) { const d = Math.hypot(i + 0.5 - x, (j + 0.5 - y) / squash) / r; if (d >= 1) continue; const q = j * W + i, w = Math.round((1 - d) ** 1.7 * steps) / steps * k * (this.z[q] > from ? 1 : front); if (w <= 0) continue; const c = this.c[q]; this.c[q] = (Math.min(255, ((c >> 16) & 255) + cr * w) << 16) | (Math.min(255, ((c >> 8) & 255) + cg * w) << 8) | Math.min(255, (c & 255) + cb * w); }
   }
   /** copy a character's canvas onto the stage at one depth */
-  stamp(C, Z) { C.runs((x, y, w, c, a) => { for (let i = 0; i < w; i++) a >= 1 ? this.put(x + i, y, Z, c) : this.blend(x + i, y, Z, c, a); }); }
+  stamp(C, Z) { C.runs((x, y, w, c, a) => { for (let i = 0; i < w; i++) a >= 1 ? this.put(x + i, y, Z, c) : this.blend(x + i, y, Z, c, a, a > 0.4); }); }
 }

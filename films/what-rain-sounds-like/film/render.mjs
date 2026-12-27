@@ -1,0 +1,15 @@
+// render.mjs: frames straight from the stage, no browser. --fps 30 --from 0 --to END --jobs 4 --out out/film.mp4 | --stills 1.2,5,9 --out x.png [--cols 6]
+import { Worker, isMainThread, workerData, parentPort } from 'node:worker_threads'; import { spawnSync, spawn } from 'node:child_process'; import { mkdirSync, writeFileSync, openSync, writeSync, closeSync, createReadStream, rmSync } from 'node:fs'; import { dirname } from 'node:path';
+import { Stage } from '../art/stage.js'; import { frame, END } from './film.js';
+const W = 270, H = 480, rgb = (S, b) => { for (let i = 0; i < W * H; i++) { const c = S.c[i]; b[i * 3] = c >> 16; b[i * 3 + 1] = c >> 8; b[i * 3 + 2] = c; } return b; };
+if (!isMainThread) { const { times, file } = workerData, S = new Stage(W, H), b = Buffer.alloc(W * H * 3), f = openSync(file, 'w'); times.forEach((t, i) => { frame(S, t); writeSync(f, rgb(S, b)); if (i % 60 === 0) parentPort.postMessage(i); }); closeSync(f); }
+else {
+  const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i < 0 ? d : process.argv[i + 1]; }, out = arg('out', 'out/film.mp4'), jobs = +arg('jobs', 4), fps = +arg('fps', 30), stills = arg('stills', ''), tmp = `${out}.parts`; mkdirSync(tmp, { recursive: true }); mkdirSync(dirname(out), { recursive: true });
+  const from = +arg('from', 0), to = +arg('to', END), times = stills ? stills.split(',').map(Number) : Array.from({ length: Math.round((to - from) * fps) }, (_, i) => from + i / fps), files = [], t0 = Date.now();
+  const size = Math.ceil(times.length / (jobs * (stills ? 1 : 6))), queue = []; for (let i = 0; i < times.length; i += size) { const file = `${tmp}/${String(i).padStart(6, '0')}.rgb`; files.push(file); queue.push({ times: times.slice(i, i + size), file }); }
+  await Promise.all(Array.from({ length: jobs }, async () => { for (let q; (q = queue.shift());) await new Promise((ok, no) => new Worker(new URL(import.meta.url), { workerData: q }).on('error', no).on('exit', (c) => (c ? no(new Error('worker ' + c)) : ok()))); }));
+  const inp = ['-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', `${W}x${H}`, '-r', String(fps), '-i', '-'];
+  const args = stills ? [...inp, '-vf', `scale=iw*${arg('scale', 1)}:ih*${arg('scale', 1)}:flags=neighbor,tile=${arg('cols', 6)}x${Math.ceil(times.length / +arg('cols', 6))}:padding=4`, '-frames:v', '1', out] : [...inp, ...(arg('audio') ? ['-i', arg('audio'), '-c:a', 'aac', '-b:a', '256k', '-shortest'] : []), '-vf', 'scale=1080:1920:flags=neighbor:out_color_matrix=bt709:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-preset', arg('preset', 'medium'), '-crf', arg('crf', 14), '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-movflags', '+faststart', out];
+  const ff = spawn('ffmpeg', ['-y', '-v', 'error', ...args], { stdio: ['pipe', 'inherit', 'inherit'] }); for (const f of files) await new Promise((ok) => createReadStream(f, { highWaterMark: 1 << 20 }).on('end', ok).pipe(ff.stdin, { end: false })); ff.stdin.end(); await new Promise((ok) => ff.on('exit', ok)); rmSync(tmp, { recursive: true });
+  console.log(`${times.length} frames in ${((Date.now() - t0) / 1000).toFixed(1)} s -> ${out}`);
+}
