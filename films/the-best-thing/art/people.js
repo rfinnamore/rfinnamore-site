@@ -5,7 +5,7 @@ export const SKIN = { a: mat([0x5a2c34, 0x8c4a3c, 0xb86c48, 0xda9058, 0xf4b474, 
 export const COAT = mat([0x7c3c1c, 0xb8641c, 0xe49420, 0xffc034, 0xffdc58, 0xfff09c]), BOOT = mat([0x4c1428, 0x84202c, 0xbc3c34, 0xe06444, 0xf89868]), HAIR = mat([0x1c1028, 0x2a182c, 0x402430, 0x5c3634, 0x844c3c], { day: 0.36, lamp: 0.42 }), TROUSER = mat([0x282848, 0x3c4060, 0x586078, 0x808890]);
 export const JUMPER = mat([0x142a7c, 0x2450ae, 0x3f7cd8, 0x66aaf2, 0x9ad2ff, 0xcdeeff]), NAVY = mat([0x0c1034, 0x121a48, 0x1c2c68, 0x2c4c94, 0x4474c0], { day: 0.36, lamp: 0.42 });
 /** a smooth limb: a ball every px */
-export function tube(S, A, B, ra, rb, m, o = {}) { const k = Math.min(60, Math.max(S.project(A)[3], S.project(B)[3])), d = Math.hypot(B[0] - A[0], B[1] - A[1], B[2] - A[2]), n = Math.max(2, Math.ceil(d * k * 0.9)); for (let i = 0; i <= n; i++) { const t = i / n; S.ball([A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t, A[2] + (B[2] - A[2]) * t], ra + (rb - ra) * t, m, o); } }
+export function tube(S, A, B, ra, rb, m, o = {}) { const k = Math.min(150, Math.max(S.project(A)[3], S.project(B)[3])), d = Math.hypot(B[0] - A[0], B[1] - A[1], B[2] - A[2]), n = Math.max(2, Math.ceil(d * k * 0.9 * (o.fine ?? 1))); for (let i = 0; i <= n; i++) { const t = i / n; S.ball([A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t, A[2] + (B[2] - A[2]) * t], ra + (rb - ra) * t, m, o); } }
 /** a place on a body: x to its left as we face it, y up, z the way it looks. yaw 0 looks at us, π away */
 const body = (at, yaw) => { const s = Math.sin(yaw), c = Math.cos(yaw); return (x, y, z = 0) => [at[0] + x * c + z * s, at[1] + y, at[2] + x * s - z * c]; };
 /** marks on a head at P, radius r. Same eyes as the spirit's. eyes open|glad|down|wide, mouth flat|smile|laugh|o|none */
@@ -24,7 +24,7 @@ export function face(S, P, r, yaw, o = {}) {
 /** the kid, 4 high. arm: [x, y, z] of the raised hand, other: of the other */
 export function kid(S, o) {
   const y = o.yaw ?? 0, hop = o.hop ?? 0, L = body([o.at[0], o.at[1] + hop, o.at[2]], y), F = body(o.at, y), H = L(o.tilt ?? 0, 3.05, 0.05), r = 0.9;
-  for (const s of [-1, 1]) { const f = hop ? L(s * 0.36, 0.15, -0.12) : F(s * 0.3, 0.16, 0.08); tube(S, L(s * 0.26, 1.1), f, 0.24, 0.2, TROUSER); S.ball(add(f, [0, 0.08, 0]), 0.28, BOOT); S.ball(add(f, L(0, 0, 0.18).map((v, i) => v - L(0, 0, 0)[i])), 0.25, BOOT); }
+  for (const s of [-1, 1]) { const f = hop ? L(s * 0.36, 0.15, -0.12) : F(s * 0.3, 0.16 + Math.max(0, s * Math.cos(o.step ?? 0)) * (o.step == null ? 0 : 0.22), 0.08 + (o.step == null ? 0 : s * Math.sin(o.step) * 0.42)); tube(S, L(s * 0.26, 1.1), f, 0.24, 0.2, TROUSER); S.ball(add(f, [0, 0.08, 0]), 0.28, BOOT); S.ball(add(f, L(0, 0, 0.18).map((v, i) => v - L(0, 0, 0)[i])), 0.25, BOOT); }
   tube(S, L(0, 1.02), L(0, 2.0), 0.72, 0.42, COAT); S.ball(L(0, 2.18, -0.32), 0.46, COAT, { off: -0.6 });   // the coat and its hood
   for (const [s, h] of [[1, o.arm ?? [0.95, 1.3, 0.1]], [-1, o.other ?? [-0.9, 1.2, 0.1]]]) { const a = L(s * 0.36, 1.95, 0), b = L(...h); tube(S, a, b, 0.25, 0.22, COAT); S.ball(b, 0.25, SKIN.b); if (h[1] > 2.4) for (const q of [-0.5, 0, 0.5]) S.ball(add(b, L(q * 0.42, 0.3 - Math.abs(q) * 0.12).map((v, i) => v - L(0, 0, 0)[i])), 0.12, SKIN.b); }
   S.ball(H, r, SKIN.b); for (const s of [-1, 1]) S.ball(add(H, L(s * 0.88, -0.1).map((v, i) => v - L(0, 0, 0)[i])), 0.2, SKIN.b);
@@ -36,7 +36,7 @@ export function kid(S, o) {
 export function driver(S, o) {
   const H = o.at, r = 1.12, y = o.yaw ?? 0, L = body(H, y), B = body(H, o.turn ?? y);
   tube(S, B(0, -1.55, -0.05), B(0, -3.4, -0.1), 0.86, 1.15, JUMPER); tube(S, B(-0.62, -1.75), B(0.62, -1.75), 0.55, 0.55, JUMPER); tube(S, B(-0.3, -1.12), B(0.3, -1.12), 0.36, 0.36, JUMPER, { off: 1.2 });
-  for (const [i, h] of (o.hands ?? []).entries()) { const s = i ? 1 : -1, a = B(s * 0.95, -1.95, 0.05), e = o.elbow?.[i] ?? add(add(a, [(h[0] - a[0]) * 0.5, (h[1] - a[1]) * 0.5, (h[2] - a[2]) * 0.5]), [s * 0.25, -0.5, 0]); tube(S, a, e, 0.42, 0.34, JUMPER); tube(S, e, h, 0.34, 0.28, JUMPER); }
+  for (const [i, h] of (o.hands ?? []).entries()) { const s = i ? 1 : -1, a = B(s * 0.95, -1.95, 0.05), e = o.elbow?.[i] ?? add(add(a, [(h[0] - a[0]) * 0.5, (h[1] - a[1]) * 0.5, (h[2] - a[2]) * 0.5]), [s * 0.25, -0.5, 0]); tube(S, a, e, 0.42, 0.34, JUMPER, { fine: 5 }); tube(S, e, h, 0.34, 0.28, JUMPER, { fine: 5 }); }
   S.ball(H, r, SKIN.a); for (const s of [-1, 1]) S.ball(L(s * 1.08, -0.12), 0.24, SKIN.a);
   for (const [x, v, z, q] of [[0, 0.32, -0.3, 1.0], [0, -0.1, -0.42, 0.92], [0.5, 0.6, 0.12, 0.52], [-0.5, 0.6, 0.12, 0.52], [0, 0.78, 0.2, 0.5]]) S.ball(L(x, v, z), q, NAVY);
   for (let i = 0; i + 1 < CURL.length; i++) { const a = CURL[i], b = CURL[i + 1]; tube(S, L(a[0] * 0.1, -a[1] * 0.1, a[2] * 0.1 + 0.1), L(b[0] * 0.1, -b[1] * 0.1, b[2] * 0.1 + 0.1), Math.max(0.12, a[3] * 0.1), Math.max(0.09, b[3] * 0.1), NAVY); }

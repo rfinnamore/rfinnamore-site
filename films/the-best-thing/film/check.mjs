@@ -1,0 +1,3 @@
+// check.mjs: every subtitle, measured: where its letters fall in 270x480, how long it stays once it is all there
+import { LINES } from './script.js'; import { say } from '../../what-rain-sounds-like/art/shots.js';
+let bad = 0; for (const l of LINES) { let x0 = 999, x1 = 0, y0 = 999, y1 = 0; say((x, y, w, h) => { x0 = Math.min(x0, x); x1 = Math.max(x1, x + w); y0 = Math.min(y0, y); y1 = Math.max(y1, y + h); }, l.who, l.lines, 54, 999); const ok = x0 >= 14 && x1 <= 256 && y0 >= 30 && y1 <= 95, hold = l.b - l.at.at(-1); bad += !ok || hold < 0.45; console.log(`${ok ? 'ok ' : 'BAD'} ${l.id.padEnd(9)} x ${x0}-${x1} y ${y0}-${y1}  on screen ${(l.b - l.a).toFixed(2)} s, whole for ${hold.toFixed(2)} s`); } console.log(bad ? `${bad} to fix` : 'all clear');
