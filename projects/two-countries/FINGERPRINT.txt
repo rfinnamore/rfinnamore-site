@@ -1,0 +1,1 @@
+8b41711b78b1628c0abfb54334bff9f92e3d2e40c5b2b788f05c502b677a649a  rules.json  frozen 2026-12-28T20:15:01Z, before the first official run

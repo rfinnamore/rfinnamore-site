@@ -1,0 +1,7 @@
+{"kind": "development, isolation years only, no contact", "seeds": "9000-9039, three times (24, 40 and 40 runs) with different birth and savings numbers", "note": "set births to match the toy model's population"}
+{"kind": "development sweep, stand-in leaders", "at": "2026-12-28 20:10:57", "seeds": [9100, 9139], "rules_sha": "6743ecbb0994cbc66cf48a9ccb4f3dfadb8f6f556cb0ff8fb0242116986d617d", "note": "first full test", "errors": 6}
+{"kind": "development sweep, stand-in leaders", "at": "2026-12-28 20:11:28", "seeds": [9200, 9239], "rules_sha": "a20b97424dccb86a7b945d88dfe40137a42889a0bc71d76021a891de59083c80", "note": "feelings saturate less", "errors": 0}
+{"kind": "development sweep, stand-in leaders", "at": "2026-12-28 20:12:00", "seeds": [9300, 9339], "rules_sha": "251e77197a64d5ca426ecc44e0eab03fc1614c713d281f5fddeba3979391f406", "note": "stronger drought", "errors": 0}
+{"kind": "development sweep, stand-in leaders", "at": "2026-12-28 20:14:08", "seeds": [9400, 9423], "rules_sha": "8b41711b78b1628c0abfb54334bff9f92e3d2e40c5b2b788f05c502b677a649a", "note": "final check before freezing", "errors": 0}
+{"kind": "automated tests, stand-in leaders", "seeds": "9500-9608 (repeated after each fix)", "note": "includes 100 runs per pass with identical economies on both sides"}
+{"kind": "two connection tests of claude -p", "calls_total": 2}
