@@ -1,6 +1,6 @@
 # Two countries, then one: narration script
 
-About 2,630 words, roughly 19:28. Every character line is word for word from the AI log; some are shortened. Facts and sources are in `script.txt`.
+About 2,938 words, roughly 21:31. Every character line is word for word from the AI log; some are shortened. Facts and sources are in `script.txt`.
 
 ## 0:00 Concept
 
@@ -8,23 +8,23 @@ Two countries, same land, same weather odds. One shares its food. One lets you k
 
 ## 0:10 The rules
 
-Then they meet. And ten years after that, with no warning, we force them to become one country, right before the worst drought either has ever seen.
+Then they meet. And ten years after that, I force them to become one country, with no warning, right before the worst drought either of them has ever seen.
 
-First, the rules. Each country starts with a hundred and fifty people. The same quality of land. The same odds of a bad year: four in a hundred. And the same line below which people begin to starve.
+Quick bit on how this works. Both countries start with a hundred and fifty people. The land's just as good on both sides. The odds of a bad year are the same, four in a hundred. And if you don't get enough to eat, you can die.
 
-This is Ostrel, our socialist country. The harvest goes into common storehouses and is shared out almost evenly. That has a price. We assume that when food is shared, people work ten percent less, and new ideas come more slowly.
+This is Ostrel. It's our socialist country. Everybody's harvest goes into one big storehouse, and it gets shared out almost evenly. The catch is, I'm assuming that when everything's shared, people work about ten percent less, and new ideas come slower.
 
-This is Calder, our capitalist country. Every family keeps what its own fields grow, and passes it on. People work at full effort, and invent half as much again. That has a price too. Some barns are full. Some are empty.
+And this is Calder, our capitalist country. Here, your family keeps whatever your fields grow, and you pass it on to your kids. People work flat out, and they come up with new ideas about one and a half times as often. The catch here is that some barns are full, and some are empty.
 
-Everyone you'll see has a name, a family, a temper, and memories that change what they do. All of that runs in code. But the leaders, the explorers, and a few others are played by an AI, and each one knows only what that person has seen, or been told. We never used the words socialist or capitalist with any of them.
+Everyone you're going to see has a name, a family, a temper, and memories that change what they do. That's mostly just code. But the leaders, the explorers and a few others are played by an AI, and they only know what that person would know. I never used the words socialist or capitalist with any of them.
 
-Between the two countries lies a river valley. Black soil, deep water, and nobody farming it.
+In between the two countries there's a river valley. Good soil, plenty of water, and nobody's farming it. You can probably see where that's going.
 
-We tuned these rules on hundreds of practice runs, then locked them before the real ones. When we decided to force the merger, we wrote those rules down and locked them too.
+I did hundreds of practice runs to tune all this, then locked the rules before the real ones. Same with the merger.
 
-One more thing we built in. Some time around year one hundred and fifteen, a great drought hits both countries, for four to six years. We chose that. Nobody inside this world knows it's coming.
+Oh, and the drought. I put that in on purpose. Somewhere around year 115, the rain stops for four to six years, and nobody in there knows it's coming.
 
-And yes, there are rules for war. Armies, generals, sieges. Keep an eye on those.
+There are rules for war as well. Armies, generals, sieges, all of it. Keep that in the back of your mind.
 
 *On screen: One run of a toy model with rules we chose. Not proof about real economies.*
 
@@ -32,167 +32,173 @@ And yes, there are rules for war. Armies, generals, sieges. Keep an eye on those
 
 *(6-second pause)*
 
-## 2:19 Alone
+## 2:27 Alone
 
-Both of these countries are going to let people starve. They just do it differently.
+So, I'll tell you now, people starve in both of these countries. It just doesn't look the same.
 
-In Ostrel, the first leader is Greta Aasen. Her explorer, the pathfinder, is Minna Torvund. In Calder, the leader is Conrad Langley, and the pathfinder is Cyrus Hobbs. Remember those families. We'll be with them for two hundred years.
+Ostrel's first leader is a woman called Greta Aasen, and her explorer is Minna Torvund. Over in Calder, the leader is Conrad Langley, and his explorer is Cyrus Hobbs. You don't have to memorise that, but we are going to meet some of their descendants.
 
-At first, sharing looks like the safe choice. In twenty-seven years, Ostrel loses one person to hunger. Calder loses thirty-five. Not in one disaster. A few at a time, in sixteen different years. Even Conrad Langley, who leads the country, loses his son Victor.
+Early on, sharing looks like the obvious winner. In the first twenty-seven years, Ostrel loses one person to hunger. One. Calder loses thirty-five. And it's never one big disaster, it's a few people at a time. Even Conrad, who runs the place, loses his son Victor.
 
-Then comes year twenty-eight. Ostrel's harvest fails, and the storehouse runs dry.
+Then we get to year 28. Ostrel's harvest fails, and the storehouse is empty.
 
-This is the other side of sharing. When there isn't enough, there isn't enough for anyone. A third of the country goes hungry at once. There is no rich house to turn to, because there are no rich houses. Ten people die. One of them is Ivar Brekke, who is twelve. His mother Elna dies the same year.
+And this is the thing about sharing. When it runs out, it runs out for everybody. A third of the country goes hungry at the same time, and there's no rich neighbour to go and ask, because there aren't any rich neighbours. Ten people die. One of them is a boy called Ivar Brekke. He's twelve. His mum, Elna, dies that same year.
 
-But then look at what the storehouse does next. For the following twenty-nine years, nobody in Ostrel starves at all.
+After that, though, nobody in Ostrel starves for the next twenty-nine years.
 
-Calder never has a year as bad as that one. What it has is quieter, and it runs in families.
+Calder never has a year that bad. What happens there is quieter, and it tends to hit the same families.
 
-Prue Fairburn starves in year twelve, and leaves four children. Nine years later, one of them starves too. Her name is Harriet, and she's eleven.
+Take the Fairburns. Prue Fairburn starves in year 12, and she leaves four kids. Nine years later, one of those kids starves too. That's Harriet. She's eleven.
 
-In year forty-four, Calder's pathfinder dies of hunger. He's Cyrus Merrick, the son of Cyrus Hobbs, and he'd held the job for one year. His sister Vera takes over. Six years later the harvest fails again, and Vera starves too.
+Or take the explorers. In year 44, Calder's explorer dies of hunger. That's Cyrus Hobbs's son, and he'd only had the job a year. So his sister Vera takes over. Six years later there's another bad harvest, and Vera starves as well.
 
-Two pathfinders, one family, six years apart. And in that same bad year, another of Prue Fairburn's daughters starves. Winnie, who has a girl of eighteen. Yet there was food in Calder. The best-fed house had more than two and a half full shares for every person in it. It just wasn't Vera's, or Winnie's.
+That same year, so does Winnie, another one of Prue's daughters. And here's what gets me. There was food. The best-off house in Calder had more than two and a half times what it needed. It just wasn't Vera's house, and it wasn't Winnie's.
 
-Vera's daughter is called Lena. Winnie's is called Clara. Hold on to both. Their children are going to matter.
+Now, Vera had a daughter called Lena, and Winnie had a daughter called Clara. Try to remember those two, because their kids end up in the middle of all this.
 
-But look at what Calder builds. By year ninety-nine it has worked out ten great inventions to Ostrel's six. It has the seed drill forty-one years earlier. And in an average year, its people eat better.
+But Calder's not just the sad one. Look at what they build. By year 99 they've come up with ten big inventions, and Ostrel has six. Calder gets the seed drill forty-one years earlier. And in an average year, people there actually eat better.
 
-Ostrel does something else. It grows. Four hundred and twenty-one people, to Calder's two hundred and ninety-six.
+What Ostrel does is grow. They're up to 421 people by now, and Calder's at 296.
 
-Over those ninety-nine years, sixteen people starve in Ostrel, in three terrible years. In Calder it's seventy-nine, spread over thirty-nine.
+So, ninety-nine years in. Sixteen people have starved in Ostrel, and that all happened in three years. In Calder it's seventy-nine, spread across thirty-nine different years.
 
-And when somebody in Ostrel finally works out that seed drill, it's a young woman of twenty-three named Asta Isdal. Greta Aasen's great-great-granddaughter.
+And when somebody in Ostrel finally does figure out that seed drill, she's twenty-three, and her name is Asta Isdal. She's Greta's great-great-granddaughter. You'll be seeing a lot of her.
 
 *On screen: Starved, years 1-99: Ostrel 16, in 3 years. Calder 79, in 39 years.*
 
 *(4-second pause)*
 
-## 5:28 Discovery
+## 5:50 Discovery
 
-Year one hundred. Two people walk into the same valley from opposite sides.
+Okay. Year 100. Two people walk into the same valley from opposite sides.
 
-From Ostrel, Aud Ekholt. Endlessly curious, quick-tempered, and Minna Torvund's great-granddaughter. From Calder, Delia Merrick. She's the daughter of Lena, whose mother starved. She's careful and loyal, and not curious at all. Neither has ever met a stranger. They share a fire, and they manage to talk.
+The one from Ostrel is Aud Ekholt. She's Minna's great-granddaughter. She's curious about everything, and she's got a bit of a temper. The one from Calder is Delia Merrick, and that's Lena's daughter. Delia's calm, she's loyal, and she's honestly not that curious, which is a funny thing in an explorer.
 
-Then each goes home, and tells it.
+Neither of them has ever met a stranger before. They share a fire, they manage to talk, and then they both go home and tell people. Here's Aud.
 
 > **Aud:** Between us lies black soil and deep water, and nobody farms it. Nobody! I say we put a plough in it before they think to.
 
+And here's Delia.
+
 > **Delia:** They're well fed, good harvest, big storehouses they all share. I saw a few spears, nine or so.
 
-Now watch what happens to Delia's story. It passes to Vera Harker, and then to Giles Fairburn. By the time it reaches Calder's leader, it sounds like this.
+Okay, so well fed, nine or so spears. Then Delia tells someone, and they tell someone else, and by the time it's about to reach the guy in charge of Calder, it sounds like this.
 
 > **Giles:** Some three hundred and fifty souls, fat and content, sharing great storehouses, with hardly a spear among them.
 
-Nine spears have become hardly any. Well fed has become fat. That's the version Marcus Harker has to decide with. He leads Calder, and he does two things at once. He sends families to start ploughing, and he asks for sixty percent of the valley.
+See what happened there? And that's the version Calder's leader gets. His name's Marcus Harker. He sends some families to start ploughing, and he asks Ostrel for sixty percent of the valley.
 
-Ostrel's leader is Hale Granlund. He sends families too, and he turns down the sixty.
+Ostrel's leader is a man called Hale Granlund. He sends families too, and he says no to the sixty.
 
 > **Hale:** I have answered: half each, as neighbours. We go with ploughs, not spears.
 
-And Marcus takes it.
+And Marcus takes the deal. He's not happy about it.
 
 > **Marcus (thinking):** I wanted sixty, and it galls me. But fifty is far more than we plough now, I've seven guards, and nobody wants blood.
 
-So on the day it could have started, there is no war.
+So that's the first day this could've turned into a war, and it didn't.
 
-## 7:21 Neighbours
+## 7:57 Neighbours
 
-It takes six years for somebody to die over that valley.
+It's another six years before anybody gets killed over that valley.
 
-They trade. Families move across, in both directions. One is Bo Vesterby, a father from Ostrel, who makes his home in Calder. Another is Ida Harker, going the other way. She's the daughter of Calder's leader.
+For a while it's actually kind of nice. They trade. People start moving across, in both directions. There's a dad from Ostrel called Bo Vesterby who goes to live in Calder. And there's Ida Harker, who goes the other way. Ida is Marcus's daughter, so now Calder's leader has a kid living in the other country.
 
-In Ostrel, Hale dies, and the new leader is that young inventor, Asta Isdal. She's twenty-eight, with one month of food in the storehouse. She sends families to plough what's theirs.
+Then Hale dies, and Ostrel picks a new leader, and it's Asta. The seed drill one. She's twenty-eight, and there's about a month of food left in the storehouse. So she sends more families out to the valley, and she's really clear about how far they can go.
 
 > **Asta:** Up to our half and not a furrow past.
 
-They go past it. The agreement breaks. And two years later Ostrel's harvest fails, and eight people starve.
+And they go past it. So that's the deal broken. Two years later Ostrel's harvest fails, and eight people starve.
 
-In year one hundred and six, eight people from Ostrel cross the river to take food from Calder's stores. Nobody ordered it. One of them is a woman called Tove Nesheim. Another is the person who found this valley in the first place. Aud Ekholt, who once shared a fire here.
+The year after that, eight people from Ostrel go and try to take food from Calder's stores. Nobody told them to. One of them is a woman called Tove Nesheim. And one of them is Aud. The same Aud who found this place, and sat by a fire with Delia.
 
-They're driven back with nothing. Two men on the Calder side are dead. One is Edwin Jessop. The other is Bo Vesterby, killed by the people he was born among.
+It doesn't work. They get driven back with nothing, and two men on the Calder side are dead. One's called Edwin Jessop. The other one's Bo Vesterby, the dad who moved over from Ostrel. He got killed by people from the country he was born in.
 
 *(4-second pause)*
 
-This is the moment. Two dead, a broken promise, and an angry leader.
+If I had to bet on when a war starts, I'd say right here.
 
 > **Marcus (thinking):** Two dead, and I want blood. But Ida is over there, and hunger drives them.
 
-His daughter lives on the other side. So Marcus Harker does something else. He trains more guards, and he offers a new line on the map.
+His daughter's over there. So he doesn't do it. Instead he trains more guards, and he offers them a new line on the map.
 
 > **Marcus:** We bury our own, and no one robs us again. I will have more guards. I will also offer Ostrel one line.
 
+And this is what Asta's thinking.
+
 > **Asta (thinking):** A war would starve my children too. Take the peace, then ask for bread.
 
-Asta signs. Then she offers to trade, and he says yes to that as well. Three years later he steps down, and Calder chooses his other daughter, Cora Fairburn. She's Clara's daughter. A soldier, brave and ambitious, whose grandmother Winnie and great-grandmother Prue both starved.
+So she says yes. Then she asks if they can start trading again, and he says yes to that.
 
-Cora starts building a wall. She'll never finish it.
+Three years later Marcus steps down, and Calder picks his other daughter, Cora Fairburn. Her mum is Clara. Remember Clara? So Cora's an ex-soldier, she's brave, she's ambitious, and both her grandmother and her great-grandmother starved to death.
 
-## 9:45 One country
+That same year she starts building a wall. She never gets to finish it.
 
-Year one hundred and ten. No vote. No war. No warning. A decree nobody asked for makes the two countries one.
+## 10:51 One country
+
+Because in year 110, a decree shows up out of nowhere, and it says you're all one country now. Nobody voted for it. Nobody won a war.
 
 *(4-second pause)*
 
-That was us. We'd already run two of these worlds to the end, and neither one went to war. So we took the first, went back to year one hundred and ten, and removed the border. We picked that year on purpose, so that the new country would have to face the drought together.
+So, yeah, that was me. I'd already run two of these worlds all the way to the end, and neither of them went to war. So I went back to the first one, to year 110, and I took the border away. And I picked that year on purpose, because I wanted them to have to go through the drought together.
 
-Here's how that news lands. At Aud's table, in Ostrel.
+People have opinions. This is Aud, at home in Ostrel.
 
 > **Aud:** One country, Per, and nobody asked us.
 
-And at Delia's, in Calder.
+Which, fair enough. And this is Delia, over in Calder.
 
 > **Delia:** I haven't forgotten the stolen food, or the hurt. Still, we can't undo it.
 
-They have to choose one leader for everybody. Asta Isdal wins, with a hundred and fifty-two votes out of five hundred and forty-eight. More than a third of Calder wants its own country back. And the first thing she has to decide is the only thing that matters. Who does the food belong to?
+They have to pick one leader for everybody, and Asta wins. She gets 152 votes out of 548, so it's not exactly a landslide. And more than a third of Calder wants out already.
 
-She could make everyone share. She has the numbers. Instead, she splits it.
+And the first thing she's got to sort out is, whose food is it? She could just make everybody share. Ostrel's bigger, and that's how she grew up. But she goes for the middle.
 
 > **Asta:** Half of each harvest goes to the common barns, shared evenly. Half stays with your family. And Cora Fairburn will have an equal say beside me.
 
-Calder's barns are opened, and half the grain is carried out. Delia's is one of them. Then Cora has to answer for her people. She can stay, or she can leave.
+So they open up the barns in Calder, and they carry the grain out. Delia's barn is one of them. And now Cora has to answer for her people. She's allowed to say no. She can just leave.
 
 > **Cora:** Half to the common barns, half to our own hearths, and our voice weighed even with theirs. Calder stays. I'll hold you to it, Asta.
 
-For four years, it works. Nobody starves. The number who want to leave falls by more than half.
+And you know what, it works. For four years nobody starves, and the number of people in Calder who want out drops by more than half.
 
 Then the rain stops.
 
 *(4-second pause)*
 
-## 11:46 The drought
+## 13:06 The drought
 
-This is the drought we built in. It will last six years, the longest our rules allow. Nobody in this story knows that.
+This is the drought I told you about. It's going to last six years, which is as long as my rules let it. They don't know that. As far as they know, it could rain tomorrow.
 
-Ordinary fields now give less than half of what they should. In the first year, nine people die. And Asta, who has been hungry before, tears up her own compromise.
+The fields at home are growing less than half of what they should. Nine people die in the first year. And Asta's been hungry before, so she doesn't wait around. She drops the half-and-half deal.
 
 > **Asta:** Nine of ours are buried. Until the rains return, every harvest goes to the common stores, Ostrel's and Calder's alike.
 
-No more family barns. In the middle of a drought, Calder has just lost the one thing that made it Calder. The number who want out more than doubles, to nearly one in three.
+Now think about that if you're from Calder. Keeping what you grow was the whole idea of your country, and now it's gone, in the middle of a drought. The number of people who want out more than doubles. It's nearly one in three. So it's down to Cora.
 
 > **Cora:** Calder stays, and our harvest goes in. Count it openly, Asta, with Calder eyes beside yours. When the rains return, we talk again about what a family keeps.
 
-When the rains return. That year, the sharing holds. Not one person starves.
+And that year, it's enough. Nobody starves.
 
-The next year begins with one month of food put by, and Asta asks for more.
+The next year starts with one month of food in the stores. So Asta asks for more.
 
 > **Asta:** We all eat less this year and save, my household the same as yours.
 
-It isn't enough.
+And this time it isn't enough.
 
 *(4-second pause)*
 
-Thirty-three people die. Seventeen from Ostrel. Sixteen from Calder.
+Thirty-three people die. Seventeen from Ostrel, sixteen from Calder.
 
-Tove Nesheim, who once crossed the river to steal food, starves with her son Per. He's nine. Siv Sandvik buries her husband Jens, and their little boy, Ivar.
+Tove Nesheim is one of them. She's the one who went on that raid with Aud. Her son Per dies too, and he's nine. A woman called Siv Sandvik loses her husband, Jens, and their little boy.
 
-And in the leader's own house, eating the same measure as everyone else, Asta's daughter Pella dies. She's fifteen.
+And Asta said her own family would eat the same as everybody else. Her daughter Pella dies that year. She's fifteen.
 
 *(6-second pause)*
 
-And in that same year, three couples get married, each with one person from Ostrel and one from Calder.
+That same year, three couples get married, and every one of them is somebody from Ostrel and somebody from Calder.
 
-Year one hundred and seventeen. Asta and Cora meet again. Sharing everything was Asta's rule. Under it, she has just lost a child, and Cora has lost sixteen of her people. Every year of this drought, Cora gets to answer for Calder. And every year, one of the answers she's allowed to give is: we're leaving.
+So then it's year 117, and Asta and Cora have to do this again. Sharing everything was Asta's idea, and she's just lost her daughter. Cora's lost sixteen of her people. And every single year of this, Cora gets asked what Calder's going to do, and one of the answers she can give is, we're leaving.
 
 > **Asta:** I buried my Pella and my sister. The stores are empty. We share still, all of us, and eat sparingly.
 
@@ -202,37 +208,37 @@ Year one hundred and seventeen. Asta and Cora meet again. Sharing everything was
 
 > **Cora:** But Calder buried sixteen, so no one asks our weakest to eat less than they can bear. Count every sack before us, Asta.
 
-What she doesn't say out loud is why.
+And this is what she doesn't say out loud.
 
 > **Cora (thinking):** The stores are bare and Calder went hungrier than Ostrel. Alone we'd starve faster… I want my own hearth back, but not this year.
 
-Then the harvest comes in, and it fails again. This is the bottom. Seven hundred and thirty-one people, one storehouse, and about four days of food.
+And then the harvest fails again. This is as bad as it gets. There are 731 people left, and they've got about four days of food.
 
 *(6-second pause)*
 
-Seventeen more die. One of them is Nils Kvern, Asta's husband.
+Seventeen more people die. One of them is Nils, Asta's husband.
 
 *(5-second pause)*
 
-She has lost her daughter, her sister, and her husband in two years, under a rule she could change with one word. And the next year, she has to decide again. What she thinks is this.
+So in two years she's lost her daughter, her sister and her husband. And it's her rule. She could change it whenever she wants. Then the next year she has to decide again, and this is what's in her head.
 
 > **Asta (thinking):** Nils, Pella, Birla… Elna is six and thin. Splitting now would leave the unluckiest to die.
 
-Elna is her youngest. She keeps the rule.
+Elna's her youngest. And Asta keeps the rule.
 
 > **Asta:** Everything goes to the common stores, shared as before, Ostrel and Calder alike.
 
-And Cora, whose mother and father have both died in these two years, sits down beside her.
+Cora's lost both her parents in those same two years. They were old, it wasn't hunger. She doesn't walk away either.
 
 > **Cora:** We buried nine, so we count the sacks together, door by door. Now, what grows without rain?
 
 *(4-second pause)*
 
-That year, nobody starves. The year after, two do. Then it's year one hundred and twenty, there's one month left in the stores, and ordinary people have started to say it at their own tables. This is Siv.
+Nobody starves that year. Two people do the year after. And then it's year 120, and there's one month of food left. This is Siv, who lost her husband and her little boy.
 
 > **Siv:** I've buried Jens, our Dorte, my little one. Sharing evenly kept most alive, I'll grant Asta that. But sharing grows nothing.
 
-And now Cora finally asks. Not to leave. For half.
+And that's when Cora finally asks for something. It isn't to leave. She wants to go back to half.
 
 > **Cora:** Let each family keep half its harvest again, and half go to the common store. No Ostrel child goes without while I have a voice.
 
@@ -242,31 +248,31 @@ And then, after six years, it rains.
 
 *(8-second pause)*
 
-## 16:53 Half
+## 18:36 Half
 
-In one harvest, the storehouse goes from almost nothing to more than a year of food. So now Asta has a choice she hasn't had in years. She can keep it all shared. Or she can keep her word.
+One harvest, and they go from almost nothing to more than a year of food. So now Asta doesn't have to give Cora anything. The stores are full, she's in charge, and she could just leave it all shared.
 
 > **Asta:** Cora, yes. Half to the common stores, shared evenly, and half stays with each family.
 
-That rule is never changed again. Cora dies at seventy-six. Asta lives to eighty. Little Elna, who was six and thin, lives to seventy-four. And from the end of that drought to the end of our run, eighty-one years, not one more person starves.
+And nobody ever changes that rule again. Cora lives to seventy-six. Asta lives to eighty. And little Elna, who was six and thin, she makes it to seventy-four. From the year the rain came back to the day I stopped the run, that's eighty-one years, and not one more person starved.
 
-So was forcing them together the right thing to do? We can check, because we have the world where we didn't. The same people, left as neighbours.
+So was I right to force them together? We can sort of check, because I've still got the version where I left the border alone.
 
-Apart, more of Ostrel starves in the drought, but fewer of Calder. In the worst years, being joined cost Calder lives. After the drought, though, forty-nine more people starve in Calder, a few at a time, just like before. Together, none do. Apart, five more people die in raids. Together, none.
+If they stay apart, a couple more people starve in Ostrel during the drought, but fewer starve in Calder. So the drought looks harder on Calder when they're joined, and you can't skip over that. But after the drought, if they stay apart, another forty-nine people starve in Calder, a few at a time, same as it always was. Together, that number's zero. And apart, five more people get killed in raids. Together, that's zero too.
 
-But apart, there are also more of them alive at the end. Two thousand and fifty-five, against one thousand, eight hundred and seventy-four. And the weather wasn't identical, so some of this is luck. It's one run. We can tell you what happened. We can't tell you what always happens.
+But apart, there are also more people alive at the end. It's 2,055, against 1,874. And the weather didn't come out the same in both, so some of this is just luck. This is one run. I can tell you what happened in it. I can't tell you it'd happen every time.
 
 *On screen: Apart / Together. Starved in the drought: Ostrel 33 / 31, Calder 22 / 30. Starved after: 49 / 0. Killed in raids: 5 / 0. Alive in year 200: 2,055 / 1,874.*
 
-Remember the rules for war? In this world, in two hundred years, nobody ever used them.
+Oh, and remember how I said there were rules for war? Two hundred years, and nobody in this world ever used them.
 
-And in year two hundred, more than half of everyone alive has ancestors from both sides of that river.
+And by the end, more than half the people alive have family from both sides of that river.
 
-In one of the last years, Calder has the good harvest, and Ostrel has the bad one. Calder's speaker by then is Effie Cartwell. She could complain. This is what she says instead.
+One last thing, from right near the end. Calder's had a great harvest, Ostrel's had a bad one, so Calder's the one paying in. And the woman who speaks for Calder by then is called Effie Cartwell. She could complain about it. This is what she says.
 
 > **Effie:** When our own fields fail, Ragna, I'll expect the same open door, and I'll come knocking loud.
 
-So. It's year one hundred and fifteen. Your barn is full. Your neighbour's is empty, and you don't know when it's going to rain.
+So let me ask you. It's year 115. Your barn's full, your neighbour's barn is empty, and you've got no idea when it's going to rain.
 
 Would you open the door?
 
