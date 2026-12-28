@@ -1,8 +1,8 @@
 # What Is Heaven Like? An Angel Shows a Soul 5 Answers
 
-Phase 1 draft, about 5:50. Numbers like [V3] point to `SOURCES.md`. A time in the picture notes, such as (2 s), is a silence held on the picture.
+Phase 1, second draft, about 6:42. Numbers like [V3] point to `SOURCES.md`. A time in the picture notes, such as (2 s), is a silence held on the picture; "under the talk" means the picture plays while they speak.
 
-## Opening (as written, plus two short lines after "Which forever?")
+## Opening (as written, plus one question and answer after "Which forever?")
 
 *Black. The eye snaps open. Paradise fills with light. (1 s)*
 
@@ -11,140 +11,120 @@ Phase 1 draft, about 5:50. Numbers like [V3] point to `SOURCES.md`. A time in th
 **GHOST:** How could I desire more than this?
 **ANGEL:** Which forever?
 
-*Five doors open in the air, one after another, each spilling its own colour onto the ghost. (2 s)*
+*Five doors open in the air, one after another, each spilling its own colour onto the ghost. (1.5 s)*
 
-**GHOST:** Which one's true?
-**ANGEL:** I just hold the door.
+**GHOST:** Which one of them is true?
+**ANGEL:** That's not for me to say. But I can show you what people hope for.
 
 ## 1. Valhalla
 
-*Iron blue and firelight. A hall so long its end is lost in smoke, roofed with shields. Odin's high seat stands empty: no god is shown. (1.5 s)*
+*Iron blue and firelight. A hall so long its end is lost in smoke. Odin's high seat stands empty: no god is shown. (1 s)*
 
-**GHOST:** The roof is made of shields! [V1]
-**ANGEL:** Valhalla. In the old Norse poems, warriors slain in battle are brought here. [V2]
+**GHOST:** Where are we? The whole roof is made of shields! [V1]
+**ANGEL:** This is Valhalla, from the old Norse poems. Warriors who die in battle are brought here, and every day they fight each other all over again. [V2] [V3]
 
-*The courtyard. Hundreds of small figures crash together in sparks. (2 s)*
+*Under the talk: hundreds of small figures crash together in sparks.*
 
-**ANGEL:** All day, they fight. By evening they ride home, friends again. [V3]
-**GHOST:** They were just killing each other!
-**ANGEL:** And now they're pouring the drinks.
+**GHOST:** Why would anyone want to do that forever?
+**ANGEL:** Because every evening they ride home as friends, and feast together. They're getting ready for Ragnarok, the last great battle, when all of them will be needed. [V3] [V5]
 
-*The feast. Two who were fighting, laughing. One boar feeds the whole hall, and is whole again by the next evening [V4]: shown, not said. (2 s)*
+*Under the talk: the feast. One boar feeds the whole hall, and is whole again behind them [V4]. Then the hall's 540 doors from outside, glowing in a row to the horizon [V5].*
 
-**ANGEL:** They're getting ready. When the last battle comes, Ragnarok, five hundred and forty doors will open. [V5]
-
-*The doors, seen from outside, glowing in a row to the horizon. Quiet. (1.5 s)*
-
-**ANGEL:** Not everyone comes here. The old texts send half the slain to Freyja's field, and most of the dead to Hel. People who honour these gods today don't all agree, either. [V6] [V7] [V8]
-**GHOST:** On Earth, I was scared nothing I did would matter. Here, they're all needed.
-**ANGEL:** Glory.
+**GHOST:** Does everyone come here?
+**ANGEL:** No, and even the old texts disagree. Some send half the slain to Freyja's field, and most people to a place called Hel. People who honour these gods today see it in different ways, too. [V6] [V7] [V8]
+**GHOST:** On Earth I was scared that nothing I did would ever matter. Here, everyone is counted on.
+**ANGEL:** That's the longing for glory: to do something brave, and have it mean something.
 
 ## 2. Jannah
 
-*The noise stops as the door shuts. Deep green, white blossom, gold dawn. Four rivers, each its own colour. No people are shown, and no holy figures. (2 s)*
+*The noise stops as the door shuts. Deep green, white blossom, gold dawn. Four rivers, each its own colour. No people are shown, and no holy figures. (1.5 s)*
 
-**GHOST:** *(whispering)* It's so quiet.
-**ANGEL:** Jannah. The Garden. The Qur'an tells of rivers of water, of milk, of wine, of honey. [J1]
+**GHOST:** It's so peaceful here. I'm not even tired, and I think I've been tired since I was nine.
+**ANGEL:** This is Jannah, the Garden. The Qur'an describes rivers of water, milk, wine and honey. Nobody is ever weary, old grudges are gone, and the word you hear is "peace." [J1] [J2] [J3] [J4]
 
-*The ghost floats along on its back, arms out. (1 s)*
+*Under the talk: the ghost floats along the water on its back, arms out.*
 
-**GHOST:** I'm not tired. I think I've been tired since I was nine.
-**ANGEL:** No weariness touches anyone here. No old grudges, either. [J2] [J3]
-**ANGEL:** The word you hear is "peace." [J4]
-**GHOST:** Are the rivers real?
-**ANGEL:** Many Muslims say yes, real rivers. Some say a likeness, for something words can't hold. No eye has seen it, the tradition says. [J5] [J6]
-**GHOST:** Then what am I looking at?
-**ANGEL:** A picture.
+**GHOST:** Are those real rivers?
+**ANGEL:** Many Muslims believe they are. Others say they're a likeness of something too good for words. There's a saying that no eye has ever seen what's waiting, so think of this as only a picture. [J5] [J6]
+**GHOST:** Is the garden the best part?
+**ANGEL:** The Qur'an says one thing is even greater than the garden, and that's God being pleased with you. [J7]
 
 *Blossom falls. (1 s)*
 
-**ANGEL:** And greater than the garden, it says, is God being pleased with you. [J7]
-**GHOST:** On Earth, I always said I'd rest when I was finished.
-**ANGEL:** Were you ever finished?
-**GHOST:** ...No.
-**ANGEL:** Rest.
+**GHOST:** On Earth, I kept saying I'd rest once I'd finished everything. I never finished.
+**ANGEL:** That's the longing for rest: to put everything down at last, and be at peace.
 
 ## 3. The Christian heaven
 
-*Before dawn, a grey valley, bare trees. Then a city of light settles into it like snow. Its gates stand open. Everything the light touches turns green. (2 s)*
+*A grey valley before dawn. A city of light settles into it like snow, its gates standing open. Everything the light touches turns green. (1.5 s)*
 
-**GHOST:** Where's the light coming from? There's no sun.
-**ANGEL:** It doesn't need one. In Revelation, God is the light. [C1]
-**GHOST:** Can I see?
-**ANGEL:** Not in a picture.
+**GHOST:** Everything's glowing, but I can't see a sun anywhere.
+**ANGEL:** This is the heaven many Christians hope for. The Book of Revelation says God is its light. [C1]
+**GHOST:** Can I see God?
+**ANGEL:** That's not something I can show you in a picture. But for many Christians, that's what heaven is: being with God, completely known and completely loved. [C2] [C3] [C4]
+**GHOST:** Even the parts of me I'd rather hide?
+**ANGEL:** Even those. And the story doesn't end with leaving Earth behind. It ends with the Earth made new, and every tear wiped away. [C5]
 
-*They go in through a gate. Behind them it stays open. (1 s)*
+*Under the talk: a dead tree beside the ghost comes into leaf.*
 
-**ANGEL:** For many Christians, heaven isn't a place first. It's being with God. Known completely. [C2] [C3]
-**GHOST:** Even the bad parts?
-**ANGEL:** And loved. [C4]
+**GHOST:** Who gets to come?
+**ANGEL:** Christians disagree about that. Some believe souls are made clean first, some that the dead sleep until that day, and some hope nobody will be left out. [C6] [C7] [C8]
 
-*A dead tree beside the ghost comes into leaf. (1 s)*
-
-**ANGEL:** The story doesn't end with leaving Earth. It ends with Earth made new. No more death. Every tear wiped away. [C5]
-**ANGEL:** Christians differ on who comes, and when. Some teach a cleansing first. Some, a long sleep. Some hope no one is left outside. [C6] [C7] [C8]
-
-*By the gate, someone small is waiting. Someone else starts to run. We do not see their faces. (2.5 s)*
+*By the gate, someone small is waiting. Someone else starts to run. We do not see their faces. (1.5 s)*
 
 **GHOST:** I used to wonder if anyone who really knew me would stay.
-**ANGEL:** Love.
+**ANGEL:** That's the longing for love: to be fully known, and never left.
 
 ## 4. The heaven of the Thirty-Three
 
-*Rose, turquoise and gold. A palace on a mountaintop above the clouds. Flowers that never touch the ground. Music from everywhere. (1.5 s)*
+*Rose, turquoise and gold. A palace on a mountaintop above the clouds, flowers in the air, music from everywhere. (1 s)*
 
-**GHOST:** Oh, I could stay here forever.
-**ANGEL:** You could stay a long time. This is the heaven of the Thirty-Three, one of many in Buddhist teaching. One day here is a hundred years on Earth. [B1] [B2]
+**GHOST:** Flowers, music, a palace in the clouds! I could stay here forever.
+**ANGEL:** You could stay a very long time. This is the heaven of the Thirty-Three, one of many in Buddhist teaching, and a single day here lasts a hundred years on Earth. [B1] [B2]
 
-*The ghost, garlanded, is delighted. Then one flower in a god's garland browns. (1.5 s)*
+*One flower in a god's garland browns. (1 s)*
 
-**GHOST:** Is it meant to do that?
-**ANGEL:** It's the first sign. The bliss is real, and it ends. Then they're born again. Not a soul moving house, Buddhists say. One flame lighting another. [B3] [B4] [B5]
+**GHOST:** Then why is that god's garland wilting?
+**ANGEL:** Because even this ends. Soon that god will die and be born again. Buddhists don't say a soul moves on. It's more like one flame lighting another. [B3] [B4] [B5]
+**GHOST:** Where would you even want to go, after this?
+**ANGEL:** The other gods wish them a good place to be born, and to them, that means a human life. [B6]
 
-*The others gather round the fading god, unafraid. (1 s)*
+*The ghost looks down through the clouds. Far below, very small, blue. (1 s)*
 
-**ANGEL:** When one fades, the others wish them a good place to go next.
-**GHOST:** Where's better than here?
-**ANGEL:** Among humans. [B6]
-
-*The ghost looks down through the clouds. Far below, very small, blue. (1.5 s)*
-
-**ANGEL:** Some Buddhists see these realms as places, some as states of mind. Either way, it isn't the goal. The goal is to be free of the whole wheel. [B7] [B8]
+**GHOST:** They want to be human?
+**ANGEL:** Yes, because there you can learn to be free of rebirth altogether, and that's the real goal. Some Buddhists see these heavens as states of mind, not places. [B6] [B7] [B8]
 **GHOST:** On Earth, every good afternoon ended too soon. I just wanted one to last.
-**ANGEL:** Pleasure.
+**ANGEL:** That's the longing for pleasure: for the good part to go on and on.
 
 ## 5. The secular utopia
 
-*An ordinary morning. Clean clay and leaf green, laundry, trams, a school, a long shared table. The only door that opens at street level. (1.5 s)*
+*An ordinary morning. Clean clay and leaf green, laundry, trams, a school, a long shared table. The only door that opens at street level. (1 s)*
 
-**GHOST:** This one's just... Earth.
-**ANGEL:** One day, maybe. No heaven, no gods needed. Only people, being fair to each other. [U1]
-**GHOST:** Who's in charge?
-**ANGEL:** One philosopher had an idea. Write the rules before you know who you'll be. [U2]
+**GHOST:** This one just looks like Earth.
+**ANGEL:** It is Earth, the way it could be one day. It needs no god and no afterlife, only people who have learned to be fair to each other. [U1]
+**GHOST:** How did they decide what's fair?
+**ANGEL:** One philosopher had an idea. Imagine writing the rules before you know who you're going to be. [U2]
 
-*A curtain crosses the ghost. It comes out a baby, a baker, someone using a wheelchair, someone very old. (2 s)*
+*A curtain crosses the ghost. It comes out a baby, a baker, someone using a wheelchair, someone very old. (1.5 s)*
 
-**GHOST:** So I'd make it good for everyone. In case I'm anyone.
-**GHOST:** And they live forever?
-**ANGEL:** No. See her? She's planting a tree she'll never sit under. [U3]
-**GHOST:** Then why plant it?
-**ANGEL:** Someone will.
-
-*A child sits down exactly where the shade will be. (1.5 s)*
-
-**ANGEL:** Its dreamers disagree, too. How equal? How free? And many believers want it as well. The word utopia means "no place." [U4] [U5] [U6]
-**GHOST:** On Earth, so much came down to where you were born.
-**ANGEL:** Justice.
+**GHOST:** Then I'd have to make it good for everybody, because I could be anybody!
+**ANGEL:** Exactly. They don't live forever, though. That woman is planting a tree she'll never sit under, so that somebody else can. [U3]
+**GHOST:** Does everyone agree on how to build it?
+**ANGEL:** Not at all. They argue about how equal it should be, and how free, and plenty of religious people want to build it too. The word "utopia" really means "no place." [U4] [U5] [U6]
+**GHOST:** On Earth, so much depended on where you were born. I always hated that.
+**ANGEL:** That's the longing for justice: for everyone to get a fair chance.
 
 ## The question
 
-*Back in paradise. The five doors stand open behind them, five colours on the ghost. (2 s)*
+*Back in paradise. The five doors stand open behind them, five colours on the ghost. (1 s)*
 
-**GHOST:** Glory. Rest. Love. Pleasure. Justice. I ached for every one of those.
-**ANGEL:** Most people do.
+**GHOST:** Glory, rest, love, pleasure, justice. When I was alive, I ached for every one of those.
+**ANGEL:** Most people do, whatever they believe.
 **GHOST:** If I stay up here, will I forget why I wanted this?
 
-*The angel does not answer. One by one, the doors close. (2.5 s)*
+*One by one, the doors close. (1.5 s)*
+
+**ANGEL:** I could tell you, but it's easier to show you.
 
 ## Ending (as written)
 
