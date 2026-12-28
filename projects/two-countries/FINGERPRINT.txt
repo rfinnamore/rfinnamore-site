@@ -1,1 +1,2 @@
 8b41711b78b1628c0abfb54334bff9f92e3d2e40c5b2b788f05c502b677a649a  rules.json  frozen 2026-12-28T20:15:01Z, before the first official run
+32e1f6e2f59fc12bbcb16f5ad56054178c29ad86ad0e17ae379e1a194fa03869  rules_merge.json  frozen 2026-12-28T20:39:33Z, after official seeds 1 and 2 ended in peace, before any merged run with AI leaders. rules.json unchanged.

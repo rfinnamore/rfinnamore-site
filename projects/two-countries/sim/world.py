@@ -11,7 +11,7 @@ mean = lambda xs, d=0.0: (sum(xs)/len(xs)) if xs else d
 TRAITS = ("courage", "ambition", "empathy", "loyalty", "curiosity", "temper")
 
 class House:
-    __slots__ = ("id", "c", "members", "savings", "z", "share")
+    __slots__ = ("id", "c", "members", "savings", "z", "share", "tmp")
     def __init__(s, id, c, z): s.id, s.c, s.members, s.savings, s.z, s.share = id, c, [], 0.0, z, 1.0
 
 class Citizen(mesa.Agent):
@@ -97,7 +97,7 @@ class World(mesa.Model):
         w.history = []                           # public dealings between the countries, known to both leaders
         c = w.R["countries"]
         w.O, w.C = Country("O", c["socialist"]), Country("C", c["capitalist"])
-        w.contact = False
+        w.contact = False; w.union = None; w.chief = None; w.breakaway = False
         t = w.R["timeline"]
         w.d0 = w.random.randint(*t["drought_start_years"]); w.d1 = w.d0 + w.random.randint(*t["drought_length_years"]) - 1
         w.end_year = t["last_year"]
@@ -153,7 +153,7 @@ class World(mesa.Model):
         return clip(0.75*p.griev + 0.35*max(0, -p.opinion) + 0.30*(1-p.need["food"]) + 0.25*(p.temper-0.5) + 0.15*(p.ambition-0.5) - 0.35*(p.empathy-0.5) - 0.2*max(0, p.opinion))
     def elect(w, c, why):
         old = c.leader
-        cand = [p for p in c.people if 28 <= p.age() <= 62 and p is not old and p.away == 0] or [p for p in c.adults() if p is not old]
+        cand = [p for p in c.people if 28 <= p.age() <= 62 and p is not old and p is not w.chief and p.away == 0] or [p for p in c.adults() if p is not old and p is not w.chief]
         kids = [k for k in (old.kids if old else [])]
         def standing(p): return .3*p.courage+.3*p.empathy+.35*p.ambition+.25*p.loyalty+.04*len(p.friends)+(.25 if p in kids else 0)+(.1 if p.need["status"] > .7 else 0)
         cand = sorted(cand, key=lambda p: (-standing(p), p.id))[:5]
@@ -392,8 +392,8 @@ class World(mesa.Model):
             if c.protest > P["protest_needs_share_of_adults"]:
                 c.protest_years += 1
                 head = max(angry, key=lambda p: (p.temper+p.courage-p.trust, p.id))
-                if c.protest_years == 1: w.log("protest", f"{len(angry)} people of {c.name} protest against {c.leader.name}, led by {head.name}", c, [head, c.leader], 1, n=len(angry))
-                if c.protest_years >= P["protest_years_to_fall"] and not c.ruled_by:
+                if c.protest_years == 1: w.log("protest", f"{len(angry)} people of {c.name} protest against {(w.chief or c.leader).name}, led by {head.name}", c, [head, w.chief or c.leader], 1, n=len(angry))
+                if c.protest_years >= P["protest_years_to_fall"] and not c.ruled_by and not w.union:
                     o = c.leader; w.log("leader_falls", f"{o.name} is driven from office in {c.name} by {len(angry)} protesters led by {head.name}", c, [o, head], 3, n=len(angry)); w.elect(c, "after a revolt")
             else: c.protest_years = 0
     def offices(w):
@@ -453,7 +453,7 @@ class World(mesa.Model):
             cap = G["emigration_cap"]*len(c.people); n = 0
             for h in sorted(c.houses, key=lambda h: h.id):
                 ad = [p for p in h.members if p.age() >= 16]
-                if not ad or any(p in (c.leader, c.pathfinder) for p in ad) or n >= cap: continue
+                if not ad or any(p in (c.leader, c.pathfinder) or p is w.chief for p in ad) or n >= cap: continue
                 bel = mean([p.other_food for p in ad if p.other_food is not None], None)
                 if bel is None: continue
                 gap = min(bel, 1.6)-min(h.share, 1.6)

@@ -15,9 +15,9 @@ def who(w, p):
     pa = [q for q in p.parents() if q.dead is None]
     if pa: fam.append("your parent" + ("s " if len(pa) > 1 else " ") + " and ".join(q.first for q in pa))
     away = [k for k in p.close_kin() if k.c is not c]
-    s = f"You are {p.name}, {p.age()} years old, of the country {c.name}. You are {traits(p)}. " + WAY[c.shared()].format(n=c.name)
+    s = f"You are {p.name}, {p.age()} years old, of the {'people of' if w.union else 'country'} {c.name}. You are {traits(p)}. " + (w.union_words() if w.union else WAY[c.shared()].format(n=c.name))
     s += "\nYour family: " + ("; ".join(fam) if fam else "no close family living") + "."
-    if away: s += " Living in the other country: " + ", ".join(f"{k.first}" for k in away[:4]) + "."
+    if away: s += (" Living in the other people's town: " if w.union else " Living in the other country: ") + ", ".join(f"{k.first}" for k in away[:4]) + "."
     m = p.strongest(5)
     if m: s += "\nWhat you carry with you:\n" + "\n".join(f"- {x['text']}" for x in m)
     return s

@@ -1,0 +1,22 @@
+{
+ "_about": "The sudden merger. Added on top of rules.json, which is unchanged. The same for both peoples. Written before any merged run with AI leaders.",
+ "branch": {"official_seed": 1, "why_this_seed": "the first official seed, not chosen for its story", "merge_year": 110, "why_this_year": "ten years after contact and before the drought, so the drought tests the new country", "last_year": 200},
+ "told_to_people": "This spring, without warning, a decree from outside that no one here asked for and no one could refuse made the two countries one.",
+ "leader": "All adults of both peoples elect one leader. Each people keeps a speaker. People lean toward candidates of their own people.",
+ "own_people_lean": 0.25,
+ "food_rules": {
+  "share_all": {"common_part": 1.0, "effort": 0.90, "invention_per_year": 0.0030, "words": "every harvest goes into common storehouses and is shared out almost evenly"},
+  "keep_own": {"common_part": 0.0, "effort": 1.00, "invention_per_year": 0.0045, "words": "every family keeps what its own fields yield"},
+  "half": {"common_part": 0.5, "effort": 0.95, "invention_per_year": 0.00375, "words": "half of every harvest goes into common storehouses and is shared evenly, and each family keeps the other half"}
+ },
+ "valley": "All of it is farmed, by both peoples in proportion to their numbers.",
+ "craft_mixing_per_year": 0.10,
+ "changed_ways": {"trust_loss": 0.15, "lost_savings_grievance": 0.20, "gain_trust": 0.10, "habit_fades_over_years": 15},
+ "mixing": {"cross_friend_chance": 0.05, "friend_warms": 0.03, "envy_gap": 0.20, "envy_cools": 0.04, "envy_grievance": 0.02},
+ "wants_out": {"loyalty": 0.35, "grievance": 0.50, "dislike": 0.35, "distrust": 0.35, "foreign_ways": 0.25, "cross_tie": -0.15, "liking": -0.20, "line": 0.35},
+ "speaker_replaced": {"wants_out_share": 0.60, "years": 3},
+ "equal_say": {"trust": 0.08, "grievance_factor": 0.8}, "guards_in_town": {"trust": -0.05, "grievance": 0.05, "raid_chance_factor": 0.4},
+ "decisions": {"every_years": 4, "every_years_after_drought": 10, "every_year_in_drought": true, "extra": "after killings, a new leader or speaker, or when over half of a people newly want out"},
+ "if_it_breaks": "Each people goes back to its old ways, stores are split by headcount and rules.json applies again. If the leader sends an army to stop it, the war rules of rules.json apply.",
+ "new_ai_calls_cap": 100
+}

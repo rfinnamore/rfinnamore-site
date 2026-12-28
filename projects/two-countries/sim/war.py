@@ -7,16 +7,17 @@ class Side: pass
 
 class WarMixin:
     # sites: 0 Ostrel town, 1 Ostrel hills, 2 ford, 3 Calder hills, 4 Calder town
-    def start_war(w, c):
+    def start_war(w, c, answered=False):
         o = w.other(c); W = w.R["war"]
         if w.treaty: w.break_treaty(c)
         war = w.war = Side(); war.start, war.aggressor, war.pos, war.n, war.battles, war.dead, war.end = w.year, c, 2, 0, [], {"O": [], "C": []}, None
         war.army = {"O": [], "C": []}; war.gen = {}; war.offers = []; war.held = {}; war.said = []; war.season_log = []; war.vol = {}; war.no_fight = 0; war.last_battle = None
         w.trade = False; w.proposals = []
-        w.log("war_begins", f"{c.leader.name} of {c.name} calls an army to take the valley", c, [c.leader], 3); w.history.append(f"year {w.year}: {c.leader.name} of {c.name} marched for the valley")
+        w.log("war_begins", f"{c.leader.name} of {c.name} calls an army to {'force the two peoples back together' if w.breakaway else 'take the valley'}", c, [c.leader], 3); w.history.append(f"year {w.year}: {c.leader.name} of {c.name} {'marched to force the two peoples back together' if w.breakaway else 'marched for the valley'}")
         w.muster(c, True)
         n = len(war.army[c.k]); w.spread(o, "march", max(5, n), [w.random.choice(o.adults()) for _ in range(3)])
         o.leader.est = dict(year=w.year, pop=o.leader.est.get("pop", "unknown")) if o.leader.est else {}
+        if answered: return w.muster(o, False)
         # the other leader answers before anyone fights
         s = T.who(w, o.leader) + f"\n\nIt is year {w.year}. You lead {o.name}. {c.leader.name} of {c.name} is marching to take the whole valley. " + (o.leader.heard[-1]["text"] if o.leader.heard else "") + ".\nYou know this:\n" + T.country(w, o) + "\n\n" + T.valley(w, o) + "\n" + T.est(o.leader) + "\n\nDealings so far:\n" + "\n".join("- "+h for h in w.history[-9:])
         opts = ["fight: call your people to arms and meet them", "yield: give up the valley and keep your people home"]; w.random.shuffle(opts)
@@ -126,7 +127,7 @@ class WarMixin:
         o_town = (war.pos == 4 and c.k == "O") or (war.pos == 0 and c.k == "C")
         acts = {"press": "attack" + (" their town" if o_town else ""), "hold": "hold your ground and let them come", "withdraw": "pull your army back toward home", "surrender": "surrender"}
         ks = list(acts); r.shuffle(ks); of = [x for x in war.offers if x["to"] == c.k]
-        s = T.who(w, L) + f"\n\nYou lead {c.name} in a war with {o.name} over the river valley. " + w.view(c) + "\n\nAt home:\n" + T.country(w, c) + "\n\nHow it came to this:\n" + "\n".join("- "+h for h in w.history[-8:])
+        s = T.who(w, L) + f"\n\nYou lead {c.name} in a war with {o.name} over {'whether the two peoples stay one country' if w.breakaway else 'the river valley'}. " + w.view(c) + "\n\nAt home:\n" + T.country(w, c) + "\n\nHow it came to this:\n" + "\n".join("- "+h for h in w.history[-8:])
         ld = [d for d in w.decisions if d["leader"] == L.id][-2:]
         if ld: s += "\n\nWhat you decided before:\n" + "\n".join(f"- year {d['year']}: {', '.join(d['did'])} (\"{d['why'][:140]}\")" for d in ld)
         if of: s += f"\n\n{o.leader.name} offers peace: you would keep {round(100-100*of[0]['share'])} parts in 100 of the valley, they {round(100*of[0]['share'])}. Message: \"{of[0]['say']}\""
@@ -157,7 +158,7 @@ class WarMixin:
         town = war.pos == (4 if c.k == "O" else 0); P = dict(W["plans_attack"] if attacking else W["plans_defend"])
         if attacking and not town: P.pop("siege")
         ks = list(P); w.random.shuffle(ks); what = {0: "a town", 4: "a town", 1: "steep hills", 3: "steep hills", 2: "the river ford"}[war.pos]
-        s = T.who(w, g) + f"\n\nYou are the general of {c.name} in a war with {w.other(c).name} over the river valley. " + w.view(c) + f"\n\nYou must {'attack them across' if attacking else 'defend'} {what} now." + (" The town has a wall." if war.pos in (0, 4) and (w.O if war.pos == 0 else w.C).wall else "")
+        s = T.who(w, g) + f"\n\nYou are the general of {c.name} in a war with {w.other(c).name} over {'whether the two peoples stay one country' if w.breakaway else 'the river valley'}. " + w.view(c) + f"\n\nYou must {'attack them across' if attacking else 'defend'} {what} now." + (" The town has a wall." if war.pos in (0, 4) and (w.O if war.pos == 0 else w.C).wall else "")
         kin = [k for k in g.close_kin() if k in war.army[w.other(c).k]]
         if kin: s += f" You know that {kin[0].name}, your own kin, stands on the other side."
         s += "\nChoose a plan:\n" + "\n".join(f"- {k}: {P[k]}" for k in ks) + "\n\nJSON: {\"plan\": \"one of the names above\", \"why\": \"at most 30 words\", \"say\": \"your words to the fighters before it starts, at most 35 words\"}"

@@ -7,3 +7,7 @@
 {"kind": "two connection tests of claude -p", "calls_total": 2}
 {"kind": "official", "at": "2026-12-28 20:21:09", "rules_sha": "8b41711b78b1628c0abfb54334bff9f92e3d2e40c5b2b788f05c502b677a649a", "code_sha": "9c9b89eb9d1023aac66e115c14c71b49dd03b4f78db59a0b2f008ec18cbc440e", "seconds": 365, "calls_total": 85, "error": null, "seed": 1, "last_year": 200, "wars": [], "real_war": false, "pop": {"Ostrel": 1063, "Calder": 992}, "calls": 83}
 {"kind": "official", "at": "2026-12-28 20:25:46", "rules_sha": "8b41711b78b1628c0abfb54334bff9f92e3d2e40c5b2b788f05c502b677a649a", "code_sha": "9c9b89eb9d1023aac66e115c14c71b49dd03b4f78db59a0b2f008ec18cbc440e", "seconds": 274, "calls_total": 149, "error": null, "seed": 2, "last_year": 200, "wars": [], "real_war": false, "pop": {"Ostrel": 1005, "Calder": 727}, "calls": 64}
+{"kind": "merger: development sweep, stand-in leaders", "seeds": [9700, 9723], "errors": 24}
+{"kind": "merger: development sweep, stand-in leaders", "seeds": [9700, 9723], "errors": 8}
+{"kind": "merger: development sweep, stand-in leaders", "seeds": [9800, 9823], "errors": 0}
+{"kind":"merger: automated tests and prompt previews, stand-in leaders","seeds":"9750-9764"}
