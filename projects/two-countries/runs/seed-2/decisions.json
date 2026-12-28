@@ -1,0 +1,732 @@
+[
+ {
+  "year": 100,
+  "country": "Ostrel",
+  "leader": 708,
+  "name": "Bram Isdal",
+  "did": [
+   "settle_valley",
+   "offer_split 50"
+  ],
+  "why": "Our numbers grow and the stores are thin. The valley lies empty. Better to plough now and agree a fair line while we are strangers without grudges. Spears worry me, and I want to know these people.",
+  "say": "The valley is wide enough for two peoples. Some of us will plough a part of it this year, and I will offer Calder half, fairly, before anyone quarrels over it.",
+  "trigger": "first_contact"
+ },
+ {
+  "year": 100,
+  "country": "Calder",
+  "leader": 652,
+  "name": "Maud Jessop",
+  "did": [
+   "accepted split",
+   "settle_valley",
+   "offer_trade"
+  ],
+  "why": "Half that black earth without a blow, and we've not turned one sod of it. Get our ploughs in while the offer's warm. And I want to know these Ostrel folk, and how their barns work.",
+  "say": "Ostrel offers us half the valley, and I've said yes. Who'll take a plough down there? We'll offer them trade besides. Good neighbours, and our children fed.",
+  "trigger": "first_contact"
+ },
+ {
+  "year": 100,
+  "country": "Ostrel",
+  "leader": 708,
+  "name": "Bram Isdal",
+  "did": [
+   "accepted trade"
+  ],
+  "why": "Our stores hold two months and the harvest was poor. Trade can fill the gap, and teaches me who these Calder folk are. Their ploughing talk I will watch, not quarrel over on hearsay.",
+  "say": "Maud Jessop of Calder offers to trade food and crafts, and I have said yes. A neighbour who barters with us is better known than feared.",
+  "trigger": "answer"
+ },
+ {
+  "year": 104,
+  "country": "Ostrel",
+  "leader": 708,
+  "name": "Bram Isdal",
+  "did": [
+   "settle_valley"
+  ],
+  "why": "Our numbers grow and our own half lies partly unploughed. Better to fill it while the peace holds. It stays within the fifty agreed, so Calder has no just grievance.",
+  "say": "We are more mouths each year. Some families will plough further into our half of the valley. Our half, no more. We keep our word to Calder.",
+  "trigger": null
+ },
+ {
+  "year": 104,
+  "country": "Calder",
+  "leader": 652,
+  "name": "Maud Jessop",
+  "did": [
+   "settle_valley",
+   "send_gift"
+  ],
+  "why": "Black earth still lies empty, and we grow in number. Our half should be under our plough before it's taken. Ostrel eat poorly, and a gift may keep them friends and show me how they live.",
+  "say": "Half the valley is ours by word given, so let's plough it. And Ostrel go hungrier than we do. We'll send them bread, as Nathan Stroud's house once fed us.",
+  "trigger": null
+ },
+ {
+  "year": 108,
+  "country": "Calder",
+  "leader": 652,
+  "name": "Maud Jessop",
+  "did": [
+   "send_gift"
+  ],
+  "why": "Our half is all but ploughed, and I gave my word on it. I'd dearly love more earth, but Ostrel go hungry, and I remember Abel. Friends fed now may open other doors. I want to know them.",
+  "say": "Harvest was rich, and over the hills they eat thin. Nathan Stroud's house fed us once. Spare what you can for Ostrel. Our half we keep, and our word with it.",
+  "trigger": null
+ },
+ {
+  "year": 108,
+  "country": "Ostrel",
+  "leader": 708,
+  "name": "Bram Isdal",
+  "did": [
+   "send_gift"
+  ],
+  "why": "Twice they fed us and we gave nothing back. Our barns can spare it. A friend beyond the river is worth more than grain, and my bearers can see how Calder truly lives. The valley stays as agreed.",
+  "say": "Calder has twice sent us food. This year the harvest was good to us, and we will send some back. Good neighbours do not only take.",
+  "trigger": null
+ },
+ {
+  "year": 112,
+  "country": "Ostrel",
+  "leader": 708,
+  "name": "Bram Isdal",
+  "did": [
+   "offer_split 50"
+  ],
+  "why": "Both sides now plough the same ground, and quarrels start that way. We gave our word on half. Better to mark it while we are friends. My own settling helped crowd it.",
+  "say": "Our ploughs and Calder's now cross. I will ask them to walk the valley with us and mark it, half and half, as we agreed.",
+  "trigger": null
+ },
+ {
+  "year": 112,
+  "country": "Calder",
+  "leader": 652,
+  "name": "Maud Jessop",
+  "did": [
+   "accepted split",
+   "send_gift"
+  ],
+  "why": "I want more earth, always have. But I gave my word on half, Bram offers it again, and Ostrel eat worse than us. Nathan's house fed us once. Fed neighbours don't come with spears.",
+  "say": "Half is ours and half is theirs, as I swore. Where our furrows cross, we'll draw them back. Ostrel are hungry, so a cart goes over. I remember year 89.",
+  "trigger": null
+ },
+ {
+  "year": 115,
+  "country": "Ostrel",
+  "leader": 708,
+  "name": "Bram Isdal",
+  "did": [
+   "ration"
+  ],
+  "why": "Three months in store and no knowing when rain comes. Ploughing more of the valley would break my word and sour Calder, who fed us. Tighten belts first, while people still trust me.",
+  "say": "The rains have failed us and the barns run low. From today we all eat less, my own house the same as yours. Better hungry a little now than starving later.",
+  "trigger": null
+ },
+ {
+  "year": 115,
+  "country": "Calder",
+  "leader": 652,
+  "name": "Maud Jessop",
+  "did": [
+   "ration",
+   "offer_split 50"
+  ],
+  "why": "Six months in the barns and one already dead. I remember Abel. Our ploughs cross theirs, and hungry neighbours quarrel over furrows. I want that black earth, but I gave my word.",
+  "say": "Everyone eats less from today, my house too. No rains we can count on. I'll go to Ostrel, mark our half clearly, and learn how they keep fed.",
+  "trigger": null
+ },
+ {
+  "year": 115,
+  "country": "Ostrel",
+  "leader": 708,
+  "name": "Bram Isdal",
+  "did": [
+   "accepted split"
+  ],
+  "why": "This is the very split I offered and gave my word on. Calder has fed us, and most here want no fighting. Three months' food is thin, but quarrelling over ground would leave us thinner.",
+  "say": "Maud Jessop offers what we agreed: half the valley each. I have said yes. We keep our word, tighten our belts, and work the river fields well.",
+  "trigger": "answer"
+ },
+ {
+  "year": 116,
+  "country": "Calder",
+  "leader": 652,
+  "name": "Maud Jessop",
+  "did": [
+   "ration"
+  ],
+  "why": "Rain may not come, and sixteen months goes fast. I still want more of that black earth, but I gave my word on half. Better we tighten our belts now than quarrel or bury another Abel.",
+  "say": "We keep our word to Ostrel. But the sky's given us nothing, so every table eats smaller, mine too. Full barns, look to your neighbours. Nathan's house once fed us.",
+  "trigger": null
+ },
+ {
+  "year": 116,
+  "country": "Ostrel",
+  "leader": 708,
+  "name": "Bram Isdal",
+  "did": [
+   "ration",
+   "send_gift"
+  ],
+  "why": "Rain may not return, so seven months must stretch. Calder fed us three times; we repaid once. They likely eat worse, and hungry neighbours with spears break agreements. A gift may hold the split.",
+  "say": "We eat a little less, all alike, me too. And a share goes to Calder. They fed us in leaner days, and I would have them friends while the rain stays away.",
+  "trigger": null
+ },
+ {
+  "year": 117,
+  "country": "Calder",
+  "leader": 652,
+  "name": "Maud Jessop",
+  "did": [
+   "ration"
+  ],
+  "why": "Five dead while some barns stay full. I won't bury more. I hunger for that black earth, but I gave my word, and Ostrel eats worse than we do. No gift this year.",
+  "say": "Five of ours starved. Every table eats less, mine first, and full barns help empty ones get through. The rains may not come. We keep our word on the valley.",
+  "trigger": null
+ },
+ {
+  "year": 117,
+  "country": "Ostrel",
+  "leader": 708,
+  "name": "Bram Isdal",
+  "did": [
+   "ration",
+   "offer_split 50"
+  ],
+  "why": "One month's food, and no sure rain. Our ploughs cross theirs, against my word. Better to mend that now, while they are friendly, than quarrel hungry. No gift this year; we cannot spare it.",
+  "say": "We have a month put by, so we all eat less, me the same as you. I'll ask Calder to mark the valley in halves again, before furrows become quarrels.",
+  "trigger": null
+ },
+ {
+  "year": 117,
+  "country": "Calder",
+  "leader": 652,
+  "name": "Maud Jessop",
+  "did": [
+   "accepted split"
+  ],
+  "why": "Half is what I promised, and Ostrel has sent us bread when they eat worse than us. I still want that black earth, but six spears and hungry neighbours make a poor quarrel.",
+  "say": "Bram offers half and half, and I've said yes. We gave our word before and we'll hold it. Now let's see that no house starves beside a full barn.",
+  "trigger": "answer"
+ },
+ {
+  "year": 118,
+  "country": "Ostrel",
+  "leader": 708,
+  "name": "Bram Isdal",
+  "did": [
+   "ration"
+  ],
+  "why": "One month put by, and two already dead of hunger. No gift we can spare. More ploughs would break my word to Calder, and spears or walls feed nobody. Stretch what we have.",
+  "say": "The store holds one month. From today we all eat less, me the same as you. We keep our bargain with Calder and tend the river fields well.",
+  "trigger": null
+ },
+ {
+  "year": 118,
+  "country": "Calder",
+  "leader": 652,
+  "name": "Maud Jessop",
+  "did": [
+   "ration"
+  ],
+  "why": "Four dry years, and I've buried another. I still covet that black earth, but I gave my word. Full barns can stretch further. I can't spare Ostrel a gift, much as it shames me.",
+  "say": "Every table eats less, mine and my daughters' too, full barn or thin. No one knows when rain comes. We keep our word on the valley. Neighbours, look to the hungry.",
+  "trigger": null
+ },
+ {
+  "year": 121,
+  "country": "Calder",
+  "leader": 910,
+  "name": "Una Jessop",
+  "did": [
+   "offer_split 50"
+  ],
+  "why": "We both plough the same furrows, and that breeds quarrels. We're past our half too. Ostrel has dealt fairly before, and a whisper through five mouths is no cause for anger. No gift while one of ours starved.",
+  "say": "We gave our word on half, and we plough beyond it. I'll ask Ostrel to mark the line with us again. And no one here should starve beside a full barn.",
+  "trigger": null
+ },
+ {
+  "year": 121,
+  "country": "Ostrel",
+  "leader": 708,
+  "name": "Bram Isdal",
+  "did": [
+   "accepted split",
+   "send_gift"
+  ],
+  "why": "Half is fair, and our own ploughs have strayed past it too. Talk of their creeping furrows comes through many mouths. We can spare a little, and a friendly Una may teach me more of Calder.",
+  "say": "Una Jessop offers half and half, and I've said yes. Our ploughs will keep to our half. We send food with my answer, as neighbours should.",
+  "trigger": null
+ },
+ {
+  "year": 124,
+  "country": "Ostrel",
+  "leader": 1042,
+  "name": "Vigdis Lindmo",
+  "did": [
+   "offer_split 50",
+   "ration"
+  ],
+  "why": "Both of us plough past the halves, and quarrels start there. Six months' food is thin after a poor harvest. Calder once fed us, and Corin lives among them. Talk first.",
+  "say": "The harvest was poor, so we all eat a little less, me and mine the same. And I will ask Calder to settle the halves again, before our ploughs cause a quarrel.",
+  "trigger": null
+ },
+ {
+  "year": 124,
+  "country": "Calder",
+  "leader": 910,
+  "name": "Una Jessop",
+  "did": [
+   "accepted split",
+   "wait"
+  ],
+  "why": "Half is what we agreed, and Vigdis has sent us food when she needn't. We've crept past our line too. With some of ours hungry, I'll not pick a quarrel or give stores away.",
+  "say": "I've agreed with Vigdis Lindmo: half the valley each, as before. Where your plough has crossed the half, draw it back. A fair line keeps our children fed and safe.",
+  "trigger": null
+ },
+ {
+  "year": 129,
+  "country": "Ostrel",
+  "leader": 1042,
+  "name": "Vigdis Lindmo",
+  "did": [
+   "offer_split 50",
+   "send_gift"
+  ],
+  "why": "We plough past the line as much as they do, so I cannot accuse them honestly. The harvest was rich, the halves have held us from blows, and Corin is over there.",
+  "say": "We and Calder both plough past our halves. I will ask them to set the halves again, and send grain from our rich harvest so they know we mean it.",
+  "trigger": null
+ },
+ {
+  "year": 129,
+  "country": "Calder",
+  "leader": 910,
+  "name": "Una Jessop",
+  "did": [
+   "accepted split",
+   "send_gift"
+  ],
+  "why": "Vigdis has kept faith and fed us twice while her own go short. We are past our half too. After a rich harvest we can repay her, and hungry neighbours are safer as friends.",
+  "say": "Half and half, as before, and our ploughs go back to our side. Ostrel has sent us food when they had little. The harvest was rich, so we send some back.",
+  "trigger": null
+ },
+ {
+  "year": 134,
+  "country": "Calder",
+  "leader": 910,
+  "name": "Una Jessop",
+  "did": [
+   "offer_split 50",
+   "send_gift"
+  ],
+  "why": "Both of us have crept over the line, and the talk of their ploughing is fourth-hand. Better to settle it while trust holds. They fed us twice, we've repaid once, and hungry neighbours grow desperate.",
+  "say": "I'll ask Ostrel to shake on half each again, and send food with the asking. They have fed us before. Our own ploughs must answer to that line too.",
+  "trigger": null
+ },
+ {
+  "year": 134,
+  "country": "Ostrel",
+  "leader": 1042,
+  "name": "Vigdis Lindmo",
+  "did": [
+   "accepted split",
+   "send_gift"
+  ],
+  "why": "Halves have kept us from blows, and we plough over the line too. Calder has just fed us, and I will not stand in their debt. We can spare a twentieth.",
+  "say": "I have agreed to halves with Una Jessop. Calder sent us food; we send food back. And mind your ploughs: what we promise, we keep.",
+  "trigger": null
+ },
+ {
+  "year": 139,
+  "country": "Ostrel",
+  "leader": 1042,
+  "name": "Vigdis Lindmo",
+  "did": [
+   "offer_split 50"
+  ],
+  "why": "We both plough past the line, and talk of their creeping furrows is old mouths repeating. Halves have held. With our numbers growing I want it settled afresh before quarrels start. Our stores are too modest for gifts this year.",
+  "say": "Both our ploughs have strayed. I will ask Calder to walk the line with us again, half and half. Better to set stones now than trade blows later.",
+  "trigger": null
+ },
+ {
+  "year": 139,
+  "country": "Calder",
+  "leader": 910,
+  "name": "Una Jessop",
+  "did": [
+   "accepted split",
+   "send_gift"
+  ],
+  "why": "Vigdis has dealt fairly with me, and they are hungry. They have sent three gifts to our two. A twentieth we can bear, and it is cheaper than quarrelling over furrows we both have crossed.",
+  "say": "Half and half, as before. Draw your ploughs back to our side of it. We'll send Ostrel food; they fed us when they had less to spare.",
+  "trigger": null
+ },
+ {
+  "year": 144,
+  "country": "Calder",
+  "leader": 910,
+  "name": "Una Jessop",
+  "did": [
+   "offer_split 50"
+  ],
+  "why": "I've seen their ploughs creeping, and it rankles. But they are twice our number and hungry, and I have seven guards. Renew the halves. We gave the last gift; I'll not look frightened.",
+  "say": "I'll ask Ostrel to mark the halves again, and each of us to keep to our own furrows, ours too. No gift this time. We deal as friends, not as debtors.",
+  "trigger": null
+ },
+ {
+  "year": 144,
+  "country": "Ostrel",
+  "leader": 1042,
+  "name": "Vigdis Lindmo",
+  "did": [
+   "accepted split",
+   "send_gift"
+  ],
+  "why": "Halves have kept the peace twenty years. Calder fed us in 139 and I sent nothing back. The harvest was rich, so we can pay that debt. Our growing numbers can wait a season.",
+  "say": "I have agreed to halves with Una Jessop. The harvest was good, and Calder fed us last time, so we send them food in return.",
+  "trigger": null
+ },
+ {
+  "year": 147,
+  "country": "Calder",
+  "leader": 1255,
+  "name": "Corin Tangen",
+  "did": [
+   "offer_split 50",
+   "send_gift"
+  ],
+  "why": "Our ploughs already cross theirs, and a quarrel could grow from it. I am new, and want to be known for settling it. They have fed us before. Harvest was rich, so a gift costs little now.",
+  "say": "The harvest was good. I will ask Ostrel to mark the valley again, half and half, and send grain with the asking. Keep your ploughs to our side.",
+  "trigger": null
+ },
+ {
+  "year": 147,
+  "country": "Ostrel",
+  "leader": 1042,
+  "name": "Vigdis Lindmo",
+  "did": [
+   "accepted split"
+  ],
+  "why": "Halves have kept us fed and at peace. Our numbers grow and that worries me, but we have food put by, no wall, and thirteen guards. Calder has fed us again; I will not quarrel.",
+  "say": "Calder offers halves again, and I have said yes. They sent us food this year. Our children are more each season, so we must store carefully and look to our own ground.",
+  "trigger": "answer"
+ },
+ {
+  "year": 149,
+  "country": "Ostrel",
+  "leader": 1042,
+  "name": "Vigdis Lindmo",
+  "did": [
+   "offer_split 50"
+  ],
+  "why": "Our ploughs cross theirs, and quarrels start in shared furrows. Better to mark the halves again while we are friends. Our numbers worry me, but I will not spend Ostrel's children on a fight.",
+  "say": "Our ploughs and Calder's are turning the same earth. I will ask them to mark the halves afresh, fairly, before any hot word is spoken over a furrow.",
+  "trigger": null
+ },
+ {
+  "year": 149,
+  "country": "Calder",
+  "leader": 1255,
+  "name": "Corin Tangen",
+  "did": [
+   "accepted split",
+   "wait"
+  ],
+  "why": "Half is what we agreed, and it has held. Our ploughs overlap, so settling it again keeps the peace. We gave food two years ago; I will not ask families for more now.",
+  "say": "Vigdis Lindmo offers half and half, and I have said yes. Plough up to our share and no further. Keep your barns, and look to neighbours who run short.",
+  "trigger": null
+ },
+ {
+  "year": 154,
+  "country": "Calder",
+  "leader": 1255,
+  "name": "Corin Tangen",
+  "did": [
+   "offer_split 50"
+  ],
+  "why": "The talk of their ploughs passed through four mouths, and ours stand at fifty-four too. Marking the halves again costs no barn anything, and lets me see their intent before I believe the worst.",
+  "say": "We hear Ostrel ploughs further. We also plough past our half. I will ask them to mark the line again, fifty and fifty, and we will keep to ours.",
+  "trigger": null
+ },
+ {
+  "year": 154,
+  "country": "Ostrel",
+  "leader": 1042,
+  "name": "Vigdis Lindmo",
+  "did": [
+   "accepted split",
+   "send_gift"
+  ],
+  "why": "Halves have held, and Tangen offers them freely. Talk of their creeping plough has passed through many mouths. Our numbers trouble me, but I will not risk our people on whispers. A gift keeps friendship warm.",
+  "say": "Calder offers halves again, and I have said yes. We send them food, as friends do. Keep to our furrows, and bring any quarrel to me.",
+  "trigger": null
+ },
+ {
+  "year": 159,
+  "country": "Ostrel",
+  "leader": 1538,
+  "name": "Cilla Birkeland",
+  "did": [
+   "ration",
+   "offer_split 50"
+  ],
+  "why": "The storehouses are bare, so we must stretch what we have. The talk of Calder's ploughing is fourth-hand. We overstep too. They have fed us before; settle the lines again, face to face.",
+  "say": "The stores are nearly empty, so we all eat less, me and mine the same. I will ask Calder to agree the halves again and mark them clearly.",
+  "trigger": null
+ },
+ {
+  "year": 159,
+  "country": "Calder",
+  "leader": 1255,
+  "name": "Corin Tangen",
+  "did": [
+   "accepted split",
+   "send_gift"
+  ],
+  "why": "Half has held, and their food in 154 is still unanswered. I believe they are hungry, and hungry people plough further. A gift costs less than a quarrel. The talk of nine families I cannot trust.",
+  "say": "I have agreed to Cilla Birkeland's halves. They fed us once; now we send food back. I ask most from the fullest barns. Keep your ploughs to our ground.",
+  "trigger": null
+ },
+ {
+  "year": 164,
+  "country": "Ostrel",
+  "leader": 1538,
+  "name": "Cilla Birkeland",
+  "did": [
+   "offer_split 50",
+   "send_gift"
+  ],
+  "why": "Their ploughing is hearsay, and we overstep too. They fed us when our storehouses were bare, and that debt sits with me. Settle the furrows face to face while we are strong and full.",
+  "say": "The harvest was good. Calder fed us in a lean year, so we send food back, and ask to mark the valley again, half and half. Our ploughs too.",
+  "trigger": null
+ },
+ {
+  "year": 164,
+  "country": "Calder",
+  "leader": 1255,
+  "name": "Corin Tangen",
+  "did": [
+   "accepted split",
+   "send_gift"
+  ],
+  "why": "Half has held since I first led. They sent food though I think they eat worse than we do. I will not be outgiven, and a fed neighbour ploughs less. I came from Ostrel myself.",
+  "say": "We keep our half and they keep theirs. Cilla Birkeland sent us food, and we will send food back. I ask the fuller barns to give the most.",
+  "trigger": null
+ },
+ {
+  "year": 166,
+  "country": "Calder",
+  "leader": 1740,
+  "name": "Greta Fairburn",
+  "did": [
+   "wait"
+  ],
+  "why": "The harvest was rich, the people trust me, and the last agreement stands. Ostrel has twice lately fed us. A family or two creeping onto our ground is hearsay through four mouths. Nothing yet worth a quarrel.",
+  "say": "The barns hold and the agreement with Ostrel stands. Work your fields as before. I will watch the valley, and if anyone ploughs past their share, I will answer it.",
+  "trigger": null
+ },
+ {
+  "year": 169,
+  "country": "Ostrel",
+  "leader": 1538,
+  "name": "Cilla Birkeland",
+  "did": [
+   "offer_split 50",
+   "send_gift"
+  ],
+  "why": "Five years on, the furrows have crept again, theirs and ours. Talk of their ploughing is still only talk. They eat worse than us, and hunger pushes ploughs. A gift and fresh marks cost less than quarrels.",
+  "say": "Both sides have ploughed past the line, ours too. I'll meet Calder, walk the ground and mark it half and half again. They're eating thin, so we'll send food.",
+  "trigger": null
+ },
+ {
+  "year": 169,
+  "country": "Calder",
+  "leader": 1740,
+  "name": "Greta Fairburn",
+  "did": [
+   "accepted split"
+  ],
+  "why": "Half is fair, and we already hold near it. Their ploughing is talk through many mouths. My barns are uneven and war with eleven guards gains nothing. They send food. Keep the peace.",
+  "say": "I have accepted Ostrel's offer: half the valley each, as before. Plough to our half and no further. Those with full barns, mind your stores.",
+  "trigger": "answer"
+ },
+ {
+  "year": 171,
+  "country": "Calder",
+  "leader": 1740,
+  "name": "Greta Fairburn",
+  "did": [
+   "ration"
+  ],
+  "why": "Ten months of food will not reach a year, and some barns are near bare. The split holds and their creeping is only talk. Trust is high enough now to ask hardship of everyone.",
+  "say": "The harvest was poor and our food may not last. From today every table eats less, mine with yours. Your barns stay your own. The valley agreement stands.",
+  "trigger": null
+ },
+ {
+  "year": 174,
+  "country": "Ostrel",
+  "leader": 1538,
+  "name": "Cilla Birkeland",
+  "did": [
+   "offer_split 50",
+   "send_gift"
+  ],
+  "why": "We plough 54 parts ourselves, so I can't cry thief. Five years have passed; renew the bargain before talk hardens into quarrel. We can spare the food, and Calder has dealt fairly with us.",
+  "say": "It is time to renew our word with Calder: half each. Our own furrows have strayed too, and we will draw them back. We send food, as good neighbours do.",
+  "trigger": null
+ },
+ {
+  "year": 174,
+  "country": "Calder",
+  "leader": 1740,
+  "name": "Greta Fairburn",
+  "did": [
+   "accepted split"
+  ],
+  "why": "Half is what we have held since my first years. Their creeping ploughs are only talk from many mouths, and their food keeps coming. Eleven guards win me nothing, and nearly nobody wants a fight.",
+  "say": "We keep our half and they keep theirs, as before. Plough what is ours, every furrow of it. If any of theirs crosses over, bring me what you saw yourself.",
+  "trigger": "answer"
+ },
+ {
+  "year": 176,
+  "country": "Calder",
+  "leader": 1740,
+  "name": "Greta Fairburn",
+  "did": [
+   "ration"
+  ],
+  "why": "Nine months will not reach the next harvest, and one has already starved. Trust is high, so they will bear it. The split stands; I see no gain in quarrelling while my mother lives over there.",
+  "say": "The harvest was poor and some barns run low. From today every table eats less, mine the same as yours. Do it now and we reach the reaping.",
+  "trigger": null
+ },
+ {
+  "year": 179,
+  "country": "Ostrel",
+  "leader": 1538,
+  "name": "Cilla Birkeland",
+  "did": [
+   "offer_split 50",
+   "ration"
+  ],
+  "why": "Talk of their ploughing is thin, and we've crept to 54 ourselves. Renew the bargain before it sours. With a poor harvest, more mouths and seven months put by, I can't spare a gift this year.",
+  "say": "We will renew the half-and-half with Calder, and keep to it ourselves. The harvest was poor, so we all eat a little less now, me the same as you.",
+  "trigger": null
+ },
+ {
+  "year": 179,
+  "country": "Calder",
+  "leader": 1740,
+  "name": "Greta Fairburn",
+  "did": [
+   "accepted split",
+   "wait"
+  ],
+  "why": "Half has served since before I led. Their creeping ploughs are talk passed through many mouths. Barns are sound, nobody wants a fight, and I see no gain in changing course.",
+  "say": "Cilla Birkeland offers half and half, and I have taken it. Plough your own ground as before. If theirs strays, I want it from someone who saw it.",
+  "trigger": null
+ },
+ {
+  "year": 184,
+  "country": "Calder",
+  "leader": 1740,
+  "name": "Greta Fairburn",
+  "did": [
+   "ration",
+   "offer_split 50"
+  ],
+  "why": "Four months' food will not reach harvest. The raid cost us a man, gained little I can see, and may sour Ostrel. Renewing the old half steadies things while we are weak.",
+  "say": "Every table eats less from today, mine too. Our stores will not last to harvest otherwise. No more raids. I will renew the half with Ostrel.",
+  "trigger": null
+ },
+ {
+  "year": 184,
+  "country": "Ostrel",
+  "leader": 1538,
+  "name": "Cilla Birkeland",
+  "did": [
+   "accepted split",
+   "train_guards"
+  ],
+  "why": "Half is fair, and we plough 54 ourselves. But sixteen walked into our stores and a man died. I'll keep the bargain, send no reward for thieving, and see our doors are watched.",
+  "say": "We take Greta's half and hold to it. A man is dead over our grain, and I want no more. More of us will guard the stores, not to march anywhere.",
+  "trigger": null
+ },
+ {
+  "year": 189,
+  "country": "Ostrel",
+  "leader": 1538,
+  "name": "Cilla Birkeland",
+  "did": [
+   "offer_split 50",
+   "stand_down"
+  ],
+  "why": "Five years since the last bargain, and renewing has kept us from blood. Their creeping is thin talk, and we creep too. No raid since; idle guards are better in our fields while our numbers grow.",
+  "say": "We'll offer Calder half the valley again, as fair neighbours do. The extra guards go back to the fields. I haven't forgotten the raid, but bread is our need now.",
+  "trigger": null
+ },
+ {
+  "year": 189,
+  "country": "Calder",
+  "leader": 1740,
+  "name": "Greta Fairburn",
+  "did": [
+   "accepted split",
+   "train_guards"
+  ],
+  "why": "Half has held and nobody wants a fight. But Ostrel has been training guards since the raid, we have fourteen and no wall. I will not bargain later from weakness.",
+  "say": "The valley stays halved, as agreed. Plough your own ground. We will train more guards, because a bargain holds better when both sides can stand behind it.",
+  "trigger": null
+ },
+ {
+  "year": 194,
+  "country": "Ostrel",
+  "leader": 1538,
+  "name": "Cilla Birkeland",
+  "did": [
+   "offer_split 50"
+  ],
+  "why": "Talk of their ploughing has passed through many mouths, and we plough past half ourselves. Renewing has kept blood off the ground. I'm seventy, and want it settled firmly before my children inherit a quarrel.",
+  "say": "Five years on, I'll ask Calder to mark the halves again, stone by stone. We'll keep to our side, and I expect them to keep to theirs.",
+  "trigger": null
+ },
+ {
+  "year": 194,
+  "country": "Calder",
+  "leader": 1740,
+  "name": "Greta Fairburn",
+  "did": [
+   "accepted split",
+   "build_wall"
+  ],
+  "why": "Half has held, and nobody here wants a fight. But talk says they creep further into the valley, and our town stands open. A wall lasts longer than any promise Cilla makes.",
+  "say": "We keep our half, as agreed with Cilla Birkeland. And we will wall the town, two years' work, so what is ours stays ours and passes to our children.",
+  "trigger": null
+ },
+ {
+  "year": 196,
+  "country": "Ostrel",
+  "leader": 2420,
+  "name": "Cilla Fossby",
+  "did": [
+   "offer_split 50"
+  ],
+  "why": "I am new, and our ploughs cross theirs. Better to renew the bargain face to face and learn why they wall their town than guess from old whispers. Our stores are too thin for gifts.",
+  "say": "Half the valley for us, half for Calder, as before. I will ask them to mark it with us, so no one's plough need quarrel with another's.",
+  "trigger": null
+ },
+ {
+  "year": 196,
+  "country": "Calder",
+  "leader": 1740,
+  "name": "Greta Fairburn",
+  "did": [
+   "accepted split",
+   "wait"
+  ],
+  "why": "They outnumber us nearly two to one, and half has held for years. My wall and guards stand. Creeping talk is old and passed through many mouths. No cause to spend blood or grain.",
+  "say": "Cilla Fossby offers half, and I have taken it. Plough your ground to its edge and hold it. The wall stays, and so do the guards.",
+  "trigger": null
+ }
+]

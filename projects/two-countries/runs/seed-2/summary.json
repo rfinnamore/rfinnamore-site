@@ -1,0 +1,11 @@
+{
+ "seed": 2,
+ "last_year": 200,
+ "wars": [],
+ "real_war": false,
+ "pop": {
+  "Ostrel": 1005,
+  "Calder": 727
+ },
+ "calls": 64
+}

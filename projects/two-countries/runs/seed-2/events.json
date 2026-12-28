@@ -1,0 +1,8765 @@
+[
+ {
+  "year": 0,
+  "kind": "leader",
+  "country": "Ostrel",
+  "text": "Finn Sandvik, 50, becomes leader of Ostrel (founding; 31 of 90 voices)",
+  "who": [
+   19
+  ],
+  "big": 1,
+  "why": "founding",
+  "old": null
+ },
+ {
+  "year": 0,
+  "kind": "pathfinder",
+  "country": "Ostrel",
+  "text": "Minna Rosvold, 21, becomes pathfinder of Ostrel (founding)",
+  "who": [
+   12
+  ],
+  "big": 1,
+  "why": "founding",
+  "old": null
+ },
+ {
+  "year": 0,
+  "kind": "leader",
+  "country": "Calder",
+  "text": "Rosa Kestrel, 39, becomes leader of Calder (founding; 40 of 92 voices)",
+  "who": [
+   186
+  ],
+  "big": 1,
+  "why": "founding",
+  "old": null
+ },
+ {
+  "year": 0,
+  "kind": "pathfinder",
+  "country": "Calder",
+  "text": "Clara Quill, 33, becomes pathfinder of Calder (founding)",
+  "who": [
+   188
+  ],
+  "big": 1,
+  "why": "founding",
+  "old": null
+ },
+ {
+  "year": 8,
+  "kind": "famine_deaths",
+  "country": "Calder",
+  "text": "5 people of Calder die of hunger",
+  "who": [
+   215,
+   231,
+   232,
+   303,
+   336
+  ],
+  "big": 1,
+  "dead": 5
+ },
+ {
+  "year": 10,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Mabel Dunmore works out a heavier plough in Calder",
+  "who": [
+   259
+  ],
+  "big": 1,
+  "what": "a heavier plough"
+ },
+ {
+  "year": 13,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Ulla Moen works out a heavier plough in Ostrel",
+  "who": [
+   149
+  ],
+  "big": 1,
+  "what": "a heavier plough"
+ },
+ {
+  "year": 16,
+  "kind": "bad_year",
+  "country": "Ostrel",
+  "text": "The harvest fails in Ostrel",
+  "who": [],
+  "big": 1,
+  "hungry": 0.495
+ },
+ {
+  "year": 16,
+  "kind": "famine_deaths",
+  "country": "Ostrel",
+  "text": "6 people of Ostrel die of hunger",
+  "who": [
+   2,
+   5,
+   20,
+   22,
+   24,
+   302
+  ],
+  "big": 1,
+  "dead": 6
+ },
+ {
+  "year": 18,
+  "kind": "bad_year",
+  "country": "Ostrel",
+  "text": "The harvest fails in Ostrel",
+  "who": [],
+  "big": 1,
+  "hungry": 0.608
+ },
+ {
+  "year": 18,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails in Calder",
+  "who": [],
+  "big": 1,
+  "hungry": 0.166
+ },
+ {
+  "year": 18,
+  "kind": "famine_deaths",
+  "country": "Ostrel",
+  "text": "11 people of Ostrel die of hunger",
+  "who": [
+   12,
+   53,
+   111,
+   119,
+   138,
+   141,
+   329,
+   345,
+   360,
+   381,
+   412
+  ],
+  "big": 2,
+  "dead": 11
+ },
+ {
+  "year": 18,
+  "kind": "famine_deaths",
+  "country": "Calder",
+  "text": "5 people of Calder die of hunger",
+  "who": [
+   174,
+   184,
+   216,
+   226,
+   242
+  ],
+  "big": 1,
+  "dead": 5
+ },
+ {
+  "year": 18,
+  "kind": "pathfinder",
+  "country": "Ostrel",
+  "text": "Pella Rosvold, 18, becomes pathfinder of Ostrel (child of Minna Rosvold)",
+  "who": [
+   78
+  ],
+  "big": 1,
+  "why": "child of Minna Rosvold",
+  "old": 12
+ },
+ {
+  "year": 19,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Oscar Pemberton works out beans planted between the grain in Calder",
+  "who": [
+   270
+  ],
+  "big": 1,
+  "what": "beans planted between the grain"
+ },
+ {
+  "year": 22,
+  "kind": "leader",
+  "country": "Ostrel",
+  "text": "Ulf Isdal, 28, becomes leader of Ostrel (the old leader stepped down; 90 of 141 voices)",
+  "who": [
+   83
+  ],
+  "big": 2,
+  "why": "the old leader stepped down",
+  "old": 19
+ },
+ {
+  "year": 27,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Einar Ekholt works out beans planted between the grain in Ostrel",
+  "who": [
+   1
+  ],
+  "big": 1,
+  "what": "beans planted between the grain"
+ },
+ {
+  "year": 27,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Mabel Dunmore works out a water-lifting wheel in Calder",
+  "who": [
+   259
+  ],
+  "big": 1,
+  "what": "a water-lifting wheel"
+ },
+ {
+  "year": 32,
+  "kind": "leader_dies",
+  "country": "Calder",
+  "text": "Rosa Kestrel, leader of Calder, dies at 71 (age)",
+  "who": [
+   186
+  ],
+  "big": 1
+ },
+ {
+  "year": 32,
+  "kind": "leader",
+  "country": "Calder",
+  "text": "Tess Kestrel, 38, becomes leader of Calder, child of Rosa Kestrel (the old leader died; 64 of 131 voices)",
+  "who": [
+   292
+  ],
+  "big": 2,
+  "why": "the old leader died",
+  "old": 186
+ },
+ {
+  "year": 34,
+  "kind": "famine_deaths",
+  "country": "Calder",
+  "text": "6 people of Calder die of hunger",
+  "who": [
+   178,
+   202,
+   228,
+   234,
+   315,
+   333
+  ],
+  "big": 1,
+  "dead": 6
+ },
+ {
+  "year": 35,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails in Calder",
+  "who": [],
+  "big": 1,
+  "hungry": 0.514
+ },
+ {
+  "year": 35,
+  "kind": "pathfinder",
+  "country": "Calder",
+  "text": "Rufus Quill, 44, becomes pathfinder of Calder (child of Clara Quill)",
+  "who": [
+   263
+  ],
+  "big": 1,
+  "why": "child of Clara Quill",
+  "old": 188
+ },
+ {
+  "year": 36,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Oscar Pemberton works out iron sickles in Calder",
+  "who": [
+   270
+  ],
+  "big": 1,
+  "what": "iron sickles"
+ },
+ {
+  "year": 40,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Thora Ekholt works out a water-lifting wheel in Ostrel",
+  "who": [
+   323
+  ],
+  "big": 1,
+  "what": "a water-lifting wheel"
+ },
+ {
+  "year": 45,
+  "kind": "leader_dies",
+  "country": "Calder",
+  "text": "Tess Kestrel, leader of Calder, dies at 51 (illness)",
+  "who": [
+   292
+  ],
+  "big": 1
+ },
+ {
+  "year": 45,
+  "kind": "leader",
+  "country": "Calder",
+  "text": "Conrad Cartwell, 40, becomes leader of Calder (the old leader died; 31 of 135 voices)",
+  "who": [
+   334
+  ],
+  "big": 2,
+  "why": "the old leader died",
+  "old": 292
+ },
+ {
+  "year": 46,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Rosa Oakes works out resting a third of the fields in Calder",
+  "who": [
+   367
+  ],
+  "big": 1,
+  "what": "resting a third of the fields"
+ },
+ {
+  "year": 57,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Corin Ulven works out iron sickles in Ostrel",
+  "who": [
+   449
+  ],
+  "big": 1,
+  "what": "iron sickles"
+ },
+ {
+  "year": 57,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Rosa Oakes works out a seed drill in Calder",
+  "who": [
+   367
+  ],
+  "big": 1,
+  "what": "a seed drill"
+ },
+ {
+  "year": 59,
+  "kind": "pathfinder",
+  "country": "Calder",
+  "text": "Miles Rook, 42, becomes pathfinder of Calder (child of Rufus Quill)",
+  "who": [
+   414
+  ],
+  "big": 1,
+  "why": "child of Rufus Quill",
+  "old": 263
+ },
+ {
+  "year": 63,
+  "kind": "leader_dies",
+  "country": "Ostrel",
+  "text": "Ulf Isdal, leader of Ostrel, dies at 69 (age)",
+  "who": [
+   83
+  ],
+  "big": 1
+ },
+ {
+  "year": 63,
+  "kind": "leader",
+  "country": "Ostrel",
+  "text": "Siv Isdal, 47, becomes leader of Ostrel, child of Ulf Isdal (the old leader died; 124 of 198 voices)",
+  "who": [
+   403
+  ],
+  "big": 2,
+  "why": "the old leader died",
+  "old": 83
+ },
+ {
+  "year": 64,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails in Calder",
+  "who": [],
+  "big": 1,
+  "hungry": 0.08
+ },
+ {
+  "year": 65,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Hester Oakes works out clay-lined grain pits in Calder",
+  "who": [
+   587
+  ],
+  "big": 1,
+  "what": "clay-lined grain pits"
+ },
+ {
+  "year": 66,
+  "kind": "pathfinder",
+  "country": "Ostrel",
+  "text": "Kell Haugland, 37, becomes pathfinder of Ostrel (child of Pella Rosvold)",
+  "who": [
+   491
+  ],
+  "big": 1,
+  "why": "child of Pella Rosvold",
+  "old": 78
+ },
+ {
+  "year": 68,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Halvar Ostmark works out resting a third of the fields in Ostrel",
+  "who": [
+   503
+  ],
+  "big": 1,
+  "what": "resting a third of the fields"
+ },
+ {
+  "year": 76,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Jasper Brindle works out a harness that does not choke the ox in Calder",
+  "who": [
+   605
+  ],
+  "big": 1,
+  "what": "a harness that does not choke the ox"
+ },
+ {
+  "year": 77,
+  "kind": "leader",
+  "country": "Calder",
+  "text": "Maud Jessop, 28, becomes leader of Calder (the old leader stepped down; 82 of 150 voices)",
+  "who": [
+   652
+  ],
+  "big": 2,
+  "why": "the old leader stepped down",
+  "old": 334
+ },
+ {
+  "year": 78,
+  "kind": "pathfinder",
+  "country": "Calder",
+  "text": "Dunstan Whitlock, 38, becomes pathfinder of Calder (child of Miles Rook)",
+  "who": [
+   593
+  ],
+  "big": 1,
+  "why": "child of Miles Rook",
+  "old": 414
+ },
+ {
+  "year": 83,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Yngve Storli works out a seed drill in Ostrel",
+  "who": [
+   736
+  ],
+  "big": 1,
+  "what": "a seed drill"
+ },
+ {
+  "year": 85,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails in Calder",
+  "who": [],
+  "big": 1,
+  "hungry": 0.179
+ },
+ {
+  "year": 85,
+  "kind": "famine_deaths",
+  "country": "Calder",
+  "text": "6 people of Calder die of hunger",
+  "who": [
+   343,
+   476,
+   633,
+   693,
+   862,
+   987
+  ],
+  "big": 1,
+  "dead": 6
+ },
+ {
+  "year": 86,
+  "kind": "leader_dies",
+  "country": "Ostrel",
+  "text": "Siv Isdal, leader of Ostrel, dies at 70 (age)",
+  "who": [
+   403
+  ],
+  "big": 1
+ },
+ {
+  "year": 86,
+  "kind": "leader",
+  "country": "Ostrel",
+  "text": "Aud Isdal, 42, becomes leader of Ostrel, child of Siv Isdal (the old leader died; 86 of 237 voices)",
+  "who": [
+   617
+  ],
+  "big": 2,
+  "why": "the old leader died",
+  "old": 403
+ },
+ {
+  "year": 86,
+  "kind": "pathfinder",
+  "country": "Ostrel",
+  "text": "Katla Ostmark, 27, becomes pathfinder of Ostrel (child of Kell Haugland)",
+  "who": [
+   746
+  ],
+  "big": 1,
+  "why": "child of Kell Haugland",
+  "old": 491
+ },
+ {
+  "year": 87,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Elsie Oakes works out a windmill in Calder",
+  "who": [
+   777
+  ],
+  "big": 1,
+  "what": "a windmill"
+ },
+ {
+  "year": 91,
+  "kind": "leader_dies",
+  "country": "Ostrel",
+  "text": "Aud Isdal, leader of Ostrel, dies at 47 (illness)",
+  "who": [
+   617
+  ],
+  "big": 1
+ },
+ {
+  "year": 91,
+  "kind": "leader",
+  "country": "Ostrel",
+  "text": "Bram Isdal, 36, becomes leader of Ostrel (the old leader died; 70 of 249 voices)",
+  "who": [
+   708
+  ],
+  "big": 2,
+  "why": "the old leader died",
+  "old": 617
+ },
+ {
+  "year": 92,
+  "kind": "bad_year",
+  "country": "Ostrel",
+  "text": "The harvest fails in Ostrel",
+  "who": [],
+  "big": 1,
+  "hungry": 0.0
+ },
+ {
+  "year": 95,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails in Calder",
+  "who": [],
+  "big": 1,
+  "hungry": 0.156
+ },
+ {
+  "year": 96,
+  "kind": "bad_year",
+  "country": "Ostrel",
+  "text": "The harvest fails in Ostrel",
+  "who": [],
+  "big": 1,
+  "hungry": 0.008
+ },
+ {
+  "year": 96,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Hester Oakes works out marling the sour fields in Calder",
+  "who": [
+   587
+  ],
+  "big": 1,
+  "what": "marling the sour fields"
+ },
+ {
+  "year": 97,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Viggo Ostmark works out clay-lined grain pits in Ostrel",
+  "who": [
+   795
+  ],
+  "big": 1,
+  "what": "clay-lined grain pits"
+ },
+ {
+  "year": 100,
+  "kind": "contact",
+  "country": null,
+  "text": "Katla Ostmark of Ostrel and Dunstan Whitlock of Calder meet at the river in the valley. Neither knew the other's country existed.",
+  "who": [
+   746,
+   593
+  ],
+  "big": 3
+ },
+ {
+  "year": 100,
+  "kind": "story_spreads",
+  "country": "Ostrel",
+  "text": "The pathfinder's story reaches Bram Isdal through Anders Ekholt",
+  "who": [
+   746,
+   745,
+   708
+  ],
+  "big": 2,
+  "chain": [
+   {
+    "who": 746,
+    "name": "Katla Ostmark",
+    "report": "We are not alone. Past the hills is a land called Calder. I shared a fire with an old man, Dunstan, as startled as I was. I judge three or four hundred live in their town. Each family keeps its own harvest. Some barns are full, some houses small and bare, though those I saw close ate well. I saw a few spears. Between us lies black earth and water, unfarmed. We should go carefully, before either side claims it.",
+    "people": 370.0,
+    "liking": 0.0,
+    "danger": 4.0
+   },
+   {
+    "who": 745,
+    "name": "Anders Ekholt",
+    "report": "There's folk past the hills, a land called Calder. An old man, Dunstan, shared a fire with one of ours. Some three hundred in their town. Each family hoards its own harvest, so some barns are full and some houses bare. They have spears. Black earth lies between, unfarmed. Best we tread carefully.",
+    "people": 300.0,
+    "liking": -2.0,
+    "danger": 5.0
+   }
+  ]
+ },
+ {
+  "year": 100,
+  "kind": "story_spreads",
+  "country": "Calder",
+  "text": "The pathfinder's story reaches Maud Jessop through Lucan Rook, Flora Rook, Una Jessop",
+  "who": [
+   593,
+   920,
+   912,
+   910,
+   652
+  ],
+  "big": 2,
+  "chain": [
+   {
+    "who": 593,
+    "name": "Dunstan Whitlock",
+    "report": "Friends, we are not alone. Past the hills is a country, Ostrel. I shared a fire with a woman, Katla; she was as startled as I. Some three or four hundred in their town. They eat well enough, though their harvest was poor. They store all together, in great barns, and live much alike. I saw a few spears, not many. And between us lies a valley, black soil and deep water, that no one farms.",
+    "people": 390.0,
+    "liking": 2.0,
+    "danger": 3.0
+   },
+   {
+    "who": 920,
+    "name": "Lucan Rook",
+    "report": "There's folk past the hills! A country called Ostrel, a town of about four hundred. A woman there, Katla, shared a fire and was as surprised as we were. They store everything together in great barns. Harvest was poor, but they eat well enough. Only a few spears seen. And mark this: between us lies a valley, black earth and deep water, and nobody farms it.",
+    "people": 400.0,
+    "liking": 2.0,
+    "danger": 3.0
+   },
+   {
+    "who": 912,
+    "name": "Flora Rook",
+    "report": "Someone says there's people past the hills, Ostrel they call it, a few hundred. They put all their harvest in big barns together. Poor year, yet they eat. Some spears, not many. And there's a valley between, good black earth, nobody on it. That's what I heard. I've my own rows to see to.",
+    "people": 300.0,
+    "liking": 1.0,
+    "danger": 3.0
+   },
+   {
+    "who": 910,
+    "name": "Una Jessop",
+    "report": "Heard there's folk over the hills, Ostrel, some three hundred. They heap all their harvest in great barns together, and even in a lean year they eat. A few spears, not many. And between us lies a valley of good black earth with nobody on it. Nobody! Think what our Dunstan might have of that.",
+    "people": 300.0,
+    "liking": 2.0,
+    "danger": 3.0
+   }
+  ]
+ },
+ {
+  "year": 100,
+  "kind": "settle",
+  "country": "Ostrel",
+  "text": "Ostrel sends families into the valley, now claiming 20%",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 100,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Bram Isdal of Ostrel: settle_valley, offer_split 50",
+  "who": [
+   708
+  ],
+  "big": 1,
+  "why": "Our numbers grow and the stores are thin. The valley lies empty. Better to plough now and agree a fair line while we are strangers without grudges. Spears worry me, and I want to know these people.",
+  "say": "The valley is wide enough for two peoples. Some of us will plough a part of it this year, and I will offer Calder half, fairly, before anyone quarrels over it."
+ },
+ {
+  "year": 100,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   708,
+   652
+  ],
+  "big": 2
+ },
+ {
+  "year": 100,
+  "kind": "settle",
+  "country": "Calder",
+  "text": "Calder sends families into the valley, now claiming 20%",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 100,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Maud Jessop of Calder: accepted split, settle_valley, offer_trade",
+  "who": [
+   652
+  ],
+  "big": 1,
+  "why": "Half that black earth without a blow, and we've not turned one sod of it. Get our ploughs in while the offer's warm. And I want to know these Ostrel folk, and how their barns work.",
+  "say": "Ostrel offers us half the valley, and I've said yes. Who'll take a plough down there? We'll offer them trade besides. Good neighbours, and our children fed."
+ },
+ {
+  "year": 100,
+  "kind": "trade_begins",
+  "country": null,
+  "text": "Ostrel and Calder begin to trade",
+  "who": [
+   652,
+   708
+  ],
+  "big": 2
+ },
+ {
+  "year": 100,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Bram Isdal of Ostrel: accepted trade",
+  "who": [
+   708
+  ],
+  "big": 1,
+  "why": "Our stores hold two months and the harvest was poor. Trade can fill the gap, and teaches me who these Calder folk are. Their ploughing talk I will watch, not quarrel over on hearsay.",
+  "say": "Maud Jessop of Calder offers to trade food and crafts, and I have said yes. A neighbour who barters with us is better known than feared."
+ },
+ {
+  "year": 101,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "13 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 13
+ },
+ {
+  "year": 102,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Rosa Stroud and Arne Myrdal, born in different countries, marry in Calder",
+  "who": [
+   986,
+   975
+  ],
+  "big": 1
+ },
+ {
+  "year": 102,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Alma Jessop and Orm Myrdal, born in different countries, marry in Calder",
+  "who": [
+   1009,
+   1001
+  ],
+  "big": 1
+ },
+ {
+  "year": 102,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Kell Granlund and Elsie Yardley, born in different countries, marry in Calder",
+  "who": [
+   934,
+   1010
+  ],
+  "big": 1
+ },
+ {
+  "year": 102,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Delia Oakes's household moves to Ostrel, leaving Hester Oakes behind",
+  "who": [
+   972,
+   587
+  ],
+  "big": 0
+ },
+ {
+  "year": 104,
+  "kind": "settle",
+  "country": "Ostrel",
+  "text": "Ostrel sends families into the valley, now claiming 44%",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 104,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Bram Isdal of Ostrel: settle_valley",
+  "who": [
+   708
+  ],
+  "big": 1,
+  "why": "Our numbers grow and our own half lies partly unploughed. Better to fill it while the peace holds. It stays within the fifty agreed, so Calder has no just grievance.",
+  "say": "We are more mouths each year. Some families will plough further into our half of the valley. Our half, no more. We keep our word to Calder."
+ },
+ {
+  "year": 104,
+  "kind": "settle",
+  "country": "Calder",
+  "text": "Calder sends families into the valley, now claiming 44%",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 104,
+  "kind": "gift",
+  "country": "Calder",
+  "text": "Calder sends Ostrel food for 16 people",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 104,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Maud Jessop of Calder: settle_valley, send_gift",
+  "who": [
+   652
+  ],
+  "big": 1,
+  "why": "Black earth still lies empty, and we grow in number. Our half should be under our plough before it's taken. Ostrel eat poorly, and a gift may keep them friends and show me how they live.",
+  "say": "Half the valley is ours by word given, so let's plough it. And Ostrel go hungrier than we do. We'll send them bread, as Nathan Stroud's house once fed us."
+ },
+ {
+  "year": 105,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Viggo Ostmark works out a harness that does not choke the ox in Ostrel",
+  "who": [
+   795
+  ],
+  "big": 1,
+  "what": "a harness that does not choke the ox"
+ },
+ {
+  "year": 107,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Kitty Jessop and Falk Ostmark, born in different countries, marry in Calder",
+  "who": [
+   1038,
+   1014
+  ],
+  "big": 1
+ },
+ {
+  "year": 107,
+  "kind": "pathfinder",
+  "country": "Calder",
+  "text": "Rufus Cartwell, 37, becomes pathfinder of Calder (child of Dunstan Whitlock)",
+  "who": [
+   847
+  ],
+  "big": 1,
+  "why": "child of Dunstan Whitlock",
+  "old": 593
+ },
+ {
+  "year": 107,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "6 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 6
+ },
+ {
+  "year": 108,
+  "kind": "gift",
+  "country": "Calder",
+  "text": "Calder sends Ostrel food for 22 people",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 108,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Maud Jessop of Calder: send_gift",
+  "who": [
+   652
+  ],
+  "big": 1,
+  "why": "Our half is all but ploughed, and I gave my word on it. I'd dearly love more earth, but Ostrel go hungry, and I remember Abel. Friends fed now may open other doors. I want to know them.",
+  "say": "Harvest was rich, and over the hills they eat thin. Nathan Stroud's house fed us once. Spare what you can for Ostrel. Our half we keep, and our word with it."
+ },
+ {
+  "year": 108,
+  "kind": "gift",
+  "country": "Ostrel",
+  "text": "Ostrel sends Calder food for 28 people",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 108,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Bram Isdal of Ostrel: send_gift",
+  "who": [
+   708
+  ],
+  "big": 1,
+  "why": "Twice they fed us and we gave nothing back. Our barns can spare it. A friend beyond the river is worth more than grain, and my bearers can see how Calder truly lives. The valley stays as agreed.",
+  "say": "Calder has twice sent us food. This year the harvest was good to us, and we will send some back. Good neighbours do not only take."
+ },
+ {
+  "year": 108,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "9 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 9
+ },
+ {
+  "year": 110,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "9 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 9
+ },
+ {
+  "year": 110,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "10 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 10
+ },
+ {
+  "year": 111,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Dorte Rydland works out a windmill in Ostrel",
+  "who": [
+   991
+  ],
+  "big": 1,
+  "what": "a windmill"
+ },
+ {
+  "year": 111,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Delia Oakes works out hardened steel edges in Calder",
+  "who": [
+   972
+  ],
+  "big": 1,
+  "what": "hardened steel edges"
+ },
+ {
+  "year": 111,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Conrad Stroud and Cilla Brekke, born in different countries, marry in Ostrel",
+  "who": [
+   1116,
+   1107
+  ],
+  "big": 1
+ },
+ {
+  "year": 111,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Nora Rook's household moves to Ostrel, leaving Rowan Yardley behind",
+  "who": [
+   679,
+   627
+  ],
+  "big": 0
+ },
+ {
+  "year": 112,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Bram Isdal of Ostrel: offer_split 50",
+  "who": [
+   708
+  ],
+  "big": 1,
+  "why": "Both sides now plough the same ground, and quarrels start that way. We gave our word on half. Better to mark it while we are friends. My own settling helped crowd it.",
+  "say": "Our ploughs and Calder's now cross. I will ask them to walk the valley with us and mark it, half and half, as we agreed."
+ },
+ {
+  "year": 112,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   708,
+   652
+  ],
+  "big": 2
+ },
+ {
+  "year": 112,
+  "kind": "gift",
+  "country": "Calder",
+  "text": "Calder sends Ostrel food for 17 people",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 112,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Maud Jessop of Calder: accepted split, send_gift",
+  "who": [
+   652
+  ],
+  "big": 1,
+  "why": "I want more earth, always have. But I gave my word on half, Bram offers it again, and Ostrel eat worse than us. Nathan's house fed us once. Fed neighbours don't come with spears.",
+  "say": "Half is ours and half is theirs, as I swore. Where our furrows cross, we'll draw them back. Ostrel are hungry, so a cart goes over. I remember year 89."
+ },
+ {
+  "year": 112,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "6 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 6
+ },
+ {
+  "year": 113,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails in Calder",
+  "who": [],
+  "big": 1,
+  "hungry": 0.019
+ },
+ {
+  "year": 113,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Pearl Quill and Odd Ostmark, born in different countries, marry in Ostrel",
+  "who": [
+   1047,
+   1119
+  ],
+  "big": 1
+ },
+ {
+  "year": 113,
+  "kind": "pathfinder",
+  "country": "Ostrel",
+  "text": "Hedda Isdal, 16, becomes pathfinder of Ostrel (child of Katla Ostmark)",
+  "who": [
+   1151
+  ],
+  "big": 1,
+  "why": "child of Katla Ostmark",
+  "old": 746
+ },
+ {
+  "year": 113,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Cyrus Cartwell's household moves to Ostrel, leaving Pearl Rook behind",
+  "who": [
+   874,
+   632
+  ],
+  "big": 0
+ },
+ {
+  "year": 113,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "8 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 8
+ },
+ {
+  "year": 114,
+  "kind": "drought",
+  "country": null,
+  "text": "The great drought begins. The rains fail in both countries.",
+  "who": [],
+  "big": 3
+ },
+ {
+  "year": 114,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "14 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 14
+ },
+ {
+  "year": 114,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "9 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 9
+ },
+ {
+  "year": 115,
+  "kind": "ration",
+  "country": "Ostrel",
+  "text": "Ostrel rations food",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 115,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Bram Isdal of Ostrel: ration",
+  "who": [
+   708
+  ],
+  "big": 1,
+  "why": "Three months in store and no knowing when rain comes. Ploughing more of the valley would break my word and sour Calder, who fed us. Tighten belts first, while people still trust me.",
+  "say": "The rains have failed us and the barns run low. From today we all eat less, my own house the same as yours. Better hungry a little now than starving later."
+ },
+ {
+  "year": 115,
+  "kind": "ration",
+  "country": "Calder",
+  "text": "Calder rations food",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 115,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Maud Jessop of Calder: ration, offer_split 50",
+  "who": [
+   652
+  ],
+  "big": 1,
+  "why": "Six months in the barns and one already dead. I remember Abel. Our ploughs cross theirs, and hungry neighbours quarrel over furrows. I want that black earth, but I gave my word.",
+  "say": "Everyone eats less from today, my house too. No rains we can count on. I'll go to Ostrel, mark our half clearly, and learn how they keep fed."
+ },
+ {
+  "year": 115,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   652,
+   708
+  ],
+  "big": 2
+ },
+ {
+  "year": 115,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Bram Isdal of Ostrel: accepted split",
+  "who": [
+   708
+  ],
+  "big": 1,
+  "why": "This is the very split I offered and gave my word on. Calder has fed us, and most here want no fighting. Three months' food is thin, but quarrelling over ground would leave us thinner.",
+  "say": "Maud Jessop offers what we agreed: half the valley each. I have said yes. We keep our word, tighten our belts, and work the river fields well."
+ },
+ {
+  "year": 115,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Rolf Granlund and Dinah Ashdown, born in different countries, marry in Calder",
+  "who": [
+   1157,
+   1115
+  ],
+  "big": 1
+ },
+ {
+  "year": 115,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Maren Oxhus's household moves to Calder, leaving Nils Oxhus behind",
+  "who": [
+   474,
+   674
+  ],
+  "big": 0
+ },
+ {
+  "year": 115,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Marcus Marlow's household moves to Ostrel, leaving Ida Marlow behind",
+  "who": [
+   804,
+   848
+  ],
+  "big": 0
+ },
+ {
+  "year": 115,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "15 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 15
+ },
+ {
+  "year": 115,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "12 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 116,
+  "kind": "ration",
+  "country": "Calder",
+  "text": "Calder rations food",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 116,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Maud Jessop of Calder: ration",
+  "who": [
+   652
+  ],
+  "big": 1,
+  "why": "Rain may not come, and sixteen months goes fast. I still want more of that black earth, but I gave my word on half. Better we tighten our belts now than quarrel or bury another Abel.",
+  "say": "We keep our word to Ostrel. But the sky's given us nothing, so every table eats smaller, mine too. Full barns, look to your neighbours. Nathan's house once fed us."
+ },
+ {
+  "year": 116,
+  "kind": "ration",
+  "country": "Ostrel",
+  "text": "Ostrel rations food",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 116,
+  "kind": "gift",
+  "country": "Ostrel",
+  "text": "Ostrel sends Calder food for 13 people",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 116,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Bram Isdal of Ostrel: ration, send_gift",
+  "who": [
+   708
+  ],
+  "big": 1,
+  "why": "Rain may not return, so seven months must stretch. Calder fed us three times; we repaid once. They likely eat worse, and hungry neighbours with spears break agreements. A gift may hold the split.",
+  "say": "We eat a little less, all alike, me too. And a share goes to Calder. They fed us in leaner days, and I would have them friends while the rain stays away."
+ },
+ {
+  "year": 116,
+  "kind": "famine_deaths",
+  "country": "Calder",
+  "text": "5 people of Calder die of hunger",
+  "who": [
+   856,
+   861,
+   1093,
+   623,
+   647
+  ],
+  "big": 1,
+  "dead": 5
+ },
+ {
+  "year": 116,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Jens Aasen and Vera Brindle, born in different countries, marry in Calder",
+  "who": [
+   1152,
+   1050
+  ],
+  "big": 1
+ },
+ {
+  "year": 116,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Ragna Rydland's household moves to Calder, leaving Yngve Brekke behind",
+  "who": [
+   629,
+   843
+  ],
+  "big": 0
+ },
+ {
+  "year": 116,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "15 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 15
+ },
+ {
+  "year": 116,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "10 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 10
+ },
+ {
+  "year": 117,
+  "kind": "ration",
+  "country": "Calder",
+  "text": "Calder rations food",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 117,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Maud Jessop of Calder: ration",
+  "who": [
+   652
+  ],
+  "big": 1,
+  "why": "Five dead while some barns stay full. I won't bury more. I hunger for that black earth, but I gave my word, and Ostrel eats worse than we do. No gift this year.",
+  "say": "Five of ours starved. Every table eats less, mine first, and full barns help empty ones get through. The rains may not come. We keep our word on the valley."
+ },
+ {
+  "year": 117,
+  "kind": "ration",
+  "country": "Ostrel",
+  "text": "Ostrel rations food",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 117,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Bram Isdal of Ostrel: ration, offer_split 50",
+  "who": [
+   708
+  ],
+  "big": 1,
+  "why": "One month's food, and no sure rain. Our ploughs cross theirs, against my word. Better to mend that now, while they are friendly, than quarrel hungry. No gift this year; we cannot spare it.",
+  "say": "We have a month put by, so we all eat less, me the same as you. I'll ask Calder to mark the valley in halves again, before furrows become quarrels."
+ },
+ {
+  "year": 117,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   708,
+   652
+  ],
+  "big": 2
+ },
+ {
+  "year": 117,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Maud Jessop of Calder: accepted split",
+  "who": [
+   652
+  ],
+  "big": 1,
+  "why": "Half is what I promised, and Ostrel has sent us bread when they eat worse than us. I still want that black earth, but six spears and hungry neighbours make a poor quarrel.",
+  "say": "Bram offers half and half, and I've said yes. We gave our word before and we'll hold it. Now let's see that no house starves beside a full barn."
+ },
+ {
+  "year": 117,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Tove Oxhus and Rowan Fairburn, born in different countries, marry in Ostrel",
+  "who": [
+   1180,
+   1187
+  ],
+  "big": 1
+ },
+ {
+  "year": 117,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Torsten Dahlrun and Delia Stroud, born in different countries, marry in Calder",
+  "who": [
+   1179,
+   1178
+  ],
+  "big": 1
+ },
+ {
+  "year": 117,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Rolf Ekholt's household moves to Calder, leaving Sten Nesheim behind",
+  "who": [
+   783,
+   810
+  ],
+  "big": 0
+ },
+ {
+  "year": 117,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Hugh Prescott's household moves to Ostrel, leaving Giles Northcott behind",
+  "who": [
+   579,
+   756
+  ],
+  "big": 0
+ },
+ {
+  "year": 117,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "13 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 13
+ },
+ {
+  "year": 117,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "9 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 9
+ },
+ {
+  "year": 118,
+  "kind": "ration",
+  "country": "Ostrel",
+  "text": "Ostrel rations food",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 118,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Bram Isdal of Ostrel: ration",
+  "who": [
+   708
+  ],
+  "big": 1,
+  "why": "One month put by, and two already dead of hunger. No gift we can spare. More ploughs would break my word to Calder, and spears or walls feed nobody. Stretch what we have.",
+  "say": "The store holds one month. From today we all eat less, me the same as you. We keep our bargain with Calder and tend the river fields well."
+ },
+ {
+  "year": 118,
+  "kind": "ration",
+  "country": "Calder",
+  "text": "Calder rations food",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 118,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Maud Jessop of Calder: ration",
+  "who": [
+   652
+  ],
+  "big": 1,
+  "why": "Four dry years, and I've buried another. I still covet that black earth, but I gave my word. Full barns can stretch further. I can't spare Ostrel a gift, much as it shames me.",
+  "say": "Every table eats less, mine and my daughters' too, full barn or thin. No one knows when rain comes. We keep our word on the valley. Neighbours, look to the hungry."
+ },
+ {
+  "year": 118,
+  "kind": "drought_ends",
+  "country": null,
+  "text": "The rains return after 4 dry years.",
+  "who": [],
+  "big": 2
+ },
+ {
+  "year": 118,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Hilde Granlund works out marling the sour fields in Ostrel",
+  "who": [
+   878
+  ],
+  "big": 1,
+  "what": "marling the sour fields"
+ },
+ {
+  "year": 118,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Magnus Skarvik and Dinah Jessop, born in different countries, marry in Ostrel",
+  "who": [
+   1155,
+   1117
+  ],
+  "big": 1
+ },
+ {
+  "year": 118,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Sigurd Kvern's household moves to Calder, leaving Viggo Skarvik behind",
+  "who": [
+   1029,
+   945
+  ],
+  "big": 0
+ },
+ {
+  "year": 118,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "12 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 119,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 119,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Bess Stroud and Dag Isdal, born in different countries, marry in Ostrel",
+  "who": [
+   1218,
+   1209
+  ],
+  "big": 1
+ },
+ {
+  "year": 119,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Effie Holloway and Odd Ostmark, born in different countries, marry in Ostrel",
+  "who": [
+   1216,
+   1165
+  ],
+  "big": 1
+ },
+ {
+  "year": 119,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Kitty Northcott and Bo Granlund, born in different countries, marry in Calder",
+  "who": [
+   1207,
+   1212
+  ],
+  "big": 1
+ },
+ {
+  "year": 119,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "13 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 13
+ },
+ {
+  "year": 120,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 120,
+  "kind": "leader_dies",
+  "country": "Calder",
+  "text": "Maud Jessop, leader of Calder, dies at 71 (age)",
+  "who": [
+   652
+  ],
+  "big": 1
+ },
+ {
+  "year": 120,
+  "kind": "leader",
+  "country": "Calder",
+  "text": "Una Jessop, 45, becomes leader of Calder, child of Maud Jessop (the old leader died; 106 of 196 voices)",
+  "who": [
+   910
+  ],
+  "big": 2,
+  "why": "the old leader died",
+  "old": 652
+ },
+ {
+  "year": 120,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Joren Granlund's household moves to Calder, leaving Edda Kvern behind",
+  "who": [
+   758,
+   673
+  ],
+  "big": 0
+ },
+ {
+  "year": 120,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "9 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 9
+ },
+ {
+  "year": 121,
+  "kind": "treaty_strain",
+  "country": "Ostrel",
+  "text": "Families from Ostrel plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 121,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 121,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Una Jessop of Calder: offer_split 50",
+  "who": [
+   910
+  ],
+  "big": 1,
+  "why": "We both plough the same furrows, and that breeds quarrels. We're past our half too. Ostrel has dealt fairly before, and a whisper through five mouths is no cause for anger. No gift while one of ours starved.",
+  "say": "We gave our word on half, and we plough beyond it. I'll ask Ostrel to mark the line with us again. And no one here should starve beside a full barn."
+ },
+ {
+  "year": 121,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   910,
+   708
+  ],
+  "big": 2
+ },
+ {
+  "year": 121,
+  "kind": "gift",
+  "country": "Ostrel",
+  "text": "Ostrel sends Calder food for 17 people",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 121,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Bram Isdal of Ostrel: accepted split, send_gift",
+  "who": [
+   708
+  ],
+  "big": 1,
+  "why": "Half is fair, and our own ploughs have strayed past it too. Talk of their creeping furrows comes through many mouths. We can spare a little, and a friendly Una may teach me more of Calder.",
+  "say": "Una Jessop offers half and half, and I've said yes. Our ploughs will keep to our half. We send food with my answer, as neighbours should."
+ },
+ {
+  "year": 121,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Torsten Aasen and Ida Underhill, born in different countries, marry in Ostrel",
+  "who": [
+   994,
+   1036
+  ],
+  "big": 1
+ },
+ {
+  "year": 121,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Dunstan Stroud and Cilla Granlund, born in different countries, marry in Ostrel",
+  "who": [
+   1183,
+   1242
+  ],
+  "big": 1
+ },
+ {
+  "year": 121,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Jessamy Harker and Falk Havnes, born in different countries, marry in Ostrel",
+  "who": [
+   1235,
+   1227
+  ],
+  "big": 1
+ },
+ {
+  "year": 121,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Adela Stroud and Torsten Granlund, born in different countries, marry in Calder",
+  "who": [
+   1095,
+   1112
+  ],
+  "big": 1
+ },
+ {
+  "year": 121,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Jessamy Harker's household moves to Calder, leaving Cora Fairburn behind",
+  "who": [
+   1235,
+   820
+  ],
+  "big": 0
+ },
+ {
+  "year": 121,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Delia Oakes's household moves to Ostrel, leaving Elsie Oakes behind",
+  "who": [
+   972,
+   777
+  ],
+  "big": 0
+ },
+ {
+  "year": 121,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Runa Ostmark's household moves to Ostrel, leaving Ylva Rosvold behind",
+  "who": [
+   1016,
+   713
+  ],
+  "big": 0
+ },
+ {
+  "year": 121,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "11 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 11
+ },
+ {
+  "year": 122,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Elsie Oakes works out a threshing floor with rollers in Calder",
+  "who": [
+   777
+  ],
+  "big": 1,
+  "what": "a threshing floor with rollers"
+ },
+ {
+  "year": 122,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Corin Tangen and Dinah Fairburn, born in different countries, marry in Ostrel",
+  "who": [
+   1255,
+   1217
+  ],
+  "big": 1
+ },
+ {
+  "year": 122,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "9 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 9
+ },
+ {
+  "year": 123,
+  "kind": "leader_dies",
+  "country": "Ostrel",
+  "text": "Bram Isdal, leader of Ostrel, dies at 68 (age)",
+  "who": [
+   708
+  ],
+  "big": 1
+ },
+ {
+  "year": 123,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Effie Harker and Einar Granlund, born in different countries, marry in Ostrel",
+  "who": [
+   1256,
+   1266
+  ],
+  "big": 1
+ },
+ {
+  "year": 123,
+  "kind": "leader",
+  "country": "Ostrel",
+  "text": "Vigdis Lindmo, 36, becomes leader of Ostrel (the old leader died; 94 of 330 voices)",
+  "who": [
+   1042
+  ],
+  "big": 2,
+  "why": "the old leader died",
+  "old": 708
+ },
+ {
+  "year": 123,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Delia Oakes's household moves to Calder, leaving Noel Fairburn behind",
+  "who": [
+   972,
+   651
+  ],
+  "big": 0
+ },
+ {
+  "year": 123,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "18 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 18
+ },
+ {
+  "year": 124,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 124,
+  "kind": "ration",
+  "country": "Ostrel",
+  "text": "Ostrel rations food",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 124,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Vigdis Lindmo of Ostrel: offer_split 50, ration",
+  "who": [
+   1042
+  ],
+  "big": 1,
+  "why": "Both of us plough past the halves, and quarrels start there. Six months' food is thin after a poor harvest. Calder once fed us, and Corin lives among them. Talk first.",
+  "say": "The harvest was poor, so we all eat a little less, me and mine the same. And I will ask Calder to settle the halves again, before our ploughs cause a quarrel."
+ },
+ {
+  "year": 124,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   1042,
+   910
+  ],
+  "big": 2
+ },
+ {
+  "year": 124,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Una Jessop of Calder: accepted split, wait",
+  "who": [
+   910
+  ],
+  "big": 1,
+  "why": "Half is what we agreed, and Vigdis has sent us food when she needn't. We've crept past our line too. With some of ours hungry, I'll not pick a quarrel or give stores away.",
+  "say": "I've agreed with Vigdis Lindmo: half the valley each, as before. Where your plough has crossed the half, draw it back. A fair line keeps our children fed and safe."
+ },
+ {
+  "year": 124,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails in Calder",
+  "who": [],
+  "big": 1,
+  "hungry": 0.085
+ },
+ {
+  "year": 124,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Jens Kolstad and Pearl Hobbs, born in different countries, marry in Ostrel",
+  "who": [
+   1254,
+   1206
+  ],
+  "big": 1
+ },
+ {
+  "year": 124,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Dinah Fairburn and Gorm Kvern, born in different countries, marry in Ostrel",
+  "who": [
+   1191,
+   1282
+  ],
+  "big": 1
+ },
+ {
+  "year": 124,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Jonas Northcott and Pella Granlund, born in different countries, marry in Calder",
+  "who": [
+   1289,
+   1267
+  ],
+  "big": 1
+ },
+ {
+  "year": 124,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "15 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 15
+ },
+ {
+  "year": 124,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "15 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 15
+ },
+ {
+  "year": 125,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Frida Rydland and Dunstan Stroud, born in different countries, marry in Ostrel",
+  "who": [
+   1288,
+   1303
+  ],
+  "big": 1
+ },
+ {
+  "year": 125,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Jessamy Cartwell and Rolf Ostmark, born in different countries, marry in Ostrel",
+  "who": [
+   1277,
+   1297
+  ],
+  "big": 1
+ },
+ {
+  "year": 125,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Tobias Marlow and Edda Tveit, born in different countries, marry in Calder",
+  "who": [
+   1164,
+   1068
+  ],
+  "big": 1
+ },
+ {
+  "year": 125,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Clara Langley and Kell Brekke, born in different countries, marry in Calder",
+  "who": [
+   1307,
+   1278
+  ],
+  "big": 1
+ },
+ {
+  "year": 125,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "9 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 9
+ },
+ {
+  "year": 126,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Joren Birkeland and Tess Holloway, born in different countries, marry in Ostrel",
+  "who": [
+   1272,
+   1302
+  ],
+  "big": 1
+ },
+ {
+  "year": 126,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Jens Ekholt and Jessamy Holloway, born in different countries, marry in Ostrel",
+  "who": [
+   1312,
+   1176
+  ],
+  "big": 1
+ },
+ {
+  "year": 126,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Tobias Cartwell and Vigdis Kvern, born in different countries, marry in Calder",
+  "who": [
+   1321,
+   1317
+  ],
+  "big": 1
+ },
+ {
+  "year": 126,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Ulla Oxhus and Isaac Prescott, born in different countries, marry in Calder",
+  "who": [
+   1121,
+   1290
+  ],
+  "big": 1
+ },
+ {
+  "year": 126,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "12 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 127,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 127,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Greta Granlund and Isaac Underhill, born in different countries, marry in Ostrel",
+  "who": [
+   1313,
+   1310
+  ],
+  "big": 1
+ },
+ {
+  "year": 127,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Tess Marlow and Yngve Solberg, born in different countries, marry in Calder",
+  "who": [
+   1322,
+   1314
+  ],
+  "big": 1
+ },
+ {
+  "year": 127,
+  "kind": "pathfinder",
+  "country": "Calder",
+  "text": "Lena Cartwell, 26, becomes pathfinder of Calder (child of Rufus Cartwell)",
+  "who": [
+   1219
+  ],
+  "big": 1,
+  "why": "child of Rufus Cartwell",
+  "old": 847
+ },
+ {
+  "year": 128,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 128,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Gorm Norrby works out hardened steel edges in Ostrel",
+  "who": [
+   1366
+  ],
+  "big": 1,
+  "what": "hardened steel edges"
+ },
+ {
+  "year": 128,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Leif Tangen and Dinah Ashdown, born in different countries, marry in Ostrel",
+  "who": [
+   1347,
+   1326
+  ],
+  "big": 1
+ },
+ {
+  "year": 128,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Alden Cartwell and Signe Ekholt, born in different countries, marry in Ostrel",
+  "who": [
+   1352,
+   1349
+  ],
+  "big": 1
+ },
+ {
+  "year": 128,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Noel Ashdown and Ragna Ostmark, born in different countries, marry in Calder",
+  "who": [
+   1354,
+   1329
+  ],
+  "big": 1
+ },
+ {
+  "year": 129,
+  "kind": "treaty_strain",
+  "country": "Ostrel",
+  "text": "Families from Ostrel plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 129,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 129,
+  "kind": "gift",
+  "country": "Ostrel",
+  "text": "Ostrel sends Calder food for 35 people",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 129,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Vigdis Lindmo of Ostrel: offer_split 50, send_gift",
+  "who": [
+   1042
+  ],
+  "big": 1,
+  "why": "We plough past the line as much as they do, so I cannot accuse them honestly. The harvest was rich, the halves have held us from blows, and Corin is over there.",
+  "say": "We and Calder both plough past our halves. I will ask them to set the halves again, and send grain from our rich harvest so they know we mean it."
+ },
+ {
+  "year": 129,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   1042,
+   910
+  ],
+  "big": 2
+ },
+ {
+  "year": 129,
+  "kind": "gift",
+  "country": "Calder",
+  "text": "Calder sends Ostrel food for 25 people",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 129,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Una Jessop of Calder: accepted split, send_gift",
+  "who": [
+   910
+  ],
+  "big": 1,
+  "why": "Vigdis has kept faith and fed us twice while her own go short. We are past our half too. After a rich harvest we can repay her, and hungry neighbours are safer as friends.",
+  "say": "Half and half, as before, and our ploughs go back to our side. Ostrel has sent us food when they had little. The harvest was rich, so we send some back."
+ },
+ {
+  "year": 129,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails in Calder",
+  "who": [],
+  "big": 1,
+  "hungry": 0.0
+ },
+ {
+  "year": 129,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Lars Tveit and Alma Ostmark, born in different countries, marry in Ostrel",
+  "who": [
+   1346,
+   1311
+  ],
+  "big": 1
+ },
+ {
+  "year": 129,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "10 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 10
+ },
+ {
+  "year": 130,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Pella Isdal and Oscar Granlund, born in different countries, marry in Ostrel",
+  "who": [
+   1253,
+   1371
+  ],
+  "big": 1
+ },
+ {
+  "year": 130,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Brenna Rydland and Nathan Tveit, born in different countries, marry in Ostrel",
+  "who": [
+   1364,
+   1385
+  ],
+  "big": 1
+ },
+ {
+  "year": 130,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Nathan Kestrel and Minna Birkeland, born in different countries, marry in Calder",
+  "who": [
+   1339,
+   1376
+  ],
+  "big": 1
+ },
+ {
+  "year": 130,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "10 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 10
+ },
+ {
+  "year": 131,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Tove Fairburn and Piers Whitlock, born in different countries, marry in Calder",
+  "who": [
+   1318,
+   1397
+  ],
+  "big": 1
+ },
+ {
+  "year": 131,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Arne Granlund's household moves to Ostrel, leaving Kell Granlund behind",
+  "who": [
+   844,
+   934
+  ],
+  "big": 0
+ },
+ {
+  "year": 131,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "18 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 18
+ },
+ {
+  "year": 131,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "10 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 10
+ },
+ {
+  "year": 132,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Yngve Solberg works out river-fed ditches in Calder",
+  "who": [
+   1314
+  ],
+  "big": 1,
+  "what": "river-fed ditches"
+ },
+ {
+  "year": 132,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Sigurd Kvern and Maud Underhill, born in different countries, marry in Ostrel",
+  "who": [
+   1332,
+   1410
+  ],
+  "big": 1
+ },
+ {
+  "year": 132,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Alma Underhill and Kell Tveit, born in different countries, marry in Ostrel",
+  "who": [
+   1370,
+   1389
+  ],
+  "big": 1
+ },
+ {
+  "year": 132,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Delia Harker and Magnus Aasen, born in different countries, marry in Calder",
+  "who": [
+   1394,
+   1406
+  ],
+  "big": 1
+ },
+ {
+  "year": 132,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "14 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 14
+ },
+ {
+  "year": 133,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 133,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Aud Bergan and Nathan Yardley, born in different countries, marry in Ostrel",
+  "who": [
+   1360,
+   1425
+  ],
+  "big": 1
+ },
+ {
+  "year": 133,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Yngve Rosvold and Kitty Ashdown, born in different countries, marry in Ostrel",
+  "who": [
+   1363,
+   1351
+  ],
+  "big": 1
+ },
+ {
+  "year": 133,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Nils Isdal and Harriet Jessop, born in different countries, marry in Ostrel",
+  "who": [
+   1387,
+   1325
+  ],
+  "big": 1
+ },
+ {
+  "year": 133,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Rufus Kestrel and Pella Dahlrun, born in different countries, marry in Calder",
+  "who": [
+   1426,
+   1337
+  ],
+  "big": 1
+ },
+ {
+  "year": 133,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Harriet Cartwell and Leif Tangen, born in different countries, marry in Calder",
+  "who": [
+   1428,
+   1347
+  ],
+  "big": 1
+ },
+ {
+  "year": 133,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Jessamy Fairburn's household moves to Ostrel, leaving Marcus Fairburn behind",
+  "who": [
+   984,
+   1046
+  ],
+  "big": 0
+ },
+ {
+  "year": 133,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "12 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 134,
+  "kind": "treaty_strain",
+  "country": "Ostrel",
+  "text": "Families from Ostrel plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 134,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 134,
+  "kind": "gift",
+  "country": "Calder",
+  "text": "Calder sends Ostrel food for 20 people",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 134,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Una Jessop of Calder: offer_split 50, send_gift",
+  "who": [
+   910
+  ],
+  "big": 1,
+  "why": "Both of us have crept over the line, and the talk of their ploughing is fourth-hand. Better to settle it while trust holds. They fed us twice, we've repaid once, and hungry neighbours grow desperate.",
+  "say": "I'll ask Ostrel to shake on half each again, and send food with the asking. They have fed us before. Our own ploughs must answer to that line too."
+ },
+ {
+  "year": 134,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   910,
+   1042
+  ],
+  "big": 2
+ },
+ {
+  "year": 134,
+  "kind": "gift",
+  "country": "Ostrel",
+  "text": "Ostrel sends Calder food for 27 people",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 134,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Vigdis Lindmo of Ostrel: accepted split, send_gift",
+  "who": [
+   1042
+  ],
+  "big": 1,
+  "why": "Halves have kept us from blows, and we plough over the line too. Calder has just fed us, and I will not stand in their debt. We can spare a twentieth.",
+  "say": "I have agreed to halves with Una Jessop. Calder sent us food; we send food back. And mind your ploughs: what we promise, we keep."
+ },
+ {
+  "year": 134,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Sigurd Torvund and Dinah Ostmark, born in different countries, marry in Ostrel",
+  "who": [
+   1415,
+   1427
+  ],
+  "big": 1
+ },
+ {
+  "year": 134,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Aud Lindmo and Quentin Stroud, born in different countries, marry in Calder",
+  "who": [
+   1408,
+   1421
+  ],
+  "big": 1
+ },
+ {
+  "year": 134,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "11 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 11
+ },
+ {
+  "year": 134,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "11 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 11
+ },
+ {
+  "year": 135,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Gideon Myrdal and Minna Solberg, born in different countries, marry in Calder",
+  "who": [
+   1424,
+   1362
+  ],
+  "big": 1
+ },
+ {
+  "year": 135,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Cilla Tveit's household moves to Calder, leaving Brenna Ostmark behind",
+  "who": [
+   1214,
+   771
+  ],
+  "big": 0
+ },
+ {
+  "year": 135,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "15 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 15
+ },
+ {
+  "year": 135,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "10 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 10
+ },
+ {
+  "year": 136,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Victor Underhill and Siv Aasen, born in different countries, marry in Calder",
+  "who": [
+   1445,
+   1392
+  ],
+  "big": 1
+ },
+ {
+  "year": 136,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Torsten Aasen's household moves to Calder, leaving Falk Kolstad behind",
+  "who": [
+   994,
+   792
+  ],
+  "big": 0
+ },
+ {
+  "year": 136,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "17 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 17
+ },
+ {
+  "year": 136,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "12 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 137,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Dorte Rydland works out a threshing floor with rollers in Ostrel",
+  "who": [
+   991
+  ],
+  "big": 1,
+  "what": "a threshing floor with rollers"
+ },
+ {
+  "year": 137,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Hester Quill and Orm Rosvold, born in different countries, marry in Calder",
+  "who": [
+   1479,
+   1430
+  ],
+  "big": 1
+ },
+ {
+  "year": 137,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Bo Tveit and Grace Tveit, born in different countries, marry in Calder",
+  "who": [
+   1439,
+   1341
+  ],
+  "big": 1
+ },
+ {
+  "year": 137,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Kell Granlund's household moves to Ostrel, leaving Arne Granlund behind",
+  "who": [
+   934,
+   844
+  ],
+  "big": 0
+ },
+ {
+  "year": 137,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Ulla Kolstad's household moves to Ostrel, leaving Torsten Aasen behind",
+  "who": [
+   1154,
+   994
+  ],
+  "big": 0
+ },
+ {
+  "year": 137,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "12 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 138,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 138,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Magnus Ekholt and Maud Brindle, born in different countries, marry in Ostrel",
+  "who": [
+   1441,
+   1459
+  ],
+  "big": 1
+ },
+ {
+  "year": 138,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Harriet Holloway and Joren Brekke, born in different countries, marry in Ostrel",
+  "who": [
+   1492,
+   1472
+  ],
+  "big": 1
+ },
+ {
+  "year": 138,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Nathan Jessop and Inka Nesheim, born in different countries, marry in Ostrel",
+  "who": [
+   1488,
+   1456
+  ],
+  "big": 1
+ },
+ {
+  "year": 138,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Delia Kestrel and Dag Stroud, born in different countries, marry in Calder",
+  "who": [
+   1460,
+   1474
+  ],
+  "big": 1
+ },
+ {
+  "year": 138,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Effie Northcott and Einar Solberg, born in different countries, marry in Calder",
+  "who": [
+   1475,
+   1453
+  ],
+  "big": 1
+ },
+ {
+  "year": 138,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Edda Skarvik's household moves to Calder, leaving Dorte Skarvik behind",
+  "who": [
+   1471,
+   1144
+  ],
+  "big": 0
+ },
+ {
+  "year": 138,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Rolf Rydland's household moves to Ostrel, leaving Jorun Tveit behind",
+  "who": [
+   1365,
+   980
+  ],
+  "big": 0
+ },
+ {
+  "year": 138,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "11 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 11
+ },
+ {
+  "year": 138,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "10 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 10
+ },
+ {
+  "year": 139,
+  "kind": "treaty_strain",
+  "country": "Ostrel",
+  "text": "Families from Ostrel plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 139,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 139,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Vigdis Lindmo of Ostrel: offer_split 50",
+  "who": [
+   1042
+  ],
+  "big": 1,
+  "why": "We both plough past the line, and talk of their creeping furrows is old mouths repeating. Halves have held. With our numbers growing I want it settled afresh before quarrels start. Our stores are too modest for gifts this year.",
+  "say": "Both our ploughs have strayed. I will ask Calder to walk the line with us again, half and half. Better to set stones now than trade blows later."
+ },
+ {
+  "year": 139,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   1042,
+   910
+  ],
+  "big": 2
+ },
+ {
+  "year": 139,
+  "kind": "gift",
+  "country": "Calder",
+  "text": "Calder sends Ostrel food for 20 people",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 139,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Una Jessop of Calder: accepted split, send_gift",
+  "who": [
+   910
+  ],
+  "big": 1,
+  "why": "Vigdis has dealt fairly with me, and they are hungry. They have sent three gifts to our two. A twentieth we can bear, and it is cheaper than quarrelling over furrows we both have crossed.",
+  "say": "Half and half, as before. Draw your ploughs back to our side of it. We'll send Ostrel food; they fed us when they had less to spare."
+ },
+ {
+  "year": 139,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Tove Oxhus's household moves to Calder, leaving Pella Lindmo behind",
+  "who": [
+   1180,
+   1079
+  ],
+  "big": 0
+ },
+ {
+  "year": 139,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Lena Kestrel's household moves to Ostrel, leaving Jonas Kestrel behind",
+  "who": [
+   1021,
+   1398
+  ],
+  "big": 0
+ },
+ {
+  "year": 139,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "16 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 16
+ },
+ {
+  "year": 139,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "13 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 13
+ },
+ {
+  "year": 140,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Viggo Dunmore and Ida Brindle, born in different countries, marry in Ostrel",
+  "who": [
+   1436,
+   1521
+  ],
+  "big": 1
+ },
+ {
+  "year": 140,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Gorm Torvund and Blanche Ashdown, born in different countries, marry in Ostrel",
+  "who": [
+   1462,
+   1491
+  ],
+  "big": 1
+ },
+ {
+  "year": 140,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Edwin Underhill and Pella Stroud, born in different countries, marry in Ostrel",
+  "who": [
+   1477,
+   1487
+  ],
+  "big": 1
+ },
+ {
+  "year": 140,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "12 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 141,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Vigdis Lindmo and Dunstan Northcott, born in different countries, marry in Calder",
+  "who": [
+   1518,
+   1476
+  ],
+  "big": 1
+ },
+ {
+  "year": 141,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Tove Brekke's household moves to Calder, leaving Tove Brekke behind",
+  "who": [
+   1156,
+   837
+  ],
+  "big": 0
+ },
+ {
+  "year": 141,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "12 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 142,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Falk Skarvik and Hester Cartwell, born in different countries, marry in Ostrel",
+  "who": [
+   1541,
+   1505
+  ],
+  "big": 1
+ },
+ {
+  "year": 142,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Zelda Cartwell and Magnus Lindmo, born in different countries, marry in Ostrel",
+  "who": [
+   1523,
+   1537
+  ],
+  "big": 1
+ },
+ {
+  "year": 142,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Piers Ashdown and Liv Fairburn, born in different countries, marry in Ostrel",
+  "who": [
+   1444,
+   1519
+  ],
+  "big": 1
+ },
+ {
+  "year": 142,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Elias Ashdown and Brenna Skarvik, born in different countries, marry in Ostrel",
+  "who": [
+   1532,
+   1529
+  ],
+  "big": 1
+ },
+ {
+  "year": 142,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "12 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 143,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Yngve Solberg works out grafted fruit trees in Calder",
+  "who": [
+   1314
+  ],
+  "big": 1,
+  "what": "grafted fruit trees"
+ },
+ {
+  "year": 143,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Ulf Ekholt and Hester Fairburn, born in different countries, marry in Ostrel",
+  "who": [
+   1435,
+   1531
+  ],
+  "big": 1
+ },
+ {
+  "year": 143,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Dorte Birkeland's household moves to Calder, leaving Magnus Kvern behind",
+  "who": [
+   976,
+   1075
+  ],
+  "big": 0
+ },
+ {
+  "year": 143,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Dagny Ekholt's household moves to Ostrel, leaving Falk Brekke behind",
+  "who": [
+   1393,
+   1454
+  ],
+  "big": 0
+ },
+ {
+  "year": 143,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "13 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 13
+ },
+ {
+  "year": 143,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "11 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 11
+ },
+ {
+  "year": 144,
+  "kind": "treaty_strain",
+  "country": "Ostrel",
+  "text": "Families from Ostrel plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 144,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 144,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Una Jessop of Calder: offer_split 50",
+  "who": [
+   910
+  ],
+  "big": 1,
+  "why": "I've seen their ploughs creeping, and it rankles. But they are twice our number and hungry, and I have seven guards. Renew the halves. We gave the last gift; I'll not look frightened.",
+  "say": "I'll ask Ostrel to mark the halves again, and each of us to keep to our own furrows, ours too. No gift this time. We deal as friends, not as debtors."
+ },
+ {
+  "year": 144,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   910,
+   1042
+  ],
+  "big": 2
+ },
+ {
+  "year": 144,
+  "kind": "gift",
+  "country": "Ostrel",
+  "text": "Ostrel sends Calder food for 55 people",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 144,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Vigdis Lindmo of Ostrel: accepted split, send_gift",
+  "who": [
+   1042
+  ],
+  "big": 1,
+  "why": "Halves have kept the peace twenty years. Calder fed us in 139 and I sent nothing back. The harvest was rich, so we can pay that debt. Our growing numbers can wait a season.",
+  "say": "I have agreed to halves with Una Jessop. The harvest was good, and Calder fed us last time, so we send them food in return."
+ },
+ {
+  "year": 144,
+  "kind": "bad_year",
+  "country": "Ostrel",
+  "text": "The harvest fails in Ostrel",
+  "who": [],
+  "big": 1,
+  "hungry": 0.0
+ },
+ {
+  "year": 144,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Gorm Fossby and Harriet Aasen, born in different countries, marry in Ostrel",
+  "who": [
+   1547,
+   1582
+  ],
+  "big": 1
+ },
+ {
+  "year": 144,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Alden Jessop and Asta Ostmark, born in different countries, marry in Ostrel",
+  "who": [
+   1563,
+   1581
+  ],
+  "big": 1
+ },
+ {
+  "year": 144,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Giles Brindle and Runa Quill, born in different countries, marry in Ostrel",
+  "who": [
+   1506,
+   1577
+  ],
+  "big": 1
+ },
+ {
+  "year": 144,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Liv Tveit and Rufus Ashdown, born in different countries, marry in Calder",
+  "who": [
+   1465,
+   1568
+  ],
+  "big": 1
+ },
+ {
+  "year": 144,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Hedda Fossby's household moves to Calder, leaving Vigdis Skarvik behind",
+  "who": [
+   1530,
+   1211
+  ],
+  "big": 0
+ },
+ {
+  "year": 144,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Opal Prescott's household moves to Ostrel, leaving Silas Fairburn behind",
+  "who": [
+   1070,
+   911
+  ],
+  "big": 0
+ },
+ {
+  "year": 144,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "20 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 20
+ },
+ {
+  "year": 144,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "12 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 145,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Halvar Ekholt and Lena Yardley, born in different countries, marry in Ostrel",
+  "who": [
+   1542,
+   1549
+  ],
+  "big": 1
+ },
+ {
+  "year": 145,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Kitty Granlund and Ivar Ekholt, born in different countries, marry in Ostrel",
+  "who": [
+   1597,
+   1545
+  ],
+  "big": 1
+ },
+ {
+  "year": 145,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Gorm Rosvold and Tess Northcott, born in different countries, marry in Calder",
+  "who": [
+   1431,
+   1583
+  ],
+  "big": 1
+ },
+ {
+  "year": 145,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "12 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 146,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Minna Rosvold's household moves to Calder, leaving Tove Kvern behind",
+  "who": [
+   1244,
+   940
+  ],
+  "big": 0
+ },
+ {
+  "year": 146,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "12 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 147,
+  "kind": "leader",
+  "country": "Calder",
+  "text": "Corin Tangen, 43, becomes leader of Calder (the old leader stepped down; 80 of 238 voices)",
+  "who": [
+   1255
+  ],
+  "big": 2,
+  "why": "the old leader stepped down",
+  "old": 910
+ },
+ {
+  "year": 147,
+  "kind": "gift",
+  "country": "Calder",
+  "text": "Calder sends Ostrel food for 30 people",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 147,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Corin Tangen of Calder: offer_split 50, send_gift",
+  "who": [
+   1255
+  ],
+  "big": 1,
+  "why": "Our ploughs already cross theirs, and a quarrel could grow from it. I am new, and want to be known for settling it. They have fed us before. Harvest was rich, so a gift costs little now.",
+  "say": "The harvest was good. I will ask Ostrel to mark the valley again, half and half, and send grain with the asking. Keep your ploughs to our side."
+ },
+ {
+  "year": 147,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   1255,
+   1042
+  ],
+  "big": 2
+ },
+ {
+  "year": 147,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Vigdis Lindmo of Ostrel: accepted split",
+  "who": [
+   1042
+  ],
+  "big": 1,
+  "why": "Halves have kept us fed and at peace. Our numbers grow and that worries me, but we have food put by, no wall, and thirteen guards. Calder has fed us again; I will not quarrel.",
+  "say": "Calder offers halves again, and I have said yes. They sent us food this year. Our children are more each season, so we must store carefully and look to our own ground."
+ },
+ {
+  "year": 147,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Joren Ulven works out river-fed ditches in Ostrel",
+  "who": [
+   1557
+  ],
+  "big": 1,
+  "what": "river-fed ditches"
+ },
+ {
+  "year": 147,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Leif Kvern and Bess Brindle, born in different countries, marry in Ostrel",
+  "who": [
+   1606,
+   1632
+  ],
+  "big": 1
+ },
+ {
+  "year": 147,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Ylva Rydland and Quentin Granlund, born in different countries, marry in Ostrel",
+  "who": [
+   1623,
+   1617
+  ],
+  "big": 1
+ },
+ {
+  "year": 147,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Lars Solberg and Prue Cartwell, born in different countries, marry in Ostrel",
+  "who": [
+   1627,
+   1599
+  ],
+  "big": 1
+ },
+ {
+  "year": 147,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Ulf Ekholt's household moves to Calder, leaving Ragna Skarvik behind",
+  "who": [
+   1435,
+   1123
+  ],
+  "big": 0
+ },
+ {
+  "year": 147,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "19 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 19
+ },
+ {
+  "year": 147,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "12 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 148,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Rufus Cartwell and Elna Harker, born in different countries, marry in Ostrel",
+  "who": [
+   1596,
+   1612
+  ],
+  "big": 1
+ },
+ {
+  "year": 148,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Anders Solberg's household moves to Calder, leaving Aud Solberg behind",
+  "who": [
+   937,
+   1076
+  ],
+  "big": 0
+ },
+ {
+  "year": 148,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "15 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 15
+ },
+ {
+  "year": 149,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Vigdis Lindmo of Ostrel: offer_split 50",
+  "who": [
+   1042
+  ],
+  "big": 1,
+  "why": "Our ploughs cross theirs, and quarrels start in shared furrows. Better to mark the halves again while we are friends. Our numbers worry me, but I will not spend Ostrel's children on a fight.",
+  "say": "Our ploughs and Calder's are turning the same earth. I will ask them to mark the halves afresh, fairly, before any hot word is spoken over a furrow."
+ },
+ {
+  "year": 149,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   1042,
+   1255
+  ],
+  "big": 2
+ },
+ {
+  "year": 149,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Corin Tangen of Calder: accepted split, wait",
+  "who": [
+   1255
+  ],
+  "big": 1,
+  "why": "Half is what we agreed, and it has held. Our ploughs overlap, so settling it again keeps the peace. We gave food two years ago; I will not ask families for more now.",
+  "say": "Vigdis Lindmo offers half and half, and I have said yes. Plough up to our share and no further. Keep your barns, and look to neighbours who run short."
+ },
+ {
+  "year": 149,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Greta Kestrel and Abel Granlund, born in different countries, marry in Ostrel",
+  "who": [
+   1611,
+   1524
+  ],
+  "big": 1
+ },
+ {
+  "year": 149,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Elna Ostmark and Conrad Yardley, born in different countries, marry in Calder",
+  "who": [
+   1639,
+   1663
+  ],
+  "big": 1
+ },
+ {
+  "year": 149,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Jonas Ashdown's household moves to Calder, leaving Rufus Ashdown behind",
+  "who": [
+   942,
+   889
+  ],
+  "big": 0
+ },
+ {
+  "year": 149,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "13 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 13
+ },
+ {
+  "year": 150,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Sten Stroud and Nora Ekholt, born in different countries, marry in Ostrel",
+  "who": [
+   1656,
+   1620
+  ],
+  "big": 1
+ },
+ {
+  "year": 150,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Clara Granlund and Per Fairburn, born in different countries, marry in Ostrel",
+  "who": [
+   1683,
+   1676
+  ],
+  "big": 1
+ },
+ {
+  "year": 150,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Una Oakes and Magnus Brekke, born in different countries, marry in Calder",
+  "who": [
+   1647,
+   1670
+  ],
+  "big": 1
+ },
+ {
+  "year": 150,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Dinah Fairburn's household moves to Calder, leaving Winnie Brindle behind",
+  "who": [
+   1191,
+   919
+  ],
+  "big": 0
+ },
+ {
+  "year": 150,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Sten Stroud's household moves to Calder, leaving Cilla Granlund behind",
+  "who": [
+   1656,
+   1242
+  ],
+  "big": 0
+ },
+ {
+  "year": 150,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "13 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 13
+ },
+ {
+  "year": 150,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "13 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 13
+ },
+ {
+  "year": 151,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Vigdis Harker and Conrad Hobbs, born in different countries, marry in Ostrel",
+  "who": [
+   1643,
+   1710
+  ],
+  "big": 1
+ },
+ {
+  "year": 151,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Orm Brekke and Nora Brekke, born in different countries, marry in Ostrel",
+  "who": [
+   1689,
+   1708
+  ],
+  "big": 1
+ },
+ {
+  "year": 151,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Nils Kvern and Mabel Granlund, born in different countries, marry in Ostrel",
+  "who": [
+   1691,
+   1678
+  ],
+  "big": 1
+ },
+ {
+  "year": 151,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Pearl Rosvold and Tarn Ostmark, born in different countries, marry in Ostrel",
+  "who": [
+   1706,
+   1688
+  ],
+  "big": 1
+ },
+ {
+  "year": 151,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Hester Rook and Joren Tveit, born in different countries, marry in Ostrel",
+  "who": [
+   1666,
+   1699
+  ],
+  "big": 1
+ },
+ {
+  "year": 151,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Dinah Fairburn's household moves to Ostrel, leaving Piers Fairburn behind",
+  "who": [
+   1191,
+   1429
+  ],
+  "big": 0
+ },
+ {
+  "year": 151,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "20 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 20
+ },
+ {
+  "year": 151,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "15 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 15
+ },
+ {
+  "year": 152,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 152,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Rolf Rydland works out a crop almanac in Calder",
+  "who": [
+   1365
+  ],
+  "big": 1,
+  "what": "a crop almanac"
+ },
+ {
+  "year": 152,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Jasper Rosvold and Inka Havnes, born in different countries, marry in Ostrel",
+  "who": [
+   1650,
+   1672
+  ],
+  "big": 1
+ },
+ {
+  "year": 152,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Nathan Lindmo and Elna Lindmo, born in different countries, marry in Ostrel",
+  "who": [
+   1728,
+   1716
+  ],
+  "big": 1
+ },
+ {
+  "year": 152,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Pearl Langley and Eskil Ekholt, born in different countries, marry in Calder",
+  "who": [
+   1598,
+   1414
+  ],
+  "big": 1
+ },
+ {
+  "year": 152,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Prue Marlow and Dag Stroud, born in different countries, marry in Calder",
+  "who": [
+   1649,
+   1474
+  ],
+  "big": 1
+ },
+ {
+  "year": 152,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Frida Havnes's household moves to Calder, leaving Edda Havnes behind",
+  "who": [
+   1125,
+   1199
+  ],
+  "big": 0
+ },
+ {
+  "year": 152,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Sylvie Fairburn's household moves to Calder, leaving Kitty Granlund behind",
+  "who": [
+   1261,
+   1597
+  ],
+  "big": 0
+ },
+ {
+  "year": 152,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Rolf Ekholt's household moves to Calder, leaving Ragna Skarvik behind",
+  "who": [
+   1556,
+   1123
+  ],
+  "big": 0
+ },
+ {
+  "year": 152,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Maren Solberg's household moves to Ostrel, leaving Yngve Solberg behind",
+  "who": [
+   1160,
+   1314
+  ],
+  "big": 0
+ },
+ {
+  "year": 152,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "18 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 18
+ },
+ {
+  "year": 152,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "13 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 13
+ },
+ {
+  "year": 153,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 153,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Una Kestrel and Eskil Skarvik, born in different countries, marry in Ostrel",
+  "who": [
+   1726,
+   1695
+  ],
+  "big": 1
+ },
+ {
+  "year": 153,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Cyrus Jessop and Greta Norrby, born in different countries, marry in Calder",
+  "who": [
+   1446,
+   1514
+  ],
+  "big": 1
+ },
+ {
+  "year": 153,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Grace Prescott and Eskil Birkeland, born in different countries, marry in Calder",
+  "who": [
+   1686,
+   1525
+  ],
+  "big": 1
+ },
+ {
+  "year": 153,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Torsten Birkeland and Ida Aasen, born in different countries, marry in Calder",
+  "who": [
+   1737,
+   1747
+  ],
+  "big": 1
+ },
+ {
+  "year": 153,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Jonas Prescott's household moves to Calder, leaving Elias Ashdown behind",
+  "who": [
+   1490,
+   1532
+  ],
+  "big": 0
+ },
+ {
+  "year": 153,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "13 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 13
+ },
+ {
+  "year": 153,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "12 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 154,
+  "kind": "treaty_strain",
+  "country": "Ostrel",
+  "text": "Families from Ostrel plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 154,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 154,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Corin Tangen of Calder: offer_split 50",
+  "who": [
+   1255
+  ],
+  "big": 1,
+  "why": "The talk of their ploughs passed through four mouths, and ours stand at fifty-four too. Marking the halves again costs no barn anything, and lets me see their intent before I believe the worst.",
+  "say": "We hear Ostrel ploughs further. We also plough past our half. I will ask them to mark the line again, fifty and fifty, and we will keep to ours."
+ },
+ {
+  "year": 154,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   1255,
+   1042
+  ],
+  "big": 2
+ },
+ {
+  "year": 154,
+  "kind": "gift",
+  "country": "Ostrel",
+  "text": "Ostrel sends Calder food for 29 people",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 154,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Vigdis Lindmo of Ostrel: accepted split, send_gift",
+  "who": [
+   1042
+  ],
+  "big": 1,
+  "why": "Halves have held, and Tangen offers them freely. Talk of their creeping plough has passed through many mouths. Our numbers trouble me, but I will not risk our people on whispers. A gift keeps friendship warm.",
+  "say": "Calder offers halves again, and I have said yes. We send them food, as friends do. Keep to our furrows, and bring any quarrel to me."
+ },
+ {
+  "year": 154,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Corin Harker and Alma Fenwick, born in different countries, marry in Ostrel",
+  "who": [
+   1701,
+   1665
+  ],
+  "big": 1
+ },
+ {
+  "year": 154,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Lars Rosvold and Adela Rook, born in different countries, marry in Ostrel",
+  "who": [
+   1756,
+   1723
+  ],
+  "big": 1
+ },
+ {
+  "year": 154,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Alden Dahlrun and Inka Rydland, born in different countries, marry in Ostrel",
+  "who": [
+   1763,
+   1693
+  ],
+  "big": 1
+ },
+ {
+  "year": 154,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Cyrus Jessop and Oda Brekke, born in different countries, marry in Calder",
+  "who": [
+   1446,
+   1601
+  ],
+  "big": 1
+ },
+ {
+  "year": 154,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Hester Jessop and Torsten Ekholt, born in different countries, marry in Calder",
+  "who": [
+   1679,
+   1754
+  ],
+  "big": 1
+ },
+ {
+  "year": 154,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Delia Oakes's household moves to Calder, leaving Una Stroud behind",
+  "who": [
+   972,
+   886
+  ],
+  "big": 0
+ },
+ {
+  "year": 154,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Alden Jessop's household moves to Calder, leaving Harriet Jessop behind",
+  "who": [
+   1563,
+   1325
+  ],
+  "big": 0
+ },
+ {
+  "year": 154,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Corin Harker's household moves to Calder, leaving Effie Harker behind",
+  "who": [
+   1701,
+   1256
+  ],
+  "big": 0
+ },
+ {
+  "year": 154,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "14 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 14
+ },
+ {
+  "year": 154,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "13 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 13
+ },
+ {
+  "year": 155,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Pella Kolstad and Marcus Skarvik, born in different countries, marry in Ostrel",
+  "who": [
+   1736,
+   1781
+  ],
+  "big": 1
+ },
+ {
+  "year": 155,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Edda Skarvik's household moves to Calder, leaving Dorte Skarvik behind",
+  "who": [
+   1471,
+   1144
+  ],
+  "big": 0
+ },
+ {
+  "year": 155,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Lars Tveit's household moves to Ostrel, leaving Cilla Tveit behind",
+  "who": [
+   1346,
+   1214
+  ],
+  "big": 0
+ },
+ {
+  "year": 155,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "21 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 21
+ },
+ {
+  "year": 155,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "14 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 14
+ },
+ {
+  "year": 156,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Pella Brekke and Wilf Jessop, born in different countries, marry in Ostrel",
+  "who": [
+   1401,
+   1411
+  ],
+  "big": 1
+ },
+ {
+  "year": 156,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Elias Ostmark and Pella Isdal, born in different countries, marry in Ostrel",
+  "who": [
+   1776,
+   1731
+  ],
+  "big": 1
+ },
+ {
+  "year": 156,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Harriet Harker and Ulf Ostmark, born in different countries, marry in Calder",
+  "who": [
+   1743,
+   1792
+  ],
+  "big": 1
+ },
+ {
+  "year": 156,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Arne Dahlrun and Clara Ostmark, born in different countries, marry in Calder",
+  "who": [
+   1713,
+   1795
+  ],
+  "big": 1
+ },
+ {
+  "year": 156,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "21 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 21
+ },
+ {
+  "year": 156,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "13 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 13
+ },
+ {
+  "year": 157,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Eskil Rosvold and Hester Skarvik, born in different countries, marry in Ostrel",
+  "who": [
+   1772,
+   1815
+  ],
+  "big": 1
+ },
+ {
+  "year": 157,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Blanche Oakes and Bram Rydland, born in different countries, marry in Ostrel",
+  "who": [
+   1761,
+   1768
+  ],
+  "big": 1
+ },
+ {
+  "year": 157,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Isaac Oakes and Minna Rydland, born in different countries, marry in Calder",
+  "who": [
+   1423,
+   1391
+  ],
+  "big": 1
+ },
+ {
+  "year": 157,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Edwin Dahlrun and Cilla Dahlrun, born in different countries, marry in Calder",
+  "who": [
+   1813,
+   1690
+  ],
+  "big": 1
+ },
+ {
+  "year": 157,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Leif Storli's household moves to Ostrel, leaving Sigurd Storli behind",
+  "who": [
+   1066,
+   1555
+  ],
+  "big": 0
+ },
+ {
+  "year": 157,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "21 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 21
+ },
+ {
+  "year": 157,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "13 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 13
+ },
+ {
+  "year": 158,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 158,
+  "kind": "bad_year",
+  "country": "Ostrel",
+  "text": "The harvest fails in Ostrel",
+  "who": [],
+  "big": 1,
+  "hungry": 0.01
+ },
+ {
+  "year": 158,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Thora Solberg works out grafted fruit trees in Ostrel",
+  "who": [
+   1331
+  ],
+  "big": 1,
+  "what": "grafted fruit trees"
+ },
+ {
+  "year": 158,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Lucan Isdal and Edda Brekke, born in different countries, marry in Ostrel",
+  "who": [
+   1837,
+   1825
+  ],
+  "big": 1
+ },
+ {
+  "year": 158,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Maud Langley and Sigurd Birkeland, born in different countries, marry in Calder",
+  "who": [
+   1833,
+   1799
+  ],
+  "big": 1
+ },
+ {
+  "year": 158,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Eskil Lindmo's household moves to Calder, leaving Tove Ekholt behind",
+  "who": [
+   1002,
+   1128
+  ],
+  "big": 0
+ },
+ {
+  "year": 158,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Ulla Kolstad's household moves to Calder, leaving Aud Kolstad behind",
+  "who": [
+   1154,
+   1110
+  ],
+  "big": 0
+ },
+ {
+  "year": 158,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Aud Lindmo's household moves to Ostrel, leaving Grace Tveit behind",
+  "who": [
+   1408,
+   1341
+  ],
+  "big": 0
+ },
+ {
+  "year": 158,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "20 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 20
+ },
+ {
+  "year": 158,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "19 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 19
+ },
+ {
+  "year": 159,
+  "kind": "treaty_strain",
+  "country": "Ostrel",
+  "text": "Families from Ostrel plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 159,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 159,
+  "kind": "leader",
+  "country": "Ostrel",
+  "text": "Cilla Birkeland, 35, becomes leader of Ostrel, child of Vigdis Lindmo (the old leader stepped down; 195 of 444 voices)",
+  "who": [
+   1538
+  ],
+  "big": 2,
+  "why": "the old leader stepped down",
+  "old": 1042
+ },
+ {
+  "year": 159,
+  "kind": "ration",
+  "country": "Ostrel",
+  "text": "Ostrel rations food",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 159,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Cilla Birkeland of Ostrel: ration, offer_split 50",
+  "who": [
+   1538
+  ],
+  "big": 1,
+  "why": "The storehouses are bare, so we must stretch what we have. The talk of Calder's ploughing is fourth-hand. We overstep too. They have fed us before; settle the lines again, face to face.",
+  "say": "The stores are nearly empty, so we all eat less, me and mine the same. I will ask Calder to agree the halves again and mark them clearly."
+ },
+ {
+  "year": 159,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   1538,
+   1255
+  ],
+  "big": 2
+ },
+ {
+  "year": 159,
+  "kind": "gift",
+  "country": "Calder",
+  "text": "Calder sends Ostrel food for 24 people",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 159,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Corin Tangen of Calder: accepted split, send_gift",
+  "who": [
+   1255
+  ],
+  "big": 1,
+  "why": "Half has held, and their food in 154 is still unanswered. I believe they are hungry, and hungry people plough further. A gift costs less than a quarrel. The talk of nine families I cannot trust.",
+  "say": "I have agreed to Cilla Birkeland's halves. They fed us once; now we send food back. I ask most from the fullest barns. Keep your ploughs to our ground."
+ },
+ {
+  "year": 159,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Odd Granlund and Flora Stroud, born in different countries, marry in Calder",
+  "who": [
+   1847,
+   1807
+  ],
+  "big": 1
+ },
+ {
+  "year": 159,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Inka Underhill and Abel Northcott, born in different countries, marry in Calder",
+  "who": [
+   1802,
+   1834
+  ],
+  "big": 1
+ },
+ {
+  "year": 159,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Bram Ostmark and Bess Oakes, born in different countries, marry in Calder",
+  "who": [
+   1793,
+   1722
+  ],
+  "big": 1
+ },
+ {
+  "year": 159,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Einar Ostmark's household moves to Calder, leaving Jens Ostmark behind",
+  "who": [
+   1007,
+   1131
+  ],
+  "big": 0
+ },
+ {
+  "year": 159,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "20 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 20
+ },
+ {
+  "year": 160,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Eskil Moen and Dinah Ostmark, born in different countries, marry in Ostrel",
+  "who": [
+   1852,
+   1863
+  ],
+  "big": 1
+ },
+ {
+  "year": 160,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Wilf Northcott and Minna Ashdown, born in different countries, marry in Ostrel",
+  "who": [
+   1831,
+   1854
+  ],
+  "big": 1
+ },
+ {
+  "year": 160,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Harriet Solberg and Sigurd Granlund, born in different countries, marry in Calder",
+  "who": [
+   1810,
+   1796
+  ],
+  "big": 1
+ },
+ {
+  "year": 160,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Maud Stroud's household moves to Ostrel, leaving Nora Stroud behind",
+  "who": [
+   960,
+   930
+  ],
+  "big": 0
+ },
+ {
+  "year": 160,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "19 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 19
+ },
+ {
+  "year": 160,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "16 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 16
+ },
+ {
+  "year": 161,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Sten Solberg and Kitty Stroud, born in different countries, marry in Ostrel",
+  "who": [
+   1867,
+   1760
+  ],
+  "big": 1
+ },
+ {
+  "year": 161,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Elsie Brindle and Arne Cartwell, born in different countries, marry in Ostrel",
+  "who": [
+   1838,
+   1895
+  ],
+  "big": 1
+ },
+ {
+  "year": 161,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Jasper Fairburn and Pella Rydland, born in different countries, marry in Calder",
+  "who": [
+   1865,
+   1877
+  ],
+  "big": 1
+ },
+ {
+  "year": 161,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Tess Yardley and Leif Ashdown, born in different countries, marry in Calder",
+  "who": [
+   1900,
+   1897
+  ],
+  "big": 1
+ },
+ {
+  "year": 161,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "17 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 17
+ },
+ {
+  "year": 162,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Leif Lindmo and Kitty Tangen, born in different countries, marry in Ostrel",
+  "who": [
+   1906,
+   1930
+  ],
+  "big": 1
+ },
+ {
+  "year": 162,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Vigdis Brekke and Oscar Brindle, born in different countries, marry in Ostrel",
+  "who": [
+   1914,
+   1901
+  ],
+  "big": 1
+ },
+ {
+  "year": 162,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Minna Rosvold's household moves to Calder, leaving Eskil Rosvold behind",
+  "who": [
+   1244,
+   1772
+  ],
+  "big": 0
+ },
+ {
+  "year": 162,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Aud Lindmo's household moves to Calder, leaving Flora Rook behind",
+  "who": [
+   1408,
+   1355
+  ],
+  "big": 0
+ },
+ {
+  "year": 162,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Halvar Ekholt's household moves to Calder, leaving Bo Ekholt behind",
+  "who": [
+   1592,
+   1249
+  ],
+  "big": 0
+ },
+ {
+  "year": 162,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "20 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 20
+ },
+ {
+  "year": 162,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "16 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 16
+ },
+ {
+  "year": 163,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 163,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Yngve Solberg works out a two-man seed press in Calder",
+  "who": [
+   1314
+  ],
+  "big": 1,
+  "what": "a two-man seed press"
+ },
+ {
+  "year": 163,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Falk Rosvold and Vera Tveit, born in different countries, marry in Ostrel",
+  "who": [
+   1918,
+   1935
+  ],
+  "big": 1
+ },
+ {
+  "year": 163,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Hugh Granlund and Hilde Ashdown, born in different countries, marry in Ostrel",
+  "who": [
+   1962,
+   1946
+  ],
+  "big": 1
+ },
+ {
+  "year": 163,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Falk Skarvik's household moves to Ostrel, leaving Ragna Skarvik behind",
+  "who": [
+   1541,
+   1123
+  ],
+  "big": 0
+ },
+ {
+  "year": 163,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "15 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 15
+ },
+ {
+  "year": 163,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "17 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 17
+ },
+ {
+  "year": 164,
+  "kind": "treaty_strain",
+  "country": "Ostrel",
+  "text": "Families from Ostrel plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 164,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 164,
+  "kind": "gift",
+  "country": "Ostrel",
+  "text": "Ostrel sends Calder food for 42 people",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 164,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Cilla Birkeland of Ostrel: offer_split 50, send_gift",
+  "who": [
+   1538
+  ],
+  "big": 1,
+  "why": "Their ploughing is hearsay, and we overstep too. They fed us when our storehouses were bare, and that debt sits with me. Settle the furrows face to face while we are strong and full.",
+  "say": "The harvest was good. Calder fed us in a lean year, so we send food back, and ask to mark the valley again, half and half. Our ploughs too."
+ },
+ {
+  "year": 164,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   1538,
+   1255
+  ],
+  "big": 2
+ },
+ {
+  "year": 164,
+  "kind": "gift",
+  "country": "Calder",
+  "text": "Calder sends Ostrel food for 32 people",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 164,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Corin Tangen of Calder: accepted split, send_gift",
+  "who": [
+   1255
+  ],
+  "big": 1,
+  "why": "Half has held since I first led. They sent food though I think they eat worse than we do. I will not be outgiven, and a fed neighbour ploughs less. I came from Ostrel myself.",
+  "say": "We keep our half and they keep theirs. Cilla Birkeland sent us food, and we will send food back. I ask the fuller barns to give the most."
+ },
+ {
+  "year": 164,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Effie Ostmark and Ivar Lindmo, born in different countries, marry in Ostrel",
+  "who": [
+   1974,
+   1891
+  ],
+  "big": 1
+ },
+ {
+  "year": 164,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Elsie Brindle and Odd Granlund, born in different countries, marry in Ostrel",
+  "who": [
+   1950,
+   1892
+  ],
+  "big": 1
+ },
+ {
+  "year": 164,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Pearl Marlow and Falk Sandvik, born in different countries, marry in Ostrel",
+  "who": [
+   1938,
+   1965
+  ],
+  "big": 1
+ },
+ {
+  "year": 164,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Jonas Kestrel's household moves to Ostrel, leaving Harriet Cartwell behind",
+  "who": [
+   1398,
+   1428
+  ],
+  "big": 0
+ },
+ {
+  "year": 164,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Bo Tveit's household moves to Ostrel, leaving Rolf Rydland behind",
+  "who": [
+   1439,
+   1365
+  ],
+  "big": 0
+ },
+ {
+  "year": 164,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "19 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 19
+ },
+ {
+  "year": 164,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "15 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 15
+ },
+ {
+  "year": 165,
+  "kind": "pathfinder",
+  "country": "Ostrel",
+  "text": "Effie Ostmark, 19, becomes pathfinder of Ostrel (grandchild of Hedda Isdal)",
+  "who": [
+   1974
+  ],
+  "big": 1,
+  "why": "grandchild of Hedda Isdal",
+  "old": 1151
+ },
+ {
+  "year": 165,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Tarn Tveit and Lena Marlow, born in different countries, marry in Ostrel",
+  "who": [
+   1909,
+   1997
+  ],
+  "big": 1
+ },
+ {
+  "year": 165,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Maren Granlund and Rufus Granlund, born in different countries, marry in Ostrel",
+  "who": [
+   1988,
+   1937
+  ],
+  "big": 1
+ },
+ {
+  "year": 165,
+  "kind": "leader_dies",
+  "country": "Calder",
+  "text": "Corin Tangen, leader of Calder, dies at 61 (age)",
+  "who": [
+   1255
+  ],
+  "big": 1
+ },
+ {
+  "year": 165,
+  "kind": "leader",
+  "country": "Calder",
+  "text": "Greta Fairburn, 30, becomes leader of Calder, child of Corin Tangen (the old leader died; 96 of 336 voices)",
+  "who": [
+   1740
+  ],
+  "big": 2,
+  "why": "the old leader died",
+  "old": 1255
+ },
+ {
+  "year": 165,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Liv Tveit's household moves to Calder, leaving Torsten Tveit behind",
+  "who": [
+   1465,
+   1231
+  ],
+  "big": 0
+ },
+ {
+  "year": 165,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Isaac Prescott's household moves to Ostrel, leaving Piers Prescott behind",
+  "who": [
+   1290,
+   1382
+  ],
+  "big": 0
+ },
+ {
+  "year": 165,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "20 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 20
+ },
+ {
+  "year": 165,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "16 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 16
+ },
+ {
+  "year": 166,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Greta Fairburn of Calder: wait",
+  "who": [
+   1740
+  ],
+  "big": 1,
+  "why": "The harvest was rich, the people trust me, and the last agreement stands. Ostrel has twice lately fed us. A family or two creeping onto our ground is hearsay through four mouths. Nothing yet worth a quarrel.",
+  "say": "The barns hold and the agreement with Ostrel stands. Work your fields as before. I will watch the valley, and if anyone ploughs past their share, I will answer it."
+ },
+ {
+  "year": 166,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Anders Solberg and Lottie Ostmark, born in different countries, marry in Ostrel",
+  "who": [
+   1999,
+   1927
+  ],
+  "big": 1
+ },
+ {
+  "year": 166,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Maren Ekholt and Wilf Rook, born in different countries, marry in Ostrel",
+  "who": [
+   1989,
+   1861
+  ],
+  "big": 1
+ },
+ {
+  "year": 166,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Giles Northcott and Inka Birkeland, born in different countries, marry in Calder",
+  "who": [
+   1952,
+   1945
+  ],
+  "big": 1
+ },
+ {
+  "year": 166,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Anders Dunmore and Lottie Quill, born in different countries, marry in Calder",
+  "who": [
+   1986,
+   2018
+  ],
+  "big": 1
+ },
+ {
+  "year": 166,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Odd Northcott and Zelda Prescott, born in different countries, marry in Calder",
+  "who": [
+   2013,
+   1899
+  ],
+  "big": 1
+ },
+ {
+  "year": 166,
+  "kind": "pathfinder",
+  "country": "Calder",
+  "text": "Miles Holloway, 26, becomes pathfinder of Calder (child of Lena Cartwell)",
+  "who": [
+   1829
+  ],
+  "big": 1,
+  "why": "child of Lena Cartwell",
+  "old": 1219
+ },
+ {
+  "year": 166,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Hugh Brindle's household moves to Calder, leaving Nathan Yardley behind",
+  "who": [
+   1138,
+   1425
+  ],
+  "big": 0
+ },
+ {
+  "year": 166,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Grace Brindle's household moves to Calder, leaving Ida Brindle behind",
+  "who": [
+   1276,
+   1457
+  ],
+  "big": 0
+ },
+ {
+  "year": 166,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Gideon Myrdal's household moves to Ostrel, leaving Rufus Myrdal behind",
+  "who": [
+   1424,
+   1762
+  ],
+  "big": 0
+ },
+ {
+  "year": 166,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "20 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 20
+ },
+ {
+  "year": 166,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "17 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 17
+ },
+ {
+  "year": 167,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Viggo Ostmark and Lena Norrby, born in different countries, marry in Ostrel",
+  "who": [
+   2027,
+   2033
+  ],
+  "big": 1
+ },
+ {
+  "year": 167,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Einar Storli's household moves to Calder, leaving Gunna Storli behind",
+  "who": [
+   1404,
+   1008
+  ],
+  "big": 0
+ },
+ {
+  "year": 167,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Elna Ostmark's household moves to Calder, leaving Cora Yardley behind",
+  "who": [
+   1639,
+   1409
+  ],
+  "big": 0
+ },
+ {
+  "year": 167,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "23 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 23
+ },
+ {
+  "year": 167,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "21 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 21
+ },
+ {
+  "year": 168,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 168,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Yngve Solberg works out a crop almanac in Ostrel",
+  "who": [
+   1314
+  ],
+  "big": 1,
+  "what": "a crop almanac"
+ },
+ {
+  "year": 168,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Kell Skarvik and Jessamy Ostmark, born in different countries, marry in Ostrel",
+  "who": [
+   2002,
+   2042
+  ],
+  "big": 1
+ },
+ {
+  "year": 168,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Lars Jessop and Cora Lindmo, born in different countries, marry in Ostrel",
+  "who": [
+   2009,
+   2049
+  ],
+  "big": 1
+ },
+ {
+  "year": 168,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Hedda Rosvold and Basil Whitlock, born in different countries, marry in Ostrel",
+  "who": [
+   2035,
+   2044
+  ],
+  "big": 1
+ },
+ {
+  "year": 168,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Cora Jessop and Arne Underhill, born in different countries, marry in Calder",
+  "who": [
+   2022,
+   2025
+  ],
+  "big": 1
+ },
+ {
+  "year": 168,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Aud Lindmo's household moves to Calder, leaving Flora Rook behind",
+  "who": [
+   1408,
+   1355
+  ],
+  "big": 0
+ },
+ {
+  "year": 168,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Pella Kolstad's household moves to Calder, leaving Asta Kolstad behind",
+  "who": [
+   1736,
+   1359
+  ],
+  "big": 0
+ },
+ {
+  "year": 168,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Katla Skarvik's household moves to Ostrel, leaving Finn Skarvik behind",
+  "who": [
+   2036,
+   1543
+  ],
+  "big": 0
+ },
+ {
+  "year": 168,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Einar Storli's household moves to Ostrel, leaving Edda Skarvik behind",
+  "who": [
+   1404,
+   1471
+  ],
+  "big": 0
+ },
+ {
+  "year": 168,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "17 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 17
+ },
+ {
+  "year": 168,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "18 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 18
+ },
+ {
+  "year": 169,
+  "kind": "treaty_strain",
+  "country": "Ostrel",
+  "text": "Families from Ostrel plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 169,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 169,
+  "kind": "gift",
+  "country": "Ostrel",
+  "text": "Ostrel sends Calder food for 37 people",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 169,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Cilla Birkeland of Ostrel: offer_split 50, send_gift",
+  "who": [
+   1538
+  ],
+  "big": 1,
+  "why": "Five years on, the furrows have crept again, theirs and ours. Talk of their ploughing is still only talk. They eat worse than us, and hunger pushes ploughs. A gift and fresh marks cost less than quarrels.",
+  "say": "Both sides have ploughed past the line, ours too. I'll meet Calder, walk the ground and mark it half and half again. They're eating thin, so we'll send food."
+ },
+ {
+  "year": 169,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   1538,
+   1740
+  ],
+  "big": 2
+ },
+ {
+  "year": 169,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Greta Fairburn of Calder: accepted split",
+  "who": [
+   1740
+  ],
+  "big": 1,
+  "why": "Half is fair, and we already hold near it. Their ploughing is talk through many mouths. My barns are uneven and war with eleven guards gains nothing. They send food. Keep the peace.",
+  "say": "I have accepted Ostrel's offer: half the valley each, as before. Plough to our half and no further. Those with full barns, mind your stores."
+ },
+ {
+  "year": 169,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Una Ingram and Falk Ekholt, born in different countries, marry in Ostrel",
+  "who": [
+   2068,
+   2039
+  ],
+  "big": 1
+ },
+ {
+  "year": 169,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Oscar Norrby and Hedda Solberg, born in different countries, marry in Calder",
+  "who": [
+   1709,
+   1872
+  ],
+  "big": 1
+ },
+ {
+  "year": 169,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Giles Fairburn's household moves to Calder, leaving Alden Fairburn behind",
+  "who": [
+   1399,
+   1777
+  ],
+  "big": 0
+ },
+ {
+  "year": 169,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "22 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 22
+ },
+ {
+  "year": 169,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "16 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 16
+ },
+ {
+  "year": 170,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails in Calder",
+  "who": [],
+  "big": 1,
+  "hungry": 0.02
+ },
+ {
+  "year": 170,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Edwin Yardley and Jorun Kvern, born in different countries, marry in Ostrel",
+  "who": [
+   2030,
+   2055
+  ],
+  "big": 1
+ },
+ {
+  "year": 170,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Dorte Kvern's household moves to Calder, leaving Elna Tangen behind",
+  "who": [
+   1377,
+   1316
+  ],
+  "big": 0
+ },
+ {
+  "year": 170,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Mabel Granlund's household moves to Ostrel, leaving Abel Granlund behind",
+  "who": [
+   1678,
+   1524
+  ],
+  "big": 0
+ },
+ {
+  "year": 170,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "22 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 22
+ },
+ {
+  "year": 170,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "17 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 17
+ },
+ {
+  "year": 171,
+  "kind": "ration",
+  "country": "Calder",
+  "text": "Calder rations food",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 171,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Greta Fairburn of Calder: ration",
+  "who": [
+   1740
+  ],
+  "big": 1,
+  "why": "Ten months of food will not reach a year, and some barns are near bare. The split holds and their creeping is only talk. Trust is high enough now to ask hardship of everyone.",
+  "say": "The harvest was poor and our food may not last. From today every table eats less, mine with yours. Your barns stay your own. The valley agreement stands."
+ },
+ {
+  "year": 171,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Piers Granlund and Edda Kolstad, born in different countries, marry in Ostrel",
+  "who": [
+   2091,
+   2099
+  ],
+  "big": 1
+ },
+ {
+  "year": 171,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Mabel Granlund and Orm Ekholt, born in different countries, marry in Ostrel",
+  "who": [
+   1678,
+   1869
+  ],
+  "big": 1
+ },
+ {
+  "year": 171,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Frida Jessop and Nathan Northcott, born in different countries, marry in Calder",
+  "who": [
+   1947,
+   2118
+  ],
+  "big": 1
+ },
+ {
+  "year": 171,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Elsie Brindle's household moves to Calder, leaving Ida Brindle behind",
+  "who": [
+   1838,
+   1457
+  ],
+  "big": 0
+ },
+ {
+  "year": 171,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "19 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 19
+ },
+ {
+  "year": 172,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Cora Cartwell and Finn Fairburn, born in different countries, marry in Ostrel",
+  "who": [
+   2069,
+   2112
+  ],
+  "big": 1
+ },
+ {
+  "year": 172,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Vera Prescott and Tarn Ostmark, born in different countries, marry in Ostrel",
+  "who": [
+   2139,
+   2131
+  ],
+  "big": 1
+ },
+ {
+  "year": 172,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Asta Nesheim and Piers Skarvik, born in different countries, marry in Ostrel",
+  "who": [
+   2125,
+   2047
+  ],
+  "big": 1
+ },
+ {
+  "year": 172,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "21 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 21
+ },
+ {
+  "year": 172,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "17 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 17
+ },
+ {
+  "year": 173,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 173,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Prue Lindmo and Per Rosvold, born in different countries, marry in Ostrel",
+  "who": [
+   2145,
+   2149
+  ],
+  "big": 1
+ },
+ {
+  "year": 173,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Noel Rook and Brenna Brekke, born in different countries, marry in Calder",
+  "who": [
+   2172,
+   2103
+  ],
+  "big": 1
+ },
+ {
+  "year": 173,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Corin Harker and Adela Ekholt, born in different countries, marry in Calder",
+  "who": [
+   2078,
+   2167
+  ],
+  "big": 1
+ },
+ {
+  "year": 173,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Nora Marlow's household moves to Calder, leaving Cora Yardley behind",
+  "who": [
+   1381,
+   1409
+  ],
+  "big": 0
+ },
+ {
+  "year": 173,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Sigurd Kvern's household moves to Calder, leaving Einar Isdal behind",
+  "who": [
+   1332,
+   1162
+  ],
+  "big": 0
+ },
+ {
+  "year": 173,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Viggo Dunmore's household moves to Calder, leaving Anders Harker behind",
+  "who": [
+   1436,
+   1367
+  ],
+  "big": 0
+ },
+ {
+  "year": 173,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Grace Brindle's household moves to Ostrel, leaving Alma Brindle behind",
+  "who": [
+   1276,
+   1503
+  ],
+  "big": 0
+ },
+ {
+  "year": 173,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Aud Lindmo's household moves to Ostrel, leaving Grace Tveit behind",
+  "who": [
+   1408,
+   1341
+  ],
+  "big": 0
+ },
+ {
+  "year": 173,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "24 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 24
+ },
+ {
+  "year": 173,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "18 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 18
+ },
+ {
+  "year": 174,
+  "kind": "treaty_strain",
+  "country": "Ostrel",
+  "text": "Families from Ostrel plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 174,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 174,
+  "kind": "gift",
+  "country": "Ostrel",
+  "text": "Ostrel sends Calder food for 45 people",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 174,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Cilla Birkeland of Ostrel: offer_split 50, send_gift",
+  "who": [
+   1538
+  ],
+  "big": 1,
+  "why": "We plough 54 parts ourselves, so I can't cry thief. Five years have passed; renew the bargain before talk hardens into quarrel. We can spare the food, and Calder has dealt fairly with us.",
+  "say": "It is time to renew our word with Calder: half each. Our own furrows have strayed too, and we will draw them back. We send food, as good neighbours do."
+ },
+ {
+  "year": 174,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   1538,
+   1740
+  ],
+  "big": 2
+ },
+ {
+  "year": 174,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Greta Fairburn of Calder: accepted split",
+  "who": [
+   1740
+  ],
+  "big": 1,
+  "why": "Half is what we have held since my first years. Their creeping ploughs are only talk from many mouths, and their food keeps coming. Eleven guards win me nothing, and nearly nobody wants a fight.",
+  "say": "We keep our half and they keep theirs, as before. Plough what is ours, every furrow of it. If any of theirs crosses over, bring me what you saw yourself."
+ },
+ {
+  "year": 174,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Signe Solberg and Conrad Tveit, born in different countries, marry in Ostrel",
+  "who": [
+   2186,
+   2196
+  ],
+  "big": 1
+ },
+ {
+  "year": 174,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Basil Birkeland and Vigdis Skarvik, born in different countries, marry in Ostrel",
+  "who": [
+   2197,
+   2136
+  ],
+  "big": 1
+ },
+ {
+  "year": 174,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Vera Ostmark and Torsten Rydland, born in different countries, marry in Ostrel",
+  "who": [
+   2171,
+   2156
+  ],
+  "big": 1
+ },
+ {
+  "year": 174,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Pearl Tveit and Tarn Ostmark, born in different countries, marry in Calder",
+  "who": [
+   2194,
+   2082
+  ],
+  "big": 1
+ },
+ {
+  "year": 174,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Jorun Ekholt and Isaac Granlund, born in different countries, marry in Calder",
+  "who": [
+   2076,
+   2165
+  ],
+  "big": 1
+ },
+ {
+  "year": 174,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Maren Ekholt's household moves to Calder, leaving Thora Ekholt behind",
+  "who": [
+   1223,
+   1195
+  ],
+  "big": 0
+ },
+ {
+  "year": 174,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Thora Solberg's household moves to Calder, leaving Edda Solberg behind",
+  "who": [
+   1331,
+   2050
+  ],
+  "big": 0
+ },
+ {
+  "year": 174,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Wilf Northcott's household moves to Calder, leaving Grace Brindle behind",
+  "who": [
+   1831,
+   1276
+  ],
+  "big": 0
+ },
+ {
+  "year": 174,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Nathan Lindmo's household moves to Ostrel, leaving Jasper Rosvold behind",
+  "who": [
+   1728,
+   1650
+  ],
+  "big": 0
+ },
+ {
+  "year": 174,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "23 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 23
+ },
+ {
+  "year": 174,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "19 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 19
+ },
+ {
+  "year": 175,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Abel Ingram and Maren Skarvik, born in different countries, marry in Ostrel",
+  "who": [
+   2220,
+   2159
+  ],
+  "big": 1
+ },
+ {
+  "year": 175,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Tobias Brekke and Inka Ashdown, born in different countries, marry in Calder",
+  "who": [
+   2214,
+   2202
+  ],
+  "big": 1
+ },
+ {
+  "year": 175,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Nathan Quill and Pella Harker, born in different countries, marry in Calder",
+  "who": [
+   2216,
+   2181
+  ],
+  "big": 1
+ },
+ {
+  "year": 175,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Delia Stroud and Ivar Torvund, born in different countries, marry in Calder",
+  "who": [
+   2219,
+   2182
+  ],
+  "big": 1
+ },
+ {
+  "year": 175,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Maren Granlund's household moves to Calder, leaving Conrad Aasen behind",
+  "who": [
+   1224,
+   1812
+  ],
+  "big": 0
+ },
+ {
+  "year": 175,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "24 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 24
+ },
+ {
+  "year": 175,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "19 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 19
+ },
+ {
+  "year": 176,
+  "kind": "ration",
+  "country": "Calder",
+  "text": "Calder rations food",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 176,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Greta Fairburn of Calder: ration",
+  "who": [
+   1740
+  ],
+  "big": 1,
+  "why": "Nine months will not reach the next harvest, and one has already starved. Trust is high, so they will bear it. The split stands; I see no gain in quarrelling while my mother lives over there.",
+  "say": "The harvest was poor and some barns run low. From today every table eats less, mine the same as yours. Do it now and we reach the reaping."
+ },
+ {
+  "year": 176,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Delia Lindmo and Orm Solberg, born in different countries, marry in Ostrel",
+  "who": [
+   2191,
+   2113
+  ],
+  "big": 1
+ },
+ {
+  "year": 176,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Walter Birkeland and Thora Lindmo, born in different countries, marry in Calder",
+  "who": [
+   2222,
+   2233
+  ],
+  "big": 1
+ },
+ {
+  "year": 176,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Jessamy Stroud's household moves to Ostrel, leaving Cyrus Stroud behind",
+  "who": [
+   1721,
+   1634
+  ],
+  "big": 0
+ },
+ {
+  "year": 176,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "18 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 18
+ },
+ {
+  "year": 176,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "20 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 20
+ },
+ {
+  "year": 177,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Arne Rydland and Nora Havnes, born in different countries, marry in Ostrel",
+  "who": [
+   2180,
+   2272
+  ],
+  "big": 1
+ },
+ {
+  "year": 177,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Viggo Kestrel and Dinah Prescott, born in different countries, marry in Ostrel",
+  "who": [
+   2209,
+   2215
+  ],
+  "big": 1
+ },
+ {
+  "year": 177,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Magnus Stroud and Ida Ekholt, born in different countries, marry in Ostrel",
+  "who": [
+   2235,
+   2274
+  ],
+  "big": 1
+ },
+ {
+  "year": 177,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Conrad Nesheim and Asta Holloway, born in different countries, marry in Ostrel",
+  "who": [
+   2225,
+   2232
+  ],
+  "big": 1
+ },
+ {
+  "year": 177,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Giles Northcott and Katla Marlow, born in different countries, marry in Ostrel",
+  "who": [
+   2240,
+   2190
+  ],
+  "big": 1
+ },
+ {
+  "year": 177,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Oda Ostmark and Felix Langley, born in different countries, marry in Calder",
+  "who": [
+   2079,
+   2265
+  ],
+  "big": 1
+ },
+ {
+  "year": 177,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Eskil Ostmark and Opal Brindle, born in different countries, marry in Calder",
+  "who": [
+   2236,
+   2269
+  ],
+  "big": 1
+ },
+ {
+  "year": 177,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Cilla Rydland's household moves to Calder, leaving Hale Sandvik behind",
+  "who": [
+   1440,
+   1482
+  ],
+  "big": 0
+ },
+ {
+  "year": 177,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "22 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 22
+ },
+ {
+  "year": 178,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 178,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Joren Ulven works out a two-man seed press in Ostrel",
+  "who": [
+   1557
+  ],
+  "big": 1,
+  "what": "a two-man seed press"
+ },
+ {
+  "year": 178,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Minna Rosvold's household moves to Calder, leaving Viggo Dunmore behind",
+  "who": [
+   1244,
+   1436
+  ],
+  "big": 0
+ },
+ {
+  "year": 178,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Orm Brekke's household moves to Ostrel, leaving Falk Brekke behind",
+  "who": [
+   1689,
+   1454
+  ],
+  "big": 0
+ },
+ {
+  "year": 178,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "25 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 25
+ },
+ {
+  "year": 178,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "20 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 20
+ },
+ {
+  "year": 179,
+  "kind": "treaty_strain",
+  "country": "Ostrel",
+  "text": "Families from Ostrel plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 179,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 179,
+  "kind": "ration",
+  "country": "Ostrel",
+  "text": "Ostrel rations food",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 179,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Cilla Birkeland of Ostrel: offer_split 50, ration",
+  "who": [
+   1538
+  ],
+  "big": 1,
+  "why": "Talk of their ploughing is thin, and we've crept to 54 ourselves. Renew the bargain before it sours. With a poor harvest, more mouths and seven months put by, I can't spare a gift this year.",
+  "say": "We will renew the half-and-half with Calder, and keep to it ourselves. The harvest was poor, so we all eat a little less now, me the same as you."
+ },
+ {
+  "year": 179,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   1538,
+   1740
+  ],
+  "big": 2
+ },
+ {
+  "year": 179,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Greta Fairburn of Calder: accepted split, wait",
+  "who": [
+   1740
+  ],
+  "big": 1,
+  "why": "Half has served since before I led. Their creeping ploughs are talk passed through many mouths. Barns are sound, nobody wants a fight, and I see no gain in changing course.",
+  "say": "Cilla Birkeland offers half and half, and I have taken it. Plough your own ground as before. If theirs strays, I want it from someone who saw it."
+ },
+ {
+  "year": 179,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Tarn Fossby and Nora Cartwell, born in different countries, marry in Ostrel",
+  "who": [
+   2229,
+   2317
+  ],
+  "big": 1
+ },
+ {
+  "year": 179,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Giles Skarvik and Ragna Bergan, born in different countries, marry in Ostrel",
+  "who": [
+   2248,
+   2259
+  ],
+  "big": 1
+ },
+ {
+  "year": 179,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Adela Havnes and Dag Granlund, born in different countries, marry in Ostrel",
+  "who": [
+   2066,
+   2256
+  ],
+  "big": 1
+ },
+ {
+  "year": 179,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Nanna Skarvik's household moves to Calder, leaving Thora Granlund behind",
+  "who": [
+   1750,
+   1884
+  ],
+  "big": 0
+ },
+ {
+  "year": 179,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Lars Rosvold's household moves to Ostrel, leaving Katla Norrby behind",
+  "who": [
+   1756,
+   1122
+  ],
+  "big": 0
+ },
+ {
+  "year": 179,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "26 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 26
+ },
+ {
+  "year": 179,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "22 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 22
+ },
+ {
+  "year": 180,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Einar Solberg's household moves to Calder, leaving Arne Dahlrun behind",
+  "who": [
+   1605,
+   1713
+  ],
+  "big": 0
+ },
+ {
+  "year": 180,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "21 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 21
+ },
+ {
+  "year": 180,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "20 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 20
+ },
+ {
+  "year": 181,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails in Calder",
+  "who": [],
+  "big": 1,
+  "hungry": 0.05
+ },
+ {
+  "year": 181,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Sten Quill and Cora Granlund, born in different countries, marry in Ostrel",
+  "who": [
+   2335,
+   2363
+  ],
+  "big": 1
+ },
+ {
+  "year": 181,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Kell Solberg and Zelda Storli, born in different countries, marry in Ostrel",
+  "who": [
+   2339,
+   2361
+  ],
+  "big": 1
+ },
+ {
+  "year": 181,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Minna Lindmo and Quentin Stroud, born in different countries, marry in Ostrel",
+  "who": [
+   2255,
+   2359
+  ],
+  "big": 1
+ },
+ {
+  "year": 181,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Cora Northcott and Orm Northcott, born in different countries, marry in Calder",
+  "who": [
+   2290,
+   2343
+  ],
+  "big": 1
+ },
+ {
+  "year": 181,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Jessamy Ekholt and Einar Rydland, born in different countries, marry in Calder",
+  "who": [
+   2354,
+   2337
+  ],
+  "big": 1
+ },
+ {
+  "year": 181,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Harriet Ekholt and Ulf Cartwell, born in different countries, marry in Calder",
+  "who": [
+   2360,
+   2277
+  ],
+  "big": 1
+ },
+ {
+  "year": 181,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Alden Fairburn's household moves to Calder, leaving Lucan Oakes behind",
+  "who": [
+   1777,
+   1880
+  ],
+  "big": 0
+ },
+ {
+  "year": 181,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Miles Brindle's household moves to Ostrel, leaving Cyrus Northcott behind",
+  "who": [
+   1704,
+   1744
+  ],
+  "big": 0
+ },
+ {
+  "year": 181,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "29 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 29
+ },
+ {
+  "year": 181,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "23 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 23
+ },
+ {
+  "year": 182,
+  "kind": "famine_deaths",
+  "country": "Calder",
+  "text": "7 people of Calder die of hunger",
+  "who": [
+   1649,
+   1811,
+   1737,
+   1853,
+   1728,
+   2786,
+   2838
+  ],
+  "big": 1,
+  "dead": 7
+ },
+ {
+  "year": 182,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Elsie Northcott and Sten Ekholt, born in different countries, marry in Calder",
+  "who": [
+   1990,
+   1887
+  ],
+  "big": 1
+ },
+ {
+  "year": 182,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Birla Yardley and Miles Granlund, born in different countries, marry in Calder",
+  "who": [
+   2373,
+   2350
+  ],
+  "big": 1
+ },
+ {
+  "year": 182,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Jonas Kestrel's household moves to Ostrel, leaving Harriet Cartwell behind",
+  "who": [
+   1398,
+   1428
+  ],
+  "big": 0
+ },
+ {
+  "year": 182,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "24 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 24
+ },
+ {
+  "year": 182,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "20 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 20
+ },
+ {
+  "year": 183,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 183,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails in Calder",
+  "who": [],
+  "big": 1,
+  "hungry": 0.22
+ },
+ {
+  "year": 183,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Nanna Nesheim and Rowan Rook, born in different countries, marry in Ostrel",
+  "who": [
+   2365,
+   2415
+  ],
+  "big": 1
+ },
+ {
+  "year": 183,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Rolf Fossby and Flora Skarvik, born in different countries, marry in Ostrel",
+  "who": [
+   2403,
+   2393
+  ],
+  "big": 1
+ },
+ {
+  "year": 183,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Jessamy Solberg and Finn Granlund, born in different countries, marry in Ostrel",
+  "who": [
+   2418,
+   2301
+  ],
+  "big": 1
+ },
+ {
+  "year": 183,
+  "kind": "famine_deaths",
+  "country": "Calder",
+  "text": "11 people of Calder die of hunger",
+  "who": [
+   2094,
+   2119,
+   2172,
+   2269,
+   2444,
+   2551,
+   1940,
+   2895,
+   2903,
+   1364,
+   2160
+  ],
+  "big": 1,
+  "dead": 11
+ },
+ {
+  "year": 183,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Maud Kestrel and Eskil Ostmark, born in different countries, marry in Calder",
+  "who": [
+   2016,
+   2236
+  ],
+  "big": 1
+ },
+ {
+  "year": 183,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Delia Tangen and Sigurd Brindle, born in different countries, marry in Calder",
+  "who": [
+   2408,
+   2406
+  ],
+  "big": 1
+ },
+ {
+  "year": 183,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "16 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 16
+ },
+ {
+  "year": 183,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "21 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 21
+ },
+ {
+  "year": 184,
+  "kind": "treaty_strain",
+  "country": "Ostrel",
+  "text": "Families from Ostrel plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 184,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 184,
+  "kind": "raid",
+  "country": "Calder",
+  "text": "6 people of Calder, led by Odd Northcott without orders, raid Ostrel's stores in the valley and are driven back. Killed: 0 of Ostrel, 1 of Calder (Odd Northcott)",
+  "who": [
+   2013,
+   1832,
+   1899,
+   1962,
+   2030,
+   2417,
+   2013
+  ],
+  "big": 2,
+  "ordered": false,
+  "won": false,
+  "dead": [
+   2013
+  ],
+  "food": 0
+ },
+ {
+  "year": 184,
+  "kind": "ration",
+  "country": "Calder",
+  "text": "Calder rations food",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 184,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Greta Fairburn of Calder: ration, offer_split 50",
+  "who": [
+   1740
+  ],
+  "big": 1,
+  "why": "Four months' food will not reach harvest. The raid cost us a man, gained little I can see, and may sour Ostrel. Renewing the old half steadies things while we are weak.",
+  "say": "Every table eats less from today, mine too. Our stores will not last to harvest otherwise. No more raids. I will renew the half with Ostrel."
+ },
+ {
+  "year": 184,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   1740,
+   1538
+  ],
+  "big": 2
+ },
+ {
+  "year": 184,
+  "kind": "train",
+  "country": "Ostrel",
+  "text": "Ostrel trains more guards",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 184,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Cilla Birkeland of Ostrel: accepted split, train_guards",
+  "who": [
+   1538
+  ],
+  "big": 1,
+  "why": "Half is fair, and we plough 54 ourselves. But sixteen walked into our stores and a man died. I'll keep the bargain, send no reward for thieving, and see our doors are watched.",
+  "say": "We take Greta's half and hold to it. A man is dead over our grain, and I want no more. More of us will guard the stores, not to march anywhere."
+ },
+ {
+  "year": 184,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Rowan Ekholt and Minna Kvern, born in different countries, marry in Calder",
+  "who": [
+   2246,
+   2148
+  ],
+  "big": 1
+ },
+ {
+  "year": 184,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Tess Jessop and Tarn Tveit, born in different countries, marry in Calder",
+  "who": [
+   2332,
+   2427
+  ],
+  "big": 1
+ },
+ {
+  "year": 184,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Oscar Langley and Elna Dahlrun, born in different countries, marry in Calder",
+  "who": [
+   2411,
+   2401
+  ],
+  "big": 1
+ },
+ {
+  "year": 184,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Gorm Granlund and Zelda Prescott, born in different countries, marry in Calder",
+  "who": [
+   2407,
+   2446
+  ],
+  "big": 1
+ },
+ {
+  "year": 184,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Conrad Yardley's household moves to Ostrel, leaving Miles Stroud behind",
+  "who": [
+   1663,
+   1566
+  ],
+  "big": 0
+ },
+ {
+  "year": 184,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "22 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 22
+ },
+ {
+  "year": 185,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Giles Skarvik and Dagny Rook, born in different countries, marry in Ostrel",
+  "who": [
+   2248,
+   2470
+  ],
+  "big": 1
+ },
+ {
+  "year": 185,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Maud Brindle and Ivar Solberg, born in different countries, marry in Ostrel",
+  "who": [
+   2440,
+   2210
+  ],
+  "big": 1
+ },
+ {
+  "year": 185,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Brenna Brekke and Abel Langley, born in different countries, marry in Calder",
+  "who": [
+   2103,
+   1951
+  ],
+  "big": 1
+ },
+ {
+  "year": 185,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Nora Whitlock and Lars Fairburn, born in different countries, marry in Calder",
+  "who": [
+   2438,
+   2471
+  ],
+  "big": 1
+ },
+ {
+  "year": 185,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Lena Isdal and Falk Brekke, born in different countries, marry in Calder",
+  "who": [
+   2485,
+   2469
+  ],
+  "big": 1
+ },
+ {
+  "year": 185,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Dorte Brindle and Alden Solberg, born in different countries, marry in Calder",
+  "who": [
+   2379,
+   2443
+  ],
+  "big": 1
+ },
+ {
+  "year": 185,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Finn Fairburn's household moves to Calder, leaving Grace Fairburn behind",
+  "who": [
+   2112,
+   1510
+  ],
+  "big": 0
+ },
+ {
+  "year": 185,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Oda Ostmark's household moves to Calder, leaving Frida Jessop behind",
+  "who": [
+   2079,
+   1947
+  ],
+  "big": 0
+ },
+ {
+  "year": 185,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Tarn Tveit's household moves to Ostrel, leaving Ylva Tveit behind",
+  "who": [
+   1909,
+   1717
+  ],
+  "big": 0
+ },
+ {
+  "year": 185,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "19 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 19
+ },
+ {
+  "year": 185,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "21 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 21
+ },
+ {
+  "year": 186,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Oda Ekholt and Conrad Underhill, born in different countries, marry in Ostrel",
+  "who": [
+   2436,
+   2437
+  ],
+  "big": 1
+ },
+ {
+  "year": 186,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Birla Granlund and Edwin Solberg, born in different countries, marry in Ostrel",
+  "who": [
+   2475,
+   2486
+  ],
+  "big": 1
+ },
+ {
+  "year": 186,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Zelda Holloway and Bram Sandvik, born in different countries, marry in Calder",
+  "who": [
+   2477,
+   2502
+  ],
+  "big": 1
+ },
+ {
+  "year": 186,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Ulf Torvund and Mabel Jessop, born in different countries, marry in Calder",
+  "who": [
+   2476,
+   2480
+  ],
+  "big": 1
+ },
+ {
+  "year": 186,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Nils Brindle and Maud Havnes, born in different countries, marry in Calder",
+  "who": [
+   2464,
+   2389
+  ],
+  "big": 1
+ },
+ {
+  "year": 186,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Harriet Cartwell's household moves to Ostrel, leaving Ulf Ekholt behind",
+  "who": [
+   1428,
+   1435
+  ],
+  "big": 0
+ },
+ {
+  "year": 186,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "19 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 19
+ },
+ {
+  "year": 186,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "22 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 22
+ },
+ {
+  "year": 187,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails in Calder",
+  "who": [],
+  "big": 1,
+  "hungry": 0.016
+ },
+ {
+  "year": 187,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Elias Ostmark and Katla Fairburn, born in different countries, marry in Ostrel",
+  "who": [
+   2518,
+   2533
+  ],
+  "big": 1
+ },
+ {
+  "year": 187,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Ulla Brekke and Jasper Rosvold, born in different countries, marry in Ostrel",
+  "who": [
+   2467,
+   2484
+  ],
+  "big": 1
+ },
+ {
+  "year": 187,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Falk Moen and Elsie Kestrel, born in different countries, marry in Calder",
+  "who": [
+   2465,
+   2413
+  ],
+  "big": 1
+ },
+ {
+  "year": 187,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Edda Brekke and Bennet Norrby, born in different countries, marry in Calder",
+  "who": [
+   2529,
+   2517
+  ],
+  "big": 1
+ },
+ {
+  "year": 187,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Nora Marlow's household moves to Calder, leaving Conrad Yardley behind",
+  "who": [
+   1381,
+   1663
+  ],
+  "big": 0
+ },
+ {
+  "year": 187,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Gideon Northcott's household moves to Ostrel, leaving Noel Stroud behind",
+  "who": [
+   1569,
+   1551
+  ],
+  "big": 0
+ },
+ {
+  "year": 187,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Ida Aasen's household moves to Ostrel, leaving Magnus Aasen behind",
+  "who": [
+   1747,
+   1406
+  ],
+  "big": 0
+ },
+ {
+  "year": 187,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "28 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 28
+ },
+ {
+  "year": 187,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "22 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 22
+ },
+ {
+  "year": 188,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 188,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Orm Granlund and Alma Rosvold, born in different countries, marry in Ostrel",
+  "who": [
+   2535,
+   2416
+  ],
+  "big": 1
+ },
+ {
+  "year": 188,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Liv Stroud and Nathan Lindmo, born in different countries, marry in Ostrel",
+  "who": [
+   2549,
+   2588
+  ],
+  "big": 1
+ },
+ {
+  "year": 188,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Cora Granlund and Joren Whitlock, born in different countries, marry in Ostrel",
+  "who": [
+   2587,
+   2561
+  ],
+  "big": 1
+ },
+ {
+  "year": 188,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Prue Kolstad and Arne Moen, born in different countries, marry in Calder",
+  "who": [
+   2392,
+   2555
+  ],
+  "big": 1
+ },
+ {
+  "year": 188,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Opal Holloway and Halvar Moen, born in different countries, marry in Calder",
+  "who": [
+   2511,
+   2565
+  ],
+  "big": 1
+ },
+ {
+  "year": 188,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Lena Kolstad and Torsten Marlow, born in different countries, marry in Calder",
+  "who": [
+   2546,
+   2566
+  ],
+  "big": 1
+ },
+ {
+  "year": 188,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Harriet Cartwell's household moves to Calder, leaving Jonas Kestrel behind",
+  "who": [
+   1428,
+   1398
+  ],
+  "big": 0
+ },
+ {
+  "year": 188,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Asta Harker's household moves to Ostrel, leaving Sten Ekholt behind",
+  "who": [
+   2435,
+   1887
+  ],
+  "big": 0
+ },
+ {
+  "year": 188,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Vera Solberg's household moves to Ostrel, leaving Rufus Myrdal behind",
+  "who": [
+   1835,
+   1762
+  ],
+  "big": 0
+ },
+ {
+  "year": 188,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "23 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 23
+ },
+ {
+  "year": 189,
+  "kind": "treaty_strain",
+  "country": "Ostrel",
+  "text": "Families from Ostrel plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 189,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 189,
+  "kind": "stand_down",
+  "country": "Ostrel",
+  "text": "Ostrel sends guards back to the fields",
+  "who": [],
+  "big": 0
+ },
+ {
+  "year": 189,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Cilla Birkeland of Ostrel: offer_split 50, stand_down",
+  "who": [
+   1538
+  ],
+  "big": 1,
+  "why": "Five years since the last bargain, and renewing has kept us from blood. Their creeping is thin talk, and we creep too. No raid since; idle guards are better in our fields while our numbers grow.",
+  "say": "We'll offer Calder half the valley again, as fair neighbours do. The extra guards go back to the fields. I haven't forgotten the raid, but bread is our need now."
+ },
+ {
+  "year": 189,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   1538,
+   1740
+  ],
+  "big": 2
+ },
+ {
+  "year": 189,
+  "kind": "train",
+  "country": "Calder",
+  "text": "Calder trains more guards",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 189,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Greta Fairburn of Calder: accepted split, train_guards",
+  "who": [
+   1740
+  ],
+  "big": 1,
+  "why": "Half has held and nobody wants a fight. But Ostrel has been training guards since the raid, we have fourteen and no wall. I will not bargain later from weakness.",
+  "say": "The valley stays halved, as agreed. Plough your own ground. We will train more guards, because a bargain holds better when both sides can stand behind it."
+ },
+ {
+  "year": 189,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Hale Havnes and Pearl Dahlrun, born in different countries, marry in Ostrel",
+  "who": [
+   2250,
+   2540
+  ],
+  "big": 1
+ },
+ {
+  "year": 189,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Arne Granlund and Opal Rosvold, born in different countries, marry in Ostrel",
+  "who": [
+   2522,
+   2584
+  ],
+  "big": 1
+ },
+ {
+  "year": 189,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Basil Tveit and Elna Tveit, born in different countries, marry in Ostrel",
+  "who": [
+   2396,
+   2563
+  ],
+  "big": 1
+ },
+ {
+  "year": 189,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Elsie Langley and Dag Rosvold, born in different countries, marry in Calder",
+  "who": [
+   2536,
+   2606
+  ],
+  "big": 1
+ },
+ {
+  "year": 189,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Rowan Underhill and Pella Dahlrun, born in different countries, marry in Calder",
+  "who": [
+   2542,
+   2491
+  ],
+  "big": 1
+ },
+ {
+  "year": 189,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Grace Rydland and Kell Granlund, born in different countries, marry in Calder",
+  "who": [
+   2617,
+   2534
+  ],
+  "big": 1
+ },
+ {
+  "year": 189,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Frida Sandvik and Conrad Underhill, born in different countries, marry in Calder",
+  "who": [
+   2604,
+   2437
+  ],
+  "big": 1
+ },
+ {
+  "year": 189,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Viggo Dunmore's household moves to Calder, leaving Hale Dunmore behind",
+  "who": [
+   1436,
+   1420
+  ],
+  "big": 0
+ },
+ {
+  "year": 189,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Sten Granlund's household moves to Calder, leaving Asta Granlund behind",
+  "who": [
+   1608,
+   2428
+  ],
+  "big": 0
+ },
+ {
+  "year": 189,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Elsie Brindle's household moves to Calder, leaving Una Ingram behind",
+  "who": [
+   1838,
+   2068
+  ],
+  "big": 0
+ },
+ {
+  "year": 189,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Ulla Torvund's household moves to Ostrel, leaving Falk Torvund behind",
+  "who": [
+   1572,
+   1967
+  ],
+  "big": 0
+ },
+ {
+  "year": 189,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Pella Norrby's household moves to Ostrel, leaving Dorte Norrby behind",
+  "who": [
+   1855,
+   1498
+  ],
+  "big": 0
+ },
+ {
+  "year": 189,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Jens Isdal's household moves to Ostrel, leaving Cora Isdal behind",
+  "who": [
+   1805,
+   2394
+  ],
+  "big": 0
+ },
+ {
+  "year": 189,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "26 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 26
+ },
+ {
+  "year": 189,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "21 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 21
+ },
+ {
+  "year": 190,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Eskil Solberg and Alma Skarvik, born in different countries, marry in Ostrel",
+  "who": [
+   2562,
+   2646
+  ],
+  "big": 1
+ },
+ {
+  "year": 190,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Leif Storli and Grace Oakes, born in different countries, marry in Ostrel",
+  "who": [
+   2595,
+   2571
+  ],
+  "big": 1
+ },
+ {
+  "year": 190,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Gorm Ostmark and Zelda Rosvold, born in different countries, marry in Ostrel",
+  "who": [
+   2630,
+   2647
+  ],
+  "big": 1
+ },
+ {
+  "year": 190,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Flora Skarvik and Odd Storli, born in different countries, marry in Ostrel",
+  "who": [
+   2645,
+   2558
+  ],
+  "big": 1
+ },
+ {
+  "year": 190,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Birla Torvund and Miles Holloway, born in different countries, marry in Calder",
+  "who": [
+   2507,
+   2573
+  ],
+  "big": 1
+ },
+ {
+  "year": 190,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Halvar Sandvik and Hester Kolstad, born in different countries, marry in Calder",
+  "who": [
+   2626,
+   2616
+  ],
+  "big": 1
+ },
+ {
+  "year": 190,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Anders Tveit's household moves to Calder, leaving Cilla Brekke behind",
+  "who": [
+   1315,
+   1767
+  ],
+  "big": 0
+ },
+ {
+  "year": 190,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Vera Solberg's household moves to Calder, leaving Tess Myrdal behind",
+  "who": [
+   1835,
+   1814
+  ],
+  "big": 0
+ },
+ {
+  "year": 190,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Giles Brindle's household moves to Ostrel, leaving Ida Brindle behind",
+  "who": [
+   1506,
+   1521
+  ],
+  "big": 0
+ },
+ {
+  "year": 190,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Nanna Skarvik's household moves to Ostrel, leaving Siv Kolstad behind",
+  "who": [
+   1750,
+   1484
+  ],
+  "big": 0
+ },
+ {
+  "year": 190,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "23 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 23
+ },
+ {
+  "year": 191,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Birla Ekholt and Jasper Tveit, born in different countries, marry in Ostrel",
+  "who": [
+   2532,
+   2586
+  ],
+  "big": 1
+ },
+ {
+  "year": 191,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Cora Lindmo and Hale Kvern, born in different countries, marry in Ostrel",
+  "who": [
+   2448,
+   2666
+  ],
+  "big": 1
+ },
+ {
+  "year": 191,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Bess Dahlrun and Falk Brekke, born in different countries, marry in Ostrel",
+  "who": [
+   2641,
+   2453
+  ],
+  "big": 1
+ },
+ {
+  "year": 191,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Tess Northcott and Finn Fairburn, born in different countries, marry in Calder",
+  "who": [
+   2017,
+   2112
+  ],
+  "big": 1
+ },
+ {
+  "year": 191,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Cora Torvund and Eskil Moen, born in different countries, marry in Calder",
+  "who": [
+   2642,
+   2597
+  ],
+  "big": 1
+ },
+ {
+  "year": 191,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Rufus Ashdown's household moves to Calder, leaving Conrad Tveit behind",
+  "who": [
+   1568,
+   2196
+  ],
+  "big": 0
+ },
+ {
+  "year": 191,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "22 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 22
+ },
+ {
+  "year": 192,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails in Calder",
+  "who": [],
+  "big": 1,
+  "hungry": 0.053
+ },
+ {
+  "year": 192,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Gunna Kestrel and Abel Ingram, born in different countries, marry in Ostrel",
+  "who": [
+   2188,
+   2220
+  ],
+  "big": 1
+ },
+ {
+  "year": 192,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Signe Holloway and Rowan Rydland, born in different countries, marry in Ostrel",
+  "who": [
+   2503,
+   2707
+  ],
+  "big": 1
+ },
+ {
+  "year": 192,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Oda Skarvik and Rufus Stroud, born in different countries, marry in Ostrel",
+  "who": [
+   2520,
+   2575
+  ],
+  "big": 1
+ },
+ {
+  "year": 192,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Edda Kestrel and Alden Rosvold, born in different countries, marry in Ostrel",
+  "who": [
+   2659,
+   2704
+  ],
+  "big": 1
+ },
+ {
+  "year": 192,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Edda Lindmo and Giles Ostmark, born in different countries, marry in Ostrel",
+  "who": [
+   2681,
+   2698
+  ],
+  "big": 1
+ },
+ {
+  "year": 192,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Joren Rosvold and Winnie Fairburn, born in different countries, marry in Ostrel",
+  "who": [
+   2685,
+   2581
+  ],
+  "big": 1
+ },
+ {
+  "year": 192,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Nora Ekholt and Einar Brekke, born in different countries, marry in Ostrel",
+  "who": [
+   2710,
+   2665
+  ],
+  "big": 1
+ },
+ {
+  "year": 192,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Basil Rosvold and Aud Lindmo, born in different countries, marry in Ostrel",
+  "who": [
+   2541,
+   2693
+  ],
+  "big": 1
+ },
+ {
+  "year": 192,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Ida Brindle and Tarn Nesheim, born in different countries, marry in Ostrel",
+  "who": [
+   2709,
+   2696
+  ],
+  "big": 1
+ },
+ {
+  "year": 192,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Tobias Kvern and Asta Ashdown, born in different countries, marry in Calder",
+  "who": [
+   2643,
+   2656
+  ],
+  "big": 1
+ },
+ {
+  "year": 192,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Noel Stroud and Ylva Ekholt, born in different countries, marry in Calder",
+  "who": [
+   2639,
+   2690
+  ],
+  "big": 1
+ },
+ {
+  "year": 192,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Pella Kolstad's household moves to Calder, leaving Hilde Kolstad behind",
+  "who": [
+   1736,
+   1888
+  ],
+  "big": 0
+ },
+ {
+  "year": 192,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Hedda Isdal's household moves to Calder, leaving Oda Solberg behind",
+  "who": [
+   1920,
+   2130
+  ],
+  "big": 0
+ },
+ {
+  "year": 192,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Tess Yardley's household moves to Calder, leaving Edwin Yardley behind",
+  "who": [
+   1900,
+   2030
+  ],
+  "big": 0
+ },
+ {
+  "year": 192,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "23 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 23
+ },
+ {
+  "year": 193,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 193,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Jessamy Ostmark and Magnus Isdal, born in different countries, marry in Ostrel",
+  "who": [
+   2042,
+   2038
+  ],
+  "big": 1
+ },
+ {
+  "year": 193,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Leif Dahlrun and Jessamy Fairburn, born in different countries, marry in Ostrel",
+  "who": [
+   2468,
+   2676
+  ],
+  "big": 1
+ },
+ {
+  "year": 193,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Magnus Granlund and Lottie Rydland, born in different countries, marry in Ostrel",
+  "who": [
+   2720,
+   2737
+  ],
+  "big": 1
+ },
+ {
+  "year": 193,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Flora Harker and Ulf Brindle, born in different countries, marry in Ostrel",
+  "who": [
+   2668,
+   2500
+  ],
+  "big": 1
+ },
+ {
+  "year": 193,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Tarn Ashdown and Harriet Rosvold, born in different countries, marry in Calder",
+  "who": [
+   2682,
+   2731
+  ],
+  "big": 1
+ },
+ {
+  "year": 193,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Hedda Isdal's household moves to Ostrel, leaving Sten Ekholt behind",
+  "who": [
+   1920,
+   1887
+  ],
+  "big": 0
+ },
+ {
+  "year": 193,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "24 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 24
+ },
+ {
+  "year": 194,
+  "kind": "treaty_strain",
+  "country": "Ostrel",
+  "text": "Families from Ostrel plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 194,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 194,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Cilla Birkeland of Ostrel: offer_split 50",
+  "who": [
+   1538
+  ],
+  "big": 1,
+  "why": "Talk of their ploughing has passed through many mouths, and we plough past half ourselves. Renewing has kept blood off the ground. I'm seventy, and want it settled firmly before my children inherit a quarrel.",
+  "say": "Five years on, I'll ask Calder to mark the halves again, stone by stone. We'll keep to our side, and I expect them to keep to theirs."
+ },
+ {
+  "year": 194,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   1538,
+   1740
+  ],
+  "big": 2
+ },
+ {
+  "year": 194,
+  "kind": "wall_begun",
+  "country": "Calder",
+  "text": "Calder starts a wall",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 194,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Greta Fairburn of Calder: accepted split, build_wall",
+  "who": [
+   1740
+  ],
+  "big": 1,
+  "why": "Half has held, and nobody here wants a fight. But talk says they creep further into the valley, and our town stands open. A wall lasts longer than any promise Cilla makes.",
+  "say": "We keep our half, as agreed with Cilla Birkeland. And we will wall the town, two years' work, so what is ours stays ours and passes to our children."
+ },
+ {
+  "year": 194,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Jorun Ostmark and Elias Fairburn, born in different countries, marry in Ostrel",
+  "who": [
+   2658,
+   2769
+  ],
+  "big": 1
+ },
+ {
+  "year": 194,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Pella Jessop and Jonas Granlund, born in different countries, marry in Ostrel",
+  "who": [
+   2753,
+   2669
+  ],
+  "big": 1
+ },
+ {
+  "year": 194,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Gideon Oakes and Maren Ekholt, born in different countries, marry in Ostrel",
+  "who": [
+   2760,
+   2741
+  ],
+  "big": 1
+ },
+ {
+  "year": 194,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Lena Holloway and Kell Solberg, born in different countries, marry in Calder",
+  "who": [
+   2763,
+   2742
+  ],
+  "big": 1
+ },
+ {
+  "year": 194,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Per Ekholt and Clara Solberg, born in different countries, marry in Calder",
+  "who": [
+   2752,
+   2768
+  ],
+  "big": 1
+ },
+ {
+  "year": 194,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "27 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 27
+ },
+ {
+  "year": 194,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "22 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 22
+ },
+ {
+  "year": 195,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Vigdis Fairburn and Miles Stroud, born in different countries, marry in Ostrel",
+  "who": [
+   2377,
+   2756
+  ],
+  "big": 1
+ },
+ {
+  "year": 195,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Gunna Aasen and Isaac Ekholt, born in different countries, marry in Ostrel",
+  "who": [
+   2715,
+   2651
+  ],
+  "big": 1
+ },
+ {
+  "year": 195,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Brenna Brekke and Victor Oakes, born in different countries, marry in Ostrel",
+  "who": [
+   2716,
+   2790
+  ],
+  "big": 1
+ },
+ {
+  "year": 195,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Hedda Granlund and Cyrus Dunmore, born in different countries, marry in Ostrel",
+  "who": [
+   2754,
+   2734
+  ],
+  "big": 1
+ },
+ {
+  "year": 195,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Vera Isdal and Leif Tveit, born in different countries, marry in Ostrel",
+  "who": [
+   2648,
+   2780
+  ],
+  "big": 1
+ },
+ {
+  "year": 195,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Harriet Underhill and Kell Cartwell, born in different countries, marry in Calder",
+  "who": [
+   2789,
+   2721
+  ],
+  "big": 1
+ },
+ {
+  "year": 195,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Frida Granlund and Edwin Prescott, born in different countries, marry in Calder",
+  "who": [
+   2776,
+   2672
+  ],
+  "big": 1
+ },
+ {
+  "year": 195,
+  "kind": "pathfinder",
+  "country": "Calder",
+  "text": "Zelda Holloway, 28, becomes pathfinder of Calder (child of Miles Holloway)",
+  "who": [
+   2477
+  ],
+  "big": 1,
+  "why": "child of Miles Holloway",
+  "old": 1829
+ },
+ {
+  "year": 195,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Orm Brekke's household moves to Calder, leaving Falk Brekke behind",
+  "who": [
+   1689,
+   1454
+  ],
+  "big": 0
+ },
+ {
+  "year": 195,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Oscar Norrby's household moves to Calder, leaving Anders Rydland behind",
+  "who": [
+   1709,
+   1400
+  ],
+  "big": 0
+ },
+ {
+  "year": 195,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Aud Ekholt's household moves to Ostrel, leaving Nora Brekke behind",
+  "who": [
+   2176,
+   1708
+  ],
+  "big": 0
+ },
+ {
+  "year": 195,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "26 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 26
+ },
+ {
+  "year": 196,
+  "kind": "wall",
+  "country": "Calder",
+  "text": "Calder finishes its wall",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 196,
+  "kind": "leader",
+  "country": "Ostrel",
+  "text": "Cilla Fossby, 30, becomes leader of Ostrel, child of Cilla Birkeland (the old leader stepped down; 382 of 667 voices)",
+  "who": [
+   2420
+  ],
+  "big": 2,
+  "why": "the old leader stepped down",
+  "old": 1538
+ },
+ {
+  "year": 196,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Cilla Fossby of Ostrel: offer_split 50",
+  "who": [
+   2420
+  ],
+  "big": 1,
+  "why": "I am new, and our ploughs cross theirs. Better to renew the bargain face to face and learn why they wall their town than guess from old whispers. Our stores are too thin for gifts.",
+  "say": "Half the valley for us, half for Calder, as before. I will ask them to mark it with us, so no one's plough need quarrel with another's."
+ },
+ {
+  "year": 196,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   2420,
+   1740
+  ],
+  "big": 2
+ },
+ {
+  "year": 196,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Greta Fairburn of Calder: accepted split, wait",
+  "who": [
+   1740
+  ],
+  "big": 1,
+  "why": "They outnumber us nearly two to one, and half has held for years. My wall and guards stand. Creeping talk is old and passed through many mouths. No cause to spend blood or grain.",
+  "say": "Cilla Fossby offers half, and I have taken it. Plough your ground to its edge and hold it. The wall stays, and so do the guards."
+ },
+ {
+  "year": 196,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Anders Norrby and Dinah Langley, born in different countries, marry in Ostrel",
+  "who": [
+   2804,
+   2787
+  ],
+  "big": 1
+ },
+ {
+  "year": 196,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Zelda Langley and Joren Solberg, born in different countries, marry in Calder",
+  "who": [
+   2839,
+   2755
+  ],
+  "big": 1
+ },
+ {
+  "year": 196,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Frida Jessop's household moves to Ostrel, leaving Asta Ostmark behind",
+  "who": [
+   1947,
+   1581
+  ],
+  "big": 0
+ },
+ {
+  "year": 196,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "24 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 24
+ },
+ {
+  "year": 197,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Hale Isdal and Mabel Solberg, born in different countries, marry in Ostrel",
+  "who": [
+   2743,
+   2677
+  ],
+  "big": 1
+ },
+ {
+  "year": 197,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Corin Granlund and Harriet Northcott, born in different countries, marry in Ostrel",
+  "who": [
+   2777,
+   2864
+  ],
+  "big": 1
+ },
+ {
+  "year": 197,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Tarn Solberg and Grace Ostmark, born in different countries, marry in Ostrel",
+  "who": [
+   2812,
+   2784
+  ],
+  "big": 1
+ },
+ {
+  "year": 197,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Greta Skarvik and Basil Harker, born in different countries, marry in Ostrel",
+  "who": [
+   2856,
+   2795
+  ],
+  "big": 1
+ },
+ {
+  "year": 197,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Piers Brekke and Aud Stroud, born in different countries, marry in Ostrel",
+  "who": [
+   2607,
+   2844
+  ],
+  "big": 1
+ },
+ {
+  "year": 197,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Piers Prescott and Edda Torvund, born in different countries, marry in Calder",
+  "who": [
+   2791,
+   2823
+  ],
+  "big": 1
+ },
+ {
+  "year": 197,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Cyrus Granlund and Dorte Kolstad, born in different countries, marry in Calder",
+  "who": [
+   2827,
+   2848
+  ],
+  "big": 1
+ },
+ {
+  "year": 197,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Walter Rydland and Frida Cartwell, born in different countries, marry in Calder",
+  "who": [
+   2832,
+   2694
+  ],
+  "big": 1
+ },
+ {
+  "year": 197,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Elias Aasen's household moves to Calder, leaving Silas Underhill behind",
+  "who": [
+   1779,
+   1862
+  ],
+  "big": 0
+ },
+ {
+  "year": 197,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Lars Rosvold's household moves to Ostrel, leaving Grace Rosvold behind",
+  "who": [
+   1756,
+   2703
+  ],
+  "big": 0
+ },
+ {
+  "year": 197,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Oscar Norrby's household moves to Ostrel, leaving Bram Rydland behind",
+  "who": [
+   1709,
+   1768
+  ],
+  "big": 0
+ },
+ {
+  "year": 197,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "24 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 24
+ },
+ {
+  "year": 198,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Tove Lindmo and Piers Granlund, born in different countries, marry in Ostrel",
+  "who": [
+   2851,
+   2758
+  ],
+  "big": 1
+ },
+ {
+  "year": 198,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Lena Oakes and Hale Skarvik, born in different countries, marry in Calder",
+  "who": [
+   2796,
+   2813
+  ],
+  "big": 1
+ },
+ {
+  "year": 198,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Elsie Isdal and Kell Solberg, born in different countries, marry in Calder",
+  "who": [
+   2907,
+   2821
+  ],
+  "big": 1
+ },
+ {
+  "year": 198,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Einar Solberg's household moves to Calder, leaving Arne Dahlrun behind",
+  "who": [
+   1605,
+   1713
+  ],
+  "big": 0
+ },
+ {
+  "year": 198,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Signe Kvern's household moves to Calder, leaving Asta Kvern behind",
+  "who": [
+   2807,
+   2072
+  ],
+  "big": 0
+ },
+ {
+  "year": 198,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Magnus Skarvik's household moves to Calder, leaving Abel Ingram behind",
+  "who": [
+   2889,
+   2220
+  ],
+  "big": 0
+ },
+ {
+  "year": 198,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Bram Ostmark's household moves to Ostrel, leaving Dinah Ostmark behind",
+  "who": [
+   1793,
+   2539
+  ],
+  "big": 0
+ },
+ {
+  "year": 198,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Adela Havnes's household moves to Ostrel, leaving Grace Havnes behind",
+  "who": [
+   2066,
+   1933
+  ],
+  "big": 0
+ },
+ {
+  "year": 198,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "32 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 32
+ },
+ {
+  "year": 198,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "17 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 17
+ },
+ {
+  "year": 199,
+  "kind": "bad_year",
+  "country": "Ostrel",
+  "text": "The harvest fails in Ostrel",
+  "who": [],
+  "big": 1,
+  "hungry": 0.029
+ },
+ {
+  "year": 199,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Walter Granlund and Pella Tveit, born in different countries, marry in Ostrel",
+  "who": [
+   2618,
+   2885
+  ],
+  "big": 1
+ },
+ {
+  "year": 199,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Jessamy Stroud's household moves to Calder, leaving Miles Stroud behind",
+  "who": [
+   1721,
+   2756
+  ],
+  "big": 0
+ },
+ {
+  "year": 199,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Viggo Rosvold's household moves to Calder, leaving Katla Isdal behind",
+  "who": [
+   1800,
+   1466
+  ],
+  "big": 0
+ },
+ {
+  "year": 199,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Tess Yardley's household moves to Ostrel, leaving Adela Yardley behind",
+  "who": [
+   1900,
+   2085
+  ],
+  "big": 0
+ },
+ {
+  "year": 199,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Rowan Tangen's household moves to Ostrel, leaving Harriet Whitlock behind",
+  "who": [
+   2508,
+   1595
+  ],
+  "big": 0
+ },
+ {
+  "year": 199,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "32 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 32
+ },
+ {
+  "year": 199,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "24 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 24
+ },
+ {
+  "year": 200,
+  "kind": "treaty_strain",
+  "country": "Ostrel",
+  "text": "Families from Ostrel plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 200,
+  "kind": "treaty_strain",
+  "country": "Calder",
+  "text": "Families from Calder plough past the agreed line in the valley",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 200,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Gorm Rydland and Ida Rosvold, born in different countries, marry in Ostrel",
+  "who": [
+   2950,
+   2898
+  ],
+  "big": 1
+ },
+ {
+  "year": 200,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Alma Rosvold and Sten Storli, born in different countries, marry in Ostrel",
+  "who": [
+   2971,
+   2810
+  ],
+  "big": 1
+ },
+ {
+  "year": 200,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Clara Lindmo and Joren Solberg, born in different countries, marry in Calder",
+  "who": [
+   2974,
+   2858
+  ],
+  "big": 1
+ },
+ {
+  "year": 200,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Pella Cartwell and Marcus Harker, born in different countries, marry in Calder",
+  "who": [
+   2958,
+   2975
+  ],
+  "big": 1
+ },
+ {
+  "year": 200,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Liv Lindmo's household moves to Calder, leaving Cilla Lindmo behind",
+  "who": [
+   2280,
+   2459
+  ],
+  "big": 0
+ },
+ {
+  "year": 200,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Corin Granlund's household moves to Calder, leaving Odd Granlund behind",
+  "who": [
+   2777,
+   1892
+  ],
+  "big": 0
+ },
+ {
+  "year": 200,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Jessamy Stroud's household moves to Ostrel, leaving Noel Stroud behind",
+  "who": [
+   1721,
+   2639
+  ],
+  "big": 0
+ },
+ {
+  "year": 200,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "22 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 22
+ }
+]

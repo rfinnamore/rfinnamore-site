@@ -60,7 +60,7 @@ class AI:
                            input=prompt, capture_output=True, text=True, cwd=self.cwd, env=env, timeout=240)
         try:
             d = json.loads(p.stdout)
-            return (d.get("result") or "") if not d.get("is_error") else "ERROR " + str(d.get("result")), ",".join(d.get("modelUsage", {}))
+            return (d.get("result") or "") if not d.get("is_error") else "ERROR " + str(d.get("result")), self.model
         except Exception:
             return "ERROR " + (p.stdout + p.stderr)[:500], "?"
 
