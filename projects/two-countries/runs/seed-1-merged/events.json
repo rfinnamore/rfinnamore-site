@@ -1,0 +1,3467 @@
+[
+ {
+  "year": 0,
+  "kind": "leader",
+  "country": "Ostrel",
+  "text": "Greta Aasen, 33, becomes leader of Ostrel (founding; 47 of 82 voices)",
+  "who": [
+   2
+  ],
+  "big": 1,
+  "why": "founding",
+  "old": null
+ },
+ {
+  "year": 0,
+  "kind": "pathfinder",
+  "country": "Ostrel",
+  "text": "Minna Torvund, 32, becomes pathfinder of Ostrel (founding)",
+  "who": [
+   24
+  ],
+  "big": 1,
+  "why": "founding",
+  "old": null
+ },
+ {
+  "year": 0,
+  "kind": "leader",
+  "country": "Calder",
+  "text": "Conrad Langley, 38, becomes leader of Calder (founding; 45 of 93 voices)",
+  "who": [
+   197
+  ],
+  "big": 1,
+  "why": "founding",
+  "old": null
+ },
+ {
+  "year": 0,
+  "kind": "pathfinder",
+  "country": "Calder",
+  "text": "Cyrus Hobbs, 25, becomes pathfinder of Calder (founding)",
+  "who": [
+   245
+  ],
+  "big": 1,
+  "why": "founding",
+  "old": null
+ },
+ {
+  "year": 9,
+  "kind": "bad_year",
+  "country": "Ostrel",
+  "text": "The harvest fails in Ostrel",
+  "who": [],
+  "big": 1,
+  "hungry": 0.023
+ },
+ {
+  "year": 9,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Hester Lockhart works out a heavier plough in Calder",
+  "who": [
+   218
+  ],
+  "big": 1,
+  "what": "a heavier plough"
+ },
+ {
+  "year": 9,
+  "kind": "famine_deaths",
+  "country": "Calder",
+  "text": "5 people of Calder die of hunger",
+  "who": [
+   182,
+   213,
+   259,
+   347,
+   358
+  ],
+  "big": 1,
+  "dead": 5
+ },
+ {
+  "year": 11,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails in Calder",
+  "who": [],
+  "big": 1,
+  "hungry": 0.102
+ },
+ {
+  "year": 14,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Katla Lindmo works out a heavier plough in Ostrel",
+  "who": [
+   131
+  ],
+  "big": 1,
+  "what": "a heavier plough"
+ },
+ {
+  "year": 17,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Opal Redfern works out beans planted between the grain in Calder",
+  "who": [
+   194
+  ],
+  "big": 1,
+  "what": "beans planted between the grain"
+ },
+ {
+  "year": 22,
+  "kind": "bad_year",
+  "country": "Ostrel",
+  "text": "The harvest fails in Ostrel",
+  "who": [],
+  "big": 1,
+  "hungry": 0.0
+ },
+ {
+  "year": 27,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Edwin Redfern works out a water-lifting wheel in Calder",
+  "who": [
+   237
+  ],
+  "big": 1,
+  "what": "a water-lifting wheel"
+ },
+ {
+  "year": 28,
+  "kind": "bad_year",
+  "country": "Ostrel",
+  "text": "The harvest fails in Ostrel",
+  "who": [],
+  "big": 1,
+  "hungry": 0.336
+ },
+ {
+  "year": 28,
+  "kind": "famine_deaths",
+  "country": "Ostrel",
+  "text": "10 people of Ostrel die of hunger",
+  "who": [
+   7,
+   11,
+   25,
+   42,
+   78,
+   399,
+   416,
+   442,
+   456,
+   477
+  ],
+  "big": 2,
+  "dead": 10
+ },
+ {
+  "year": 31,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Jens Solberg works out beans planted between the grain in Ostrel",
+  "who": [
+   102
+  ],
+  "big": 1,
+  "what": "beans planted between the grain"
+ },
+ {
+  "year": 33,
+  "kind": "pathfinder",
+  "country": "Ostrel",
+  "text": "Sten Torvund, 41, becomes pathfinder of Ostrel (child of Minna Torvund)",
+  "who": [
+   79
+  ],
+  "big": 1,
+  "why": "child of Minna Torvund",
+  "old": 24
+ },
+ {
+  "year": 34,
+  "kind": "leader",
+  "country": "Calder",
+  "text": "Harriet Langley, 36, becomes leader of Calder, child of Conrad Langley (the old leader stepped down; 109 of 142 voices)",
+  "who": [
+   265
+  ],
+  "big": 2,
+  "why": "the old leader stepped down",
+  "old": 197
+ },
+ {
+  "year": 35,
+  "kind": "famine_deaths",
+  "country": "Calder",
+  "text": "5 people of Calder die of hunger",
+  "who": [
+   284,
+   355,
+   431,
+   451,
+   453
+  ],
+  "big": 1,
+  "dead": 5
+ },
+ {
+  "year": 38,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Vera Holloway works out iron sickles in Calder",
+  "who": [
+   253
+  ],
+  "big": 1,
+  "what": "iron sickles"
+ },
+ {
+  "year": 39,
+  "kind": "leader",
+  "country": "Ostrel",
+  "text": "Katla Aasen, 34, becomes leader of Ostrel, child of Greta Aasen (the old leader stepped down; 93 of 162 voices)",
+  "who": [
+   334
+  ],
+  "big": 2,
+  "why": "the old leader stepped down",
+  "old": 2
+ },
+ {
+  "year": 41,
+  "kind": "leader_dies",
+  "country": "Calder",
+  "text": "Harriet Langley, leader of Calder, dies at 43 (illness)",
+  "who": [
+   265
+  ],
+  "big": 1
+ },
+ {
+  "year": 41,
+  "kind": "leader",
+  "country": "Calder",
+  "text": "Delia Ingram, 39, becomes leader of Calder (the old leader died; 49 of 135 voices)",
+  "who": [
+   313
+  ],
+  "big": 2,
+  "why": "the old leader died",
+  "old": 265
+ },
+ {
+  "year": 43,
+  "kind": "pathfinder",
+  "country": "Calder",
+  "text": "Cyrus Merrick, 25, becomes pathfinder of Calder (child of Cyrus Hobbs)",
+  "who": [
+   438
+  ],
+  "big": 1,
+  "why": "child of Cyrus Hobbs",
+  "old": 245
+ },
+ {
+  "year": 44,
+  "kind": "pathfinder",
+  "country": "Calder",
+  "text": "Vera Merrick, 40, becomes pathfinder of Calder (sibling of Cyrus Merrick)",
+  "who": [
+   333
+  ],
+  "big": 1,
+  "why": "sibling of Cyrus Merrick",
+  "old": 438
+ },
+ {
+  "year": 46,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Einar Lindmo works out a water-lifting wheel in Ostrel",
+  "who": [
+   468
+  ],
+  "big": 1,
+  "what": "a water-lifting wheel"
+ },
+ {
+  "year": 47,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Tobias Holloway works out resting a third of the fields in Calder",
+  "who": [
+   472
+  ],
+  "big": 1,
+  "what": "resting a third of the fields"
+ },
+ {
+  "year": 50,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails in Calder",
+  "who": [],
+  "big": 1,
+  "hungry": 0.117
+ },
+ {
+  "year": 50,
+  "kind": "pathfinder",
+  "country": "Calder",
+  "text": "Victor Redfern, 16, becomes pathfinder of Calder (child of Vera Merrick)",
+  "who": [
+   590
+  ],
+  "big": 1,
+  "why": "child of Vera Merrick",
+  "old": 333
+ },
+ {
+  "year": 53,
+  "kind": "pathfinder",
+  "country": "Ostrel",
+  "text": "Odd Torvund, 28, becomes pathfinder of Ostrel (child of Sten Torvund)",
+  "who": [
+   500
+  ],
+  "big": 1,
+  "why": "child of Sten Torvund",
+  "old": 79
+ },
+ {
+  "year": 56,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Conrad Stroud works out a seed drill in Calder",
+  "who": [
+   533
+  ],
+  "big": 1,
+  "what": "a seed drill"
+ },
+ {
+  "year": 58,
+  "kind": "bad_year",
+  "country": "Ostrel",
+  "text": "The harvest fails in Ostrel",
+  "who": [],
+  "big": 1,
+  "hungry": 0.118
+ },
+ {
+  "year": 58,
+  "kind": "famine_deaths",
+  "country": "Ostrel",
+  "text": "5 people of Ostrel die of hunger",
+  "who": [
+   458,
+   466,
+   648,
+   794,
+   809
+  ],
+  "big": 1,
+  "dead": 5
+ },
+ {
+  "year": 63,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Runa Sandvik works out iron sickles in Ostrel",
+  "who": [
+   627
+  ],
+  "big": 1,
+  "what": "iron sickles"
+ },
+ {
+  "year": 65,
+  "kind": "bad_year",
+  "country": "Ostrel",
+  "text": "The harvest fails in Ostrel",
+  "who": [],
+  "big": 1,
+  "hungry": 0.0
+ },
+ {
+  "year": 65,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Tobias Holloway works out clay-lined grain pits in Calder",
+  "who": [
+   472
+  ],
+  "big": 1,
+  "what": "clay-lined grain pits"
+ },
+ {
+  "year": 67,
+  "kind": "leader_dies",
+  "country": "Calder",
+  "text": "Delia Ingram, leader of Calder, dies at 65 (age)",
+  "who": [
+   313
+  ],
+  "big": 1
+ },
+ {
+  "year": 67,
+  "kind": "leader",
+  "country": "Calder",
+  "text": "Marcus Harker, 30, becomes leader of Calder (the old leader died; 70 of 180 voices)",
+  "who": [
+   611
+  ],
+  "big": 2,
+  "why": "the old leader died",
+  "old": 313
+ },
+ {
+  "year": 73,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails in Calder",
+  "who": [],
+  "big": 1,
+  "hungry": 0.031
+ },
+ {
+  "year": 73,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Piers Vance works out a harness that does not choke the ox in Calder",
+  "who": [
+   493
+  ],
+  "big": 1,
+  "what": "a harness that does not choke the ox"
+ },
+ {
+  "year": 77,
+  "kind": "leader",
+  "country": "Ostrel",
+  "text": "Hale Granlund, 44, becomes leader of Ostrel (the old leader stepped down; 141 of 230 voices)",
+  "who": [
+   574
+  ],
+  "big": 2,
+  "why": "the old leader stepped down",
+  "old": 334
+ },
+ {
+  "year": 78,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Einar Lindmo works out resting a third of the fields in Ostrel",
+  "who": [
+   468
+  ],
+  "big": 1,
+  "what": "resting a third of the fields"
+ },
+ {
+  "year": 78,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails in Calder",
+  "who": [],
+  "big": 1,
+  "hungry": 0.249
+ },
+ {
+  "year": 78,
+  "kind": "famine_deaths",
+  "country": "Calder",
+  "text": "6 people of Calder die of hunger",
+  "who": [
+   346,
+   419,
+   680,
+   759,
+   885,
+   955
+  ],
+  "big": 1,
+  "dead": 6
+ },
+ {
+  "year": 85,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Cyrus Jessop works out a windmill in Calder",
+  "who": [
+   892
+  ],
+  "big": 1,
+  "what": "a windmill"
+ },
+ {
+  "year": 86,
+  "kind": "pathfinder",
+  "country": "Calder",
+  "text": "Lena Merrick, 53, becomes pathfinder of Calder (sibling of Victor Redfern)",
+  "who": [
+   579
+  ],
+  "big": 1,
+  "why": "sibling of Victor Redfern",
+  "old": 590
+ },
+ {
+  "year": 92,
+  "kind": "pathfinder",
+  "country": "Ostrel",
+  "text": "Aud Ekholt, 29, becomes pathfinder of Ostrel (child of Odd Torvund)",
+  "who": [
+   875
+  ],
+  "big": 1,
+  "why": "child of Odd Torvund",
+  "old": 500
+ },
+ {
+  "year": 95,
+  "kind": "pathfinder",
+  "country": "Calder",
+  "text": "Delia Merrick, 24, becomes pathfinder of Calder (child of Lena Merrick)",
+  "who": [
+   985
+  ],
+  "big": 1,
+  "why": "child of Lena Merrick",
+  "old": 579
+ },
+ {
+  "year": 96,
+  "kind": "bad_year",
+  "country": "Ostrel",
+  "text": "The harvest fails in Ostrel",
+  "who": [],
+  "big": 1,
+  "hungry": 0.0
+ },
+ {
+  "year": 96,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails in Calder",
+  "who": [],
+  "big": 1,
+  "hungry": 0.074
+ },
+ {
+  "year": 97,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Asta Isdal works out a seed drill in Ostrel",
+  "who": [
+   1023
+  ],
+  "big": 1,
+  "what": "a seed drill"
+ },
+ {
+  "year": 97,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Lena Drummond works out marling the sour fields in Calder",
+  "who": [
+   1026
+  ],
+  "big": 1,
+  "what": "marling the sour fields"
+ },
+ {
+  "year": 100,
+  "kind": "contact",
+  "country": null,
+  "text": "Aud Ekholt of Ostrel and Delia Merrick of Calder meet at the river in the valley. Neither knew the other's country existed.",
+  "who": [
+   875,
+   985
+  ],
+  "big": 3
+ },
+ {
+  "year": 100,
+  "kind": "story_spreads",
+  "country": "Ostrel",
+  "text": "The pathfinder's story reaches Hale Granlund through Per Brekke",
+  "who": [
+   875,
+   950,
+   574
+  ],
+  "big": 2,
+  "chain": [
+   {
+    "who": 875,
+    "name": "Aud Ekholt",
+    "report": "We are not alone. Over the hills is a country called Calder. I shared a fire with one of them, Delia Merrick. She was as startled as I was. Their town holds some three hundred and fifty. Each family keeps its own grain, so some have full barns and others bare ones. I saw few spears. But listen: between us lies black soil and deep water, and nobody farms it. Nobody! I say we put a plough in it before they think to.",
+    "people": 350.0,
+    "liking": 1.0,
+    "danger": 3.0
+   },
+   {
+    "who": 950,
+    "name": "Per Brekke",
+    "report": "There's a country over the hills, Calder. I had it from one who shared a fire with a woman there, Delia Merrick. Some three hundred and fifty in their town. Each family hoards its own grain, so some go short while others have plenty. Few spears. And between us, good black land and water, nobody farming it. We should talk with them, and soon, before either side ploughs.",
+    "people": 350.0,
+    "liking": 1.0,
+    "danger": 3.0
+   }
+  ]
+ },
+ {
+  "year": 100,
+  "kind": "story_spreads",
+  "country": "Calder",
+  "text": "The pathfinder's story reaches Marcus Harker through Vera Harker, Giles Fairburn",
+  "who": [
+   985,
+   921,
+   848,
+   611
+  ],
+  "big": 2,
+  "chain": [
+   {
+    "who": 985,
+    "name": "Delia Merrick",
+    "report": "There are people over the hills. A country called Ostrel. I shared a fire with a woman, Aud Ekholt, as startled as I was. Their town might hold three hundred and more. They're well fed, good harvest, big storehouses they all share. I saw a few spears, nine or so. Now listen. Between us lies a valley, black soil, deep water, and nobody farming it. Our children could have fields there. We should go gently with these people, but not be slow.",
+    "people": 350.0,
+    "liking": 2.0,
+    "danger": 3.0
+   },
+   {
+    "who": 921,
+    "name": "Vera Harker",
+    "report": "Over the hills there's folk, a country called Ostrel. Three hundred or more, well fed, with great storehouses they all share. Only a handful of spears. And between us, a whole valley of black earth and good water with nobody working it! Our children could have fields there. We ought to go kindly to them, but we mustn't dawdle.",
+    "people": 350.0,
+    "liking": 3.0,
+    "danger": 3.0
+   },
+   {
+    "who": 848,
+    "name": "Giles Fairburn",
+    "report": "Listen. Over the hills lies Ostrel, some three hundred and fifty souls, fat and content, sharing great storehouses, with hardly a spear among them. And between us a wide valley of black earth, good water, not a plough in it! Our children could hold fields there. We should go to them openly and deal fairly, but soon, before others do.",
+    "people": 350.0,
+    "liking": 3.0,
+    "danger": 2.0
+   }
+  ]
+ },
+ {
+  "year": 100,
+  "kind": "settle",
+  "country": "Calder",
+  "text": "Calder sends families into the valley, now claiming 20%",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 100,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Marcus Harker of Calder: settle_valley, offer_split 60",
+  "who": [
+   611
+  ],
+  "big": 1,
+  "why": "That black earth is our children's future. Get ploughs in first, then claim the larger part fairly. The tales say Ostrel is soft, but I've not seen them, and my people want no blood.",
+  "say": "Our children need fields. Families will go down to plough the valley, and I'll send word across the river to agree a fair boundary, neighbour to neighbour."
+ },
+ {
+  "year": 100,
+  "kind": "refusal",
+  "country": "Ostrel",
+  "text": "Hale Granlund of Ostrel refuses Calder's offer on the valley",
+  "who": [
+   574,
+   611
+  ],
+  "big": 1
+ },
+ {
+  "year": 100,
+  "kind": "settle",
+  "country": "Ostrel",
+  "text": "Ostrel sends families into the valley, now claiming 20%",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 100,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Hale Granlund of Ostrel: refused split, offer_split 50, settle_valley",
+  "who": [
+   574
+  ],
+  "big": 1,
+  "why": "We are more mouths than they are, and our land will not grow. Sixty for the smaller people is not fair. Half is. Our families should be ploughing there before theirs take more.",
+  "say": "Calder asks sixty parts and offers us forty. I have answered: half each, as neighbours. Meanwhile some of our families will go down and plough. We go with ploughs, not spears."
+ },
+ {
+  "year": 100,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 50% Ostrel, 50% Calder",
+  "who": [
+   574,
+   611
+  ],
+  "big": 2
+ },
+ {
+  "year": 100,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Marcus Harker of Calder: accepted split",
+  "who": [
+   611
+  ],
+  "big": 1,
+  "why": "I wanted sixty, and it galls me. But fifty is far more than we plough now, I've seven guards, and nobody wants blood. Better a sure half for our children than a quarrel.",
+  "say": "Half the valley is ours, won without a drop of blood. It's less than I asked, I'll not hide that. Now get your ploughs in and make every furrow count."
+ },
+ {
+  "year": 101,
+  "kind": "settle",
+  "country": "Calder",
+  "text": "Calder sends families into the valley, now claiming 41%",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 101,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Marcus Harker of Calder: settle_valley, offer_trade",
+  "who": [
+   611
+  ],
+  "big": 1,
+  "why": "Half is ours by agreement, and Ostrel is ploughing already. I still want our share under furrow. Trade lets me see these people for myself and keeps the peace.",
+  "say": "Half that black earth is ours, so let's get ploughs into it. I'll offer Ostrel trade too. Good neighbours, fair dealing, and fields for our children."
+ },
+ {
+  "year": 101,
+  "kind": "trade_begins",
+  "country": null,
+  "text": "Ostrel and Calder begin to trade",
+  "who": [
+   611,
+   574
+  ],
+  "big": 2
+ },
+ {
+  "year": 101,
+  "kind": "settle",
+  "country": "Ostrel",
+  "text": "Ostrel sends families into the valley, now claiming 41%",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 101,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Hale Granlund of Ostrel: accepted trade, settle_valley",
+  "who": [
+   574
+  ],
+  "big": 1,
+  "why": "Half the valley is ours by agreement, yet we plough only twenty-one parts while Calder creeps on. Our mouths grow. Trade is fair and keeps peace, though I'll watch their ploughs.",
+  "say": "We will trade with Calder, fairly. And more of our families will plough the valley, within our half. What we agreed is ours, so let us use it."
+ },
+ {
+  "year": 101,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "9 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 9
+ },
+ {
+  "year": 102,
+  "kind": "leader_dies",
+  "country": "Ostrel",
+  "text": "Hale Granlund, leader of Ostrel, dies at 69 (age)",
+  "who": [
+   574
+  ],
+  "big": 1
+ },
+ {
+  "year": 102,
+  "kind": "leader",
+  "country": "Ostrel",
+  "text": "Asta Isdal, 28, becomes leader of Ostrel (the old leader died; 79 of 297 voices)",
+  "who": [
+   1023
+  ],
+  "big": 2,
+  "why": "the old leader died",
+  "old": 574
+ },
+ {
+  "year": 102,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Thora Ekholt's household moves to Calder, leaving Dag Vesterby behind",
+  "who": [
+   828,
+   716
+  ],
+  "big": 0
+ },
+ {
+  "year": 102,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "14 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 14
+ },
+ {
+  "year": 102,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "12 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 103,
+  "kind": "ration",
+  "country": "Ostrel",
+  "text": "Ostrel rations food",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 103,
+  "kind": "settle",
+  "country": "Ostrel",
+  "text": "Ostrel sends families into the valley, now claiming 63%",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 103,
+  "kind": "treaty_broken",
+  "country": "Ostrel",
+  "text": "Ostrel breaks the valley agreement",
+  "who": [],
+  "big": 2
+ },
+ {
+  "year": 103,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Asta Isdal of Ostrel: ration, settle_valley",
+  "who": [
+   1023
+  ],
+  "big": 1,
+  "why": "One month's food frightens me, with Arne and Pella to feed. Seven parts of our agreed half lie unploughed. I want that grain, and I will not cross Calder for it.",
+  "say": "Our stores are thin, so we all eat less, my house too. Families will plough what is ours by agreement, up to our half and not a furrow past."
+ },
+ {
+  "year": 103,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Inka Haugland and Felix Cartwell, born in different countries, marry in Ostrel",
+  "who": [
+   924,
+   822
+  ],
+  "big": 1
+ },
+ {
+  "year": 103,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Alma Brindle and Yngve Isdal, born in different countries, marry in Ostrel",
+  "who": [
+   1073,
+   1147
+  ],
+  "big": 1
+ },
+ {
+  "year": 103,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Edda Moen's household moves to Calder, leaving Jens Moen behind",
+  "who": [
+   1050,
+   780
+  ],
+  "big": 0
+ },
+ {
+  "year": 103,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "13 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 13
+ },
+ {
+  "year": 104,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "13 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 13
+ },
+ {
+  "year": 104,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "12 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 105,
+  "kind": "ration",
+  "country": "Calder",
+  "text": "Calder rations food",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 105,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Marcus Harker of Calder: offer_split 50, ration",
+  "who": [
+   611
+  ],
+  "big": 1,
+  "why": "Ostrel broke their word and my blood is up, but Ida lives there and they're hungry too, no fat prize. One more fair bargain. Three of ours starved; full barns must go slower.",
+  "say": "Three of us died hungry. All will eat less, full barns and thin alike. I'm putting half the valley to Ostrel again, and this time I expect them to hold to it."
+ },
+ {
+  "year": 105,
+  "kind": "refusal",
+  "country": "Ostrel",
+  "text": "Asta Isdal of Ostrel refuses Calder's offer on the valley",
+  "who": [
+   1023,
+   611
+  ],
+  "big": 1
+ },
+ {
+  "year": 105,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Asta Isdal of Ostrel: refused split, offer_split 58",
+  "who": [
+   1023
+  ],
+  "big": 1,
+  "why": "Half would take fifteen parts from under our ploughs, with 430 to feed against their 260. I want that grain, but no blood. We broke faith once; I would rather bargain openly now.",
+  "say": "Half cannot feed us all. I have offered Marcus Harker a fair reckoning by mouths: fifty-eight parts to us, the rest to them, agreed in peace and then honoured."
+ },
+ {
+  "year": 105,
+  "kind": "refusal",
+  "country": "Calder",
+  "text": "Marcus Harker of Calder refuses Ostrel's offer on the valley",
+  "who": [
+   611,
+   1023
+  ],
+  "big": 1
+ },
+ {
+  "year": 105,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Marcus Harker of Calder: refused split",
+  "who": [
+   611
+  ],
+  "big": 1,
+  "why": "We plough forty-six parts now. Forty-two means taking furrows from families when three have already starved. She broke the last bargain. I won't fight my daughter's neighbours, but I won't sign away bread.",
+  "say": "Asta Isdal asks us to give up ground we already plough. I've said no. Keep to your furrows, start no quarrels, and let full barns remember empty ones."
+ },
+ {
+  "year": 105,
+  "kind": "bad_year",
+  "country": "Ostrel",
+  "text": "The harvest fails in Ostrel",
+  "who": [],
+  "big": 1,
+  "hungry": 0.252
+ },
+ {
+  "year": 105,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Marcus Harker works out hardened steel edges in Calder",
+  "who": [
+   957
+  ],
+  "big": 1,
+  "what": "hardened steel edges"
+ },
+ {
+  "year": 105,
+  "kind": "famine_deaths",
+  "country": "Ostrel",
+  "text": "8 people of Ostrel die of hunger",
+  "who": [
+   840,
+   852,
+   1054,
+   1056,
+   1119,
+   1147,
+   857,
+   1405
+  ],
+  "big": 1,
+  "dead": 8
+ },
+ {
+  "year": 105,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Silas Colby and Siv Dahlrun, born in different countries, marry in Ostrel",
+  "who": [
+   1148,
+   1155
+  ],
+  "big": 1
+ },
+ {
+  "year": 105,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Elsie Brindle and Halvar Ulven, born in different countries, marry in Calder",
+  "who": [
+   1160,
+   1134
+  ],
+  "big": 1
+ },
+ {
+  "year": 105,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Gunna Brekke's household moves to Calder, leaving Sigurd Brekke behind",
+  "who": [
+   571,
+   774
+  ],
+  "big": 0
+ },
+ {
+  "year": 105,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Aud Isdal's household moves to Calder, leaving Finn Isdal behind",
+  "who": [
+   602,
+   866
+  ],
+  "big": 0
+ },
+ {
+  "year": 105,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Hilde Kolstad's household moves to Calder, leaving Dag Kolstad behind",
+  "who": [
+   635,
+   901
+  ],
+  "big": 0
+ },
+ {
+  "year": 105,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Oscar Oakes's household moves to Ostrel, leaving Elias Hobbs behind",
+  "who": [
+   674,
+   931
+  ],
+  "big": 0
+ },
+ {
+  "year": 105,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "14 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 14
+ },
+ {
+  "year": 105,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "9 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 9
+ },
+ {
+  "year": 106,
+  "kind": "raid",
+  "country": "Ostrel",
+  "text": "8 people of Ostrel, led by Rolf Moen without orders, raid Calder's stores in the valley and are driven back. Killed: 2 of Calder, 0 of Ostrel (Edwin Jessop, Bo Vesterby)",
+  "who": [
+   838,
+   1078,
+   875,
+   962,
+   803,
+   1076,
+   1165,
+   1216,
+   823,
+   982
+  ],
+  "big": 2,
+  "ordered": false,
+  "won": false,
+  "dead": [
+   823,
+   982
+  ],
+  "food": 0
+ },
+ {
+  "year": 106,
+  "kind": "train",
+  "country": "Calder",
+  "text": "Calder trains more guards",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 106,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Marcus Harker of Calder: train_guards, offer_split 48",
+  "who": [
+   611
+  ],
+  "big": 1,
+  "why": "Two dead, and I want blood. But Ida is over there, and hunger drives them. Guard our barns first, then offer to keep what we plough now. No family loses a furrow.",
+  "say": "We bury our own, and no one robs us again. I will have more guards. I will also offer Ostrel one line: we keep forty-eight parts, what we plough today."
+ },
+ {
+  "year": 106,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 52% Ostrel, 48% Calder",
+  "who": [
+   611,
+   1023
+  ],
+  "big": 2
+ },
+ {
+  "year": 106,
+  "kind": "ration",
+  "country": "Ostrel",
+  "text": "Ostrel rations food",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 106,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Asta Isdal of Ostrel: accepted split, ration, offer_trade",
+  "who": [
+   1023
+  ],
+  "big": 1,
+  "why": "I wanted more than 52. But eight are dead, our stores are bare, and two of Calder died by Ostrel hands. A war would starve my children too. Take the peace, then ask for bread.",
+  "say": "We take 52 parts and end this quarrel. Everyone eats less, my house the same as yours. I will ask Calder to trade, and no one goes near their stores."
+ },
+ {
+  "year": 106,
+  "kind": "trade_begins",
+  "country": null,
+  "text": "Ostrel and Calder begin to trade",
+  "who": [
+   1023,
+   611
+  ],
+  "big": 2
+ },
+ {
+  "year": 106,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Marcus Harker of Calder: accepted trade",
+  "who": [
+   611
+  ],
+  "big": 1,
+  "why": "I've not forgotten our two dead. But hungry folk raid, and trading folk have less cause. Ida eats at their tables. We take the trade, and I keep the guards drilling.",
+  "say": "We'll trade with Ostrel, food and crafts, fairly weighed. Our dead are not forgotten, and the guards go on training. Nobody's barn is opened but by its owner's will."
+ },
+ {
+  "year": 106,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Edda Sandvik and Giles Colby, born in different countries, marry in Ostrel",
+  "who": [
+   1165,
+   1183
+  ],
+  "big": 1
+ },
+ {
+  "year": 106,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Jorun Kvern and Dunstan Northcott, born in different countries, marry in Calder",
+  "who": [
+   1095,
+   974
+  ],
+  "big": 1
+ },
+ {
+  "year": 106,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "13 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 13
+ },
+ {
+  "year": 107,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Sten Rosvold works out clay-lined grain pits in Ostrel",
+  "who": [
+   1124
+  ],
+  "big": 1,
+  "what": "clay-lined grain pits"
+ },
+ {
+  "year": 109,
+  "kind": "leader",
+  "country": "Calder",
+  "text": "Cora Fairburn, 53, becomes leader of Calder, child of Marcus Harker (the old leader stepped down; 129 of 244 voices)",
+  "who": [
+   801
+  ],
+  "big": 2,
+  "why": "the old leader stepped down",
+  "old": 611
+ },
+ {
+  "year": 109,
+  "kind": "wall_begun",
+  "country": "Calder",
+  "text": "Calder starts a wall",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 109,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Cora Fairburn of Calder: build_wall, offer_split 50",
+  "who": [
+   801
+  ],
+  "big": 1,
+  "why": "Our children need more ground, and I want it without burying anyone. We already plough past our line. Ostrel may agree to even halves. I haven't forgotten the raid, so we wall the town.",
+  "say": "We buried two and had no wall. We'll build one. And I'll ask Ostrel for even halves of the valley, by talk, not blood."
+ },
+ {
+  "year": 109,
+  "kind": "refusal",
+  "country": "Ostrel",
+  "text": "Asta Isdal of Ostrel refuses Calder's offer on the valley",
+  "who": [
+   1023,
+   801
+  ],
+  "big": 1
+ },
+ {
+  "year": 109,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Asta Isdal of Ostrel: refused split, offer_split 51",
+  "who": [
+   1023
+  ],
+  "big": 1,
+  "why": "I want every furrow we can hold, having gone hungry. But they wall their town, likely fearing us since the raid. Giving one part costs little and may show we mean peace.",
+  "say": "Calder asks for half. We plough for growing families, so I offer them one part more than before, keeping fifty-one. No one takes up arms over this."
+ },
+ {
+  "year": 109,
+  "kind": "valley_agreement",
+  "country": null,
+  "text": "The valley is divided: 51% Ostrel, 49% Calder",
+  "who": [
+   1023,
+   801
+  ],
+  "big": 2
+ },
+ {
+  "year": 109,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Cora Fairburn of Calder: accepted split",
+  "who": [
+   801
+  ],
+  "big": 1,
+  "why": "I wanted even halves, but forty-nine beats the forty-eight we agreed. It costs ground we plough past our line, yet buries nobody. Trade holds, the wall rises, and I can ask again.",
+  "say": "Ostrel offers forty-nine parts, one more than we hold by agreement. I've taken it. Some furrows must be given back, and I'll help whoever loses them. The wall goes on."
+ },
+ {
+  "year": 109,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Cyrus Jessop and Katla Ulven, born in different countries, marry in Calder",
+  "who": [
+   918,
+   939
+  ],
+  "big": 1
+ },
+ {
+  "year": 109,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "9 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 9
+ },
+ {
+  "year": 110,
+  "kind": "merger",
+  "country": null,
+  "text": "Without warning, Ostrel and Calder are made one country",
+  "who": [
+   1023,
+   801
+  ],
+  "big": 3
+ },
+ {
+  "year": 110,
+  "kind": "chief",
+  "country": "Ostrel",
+  "text": "Asta Isdal of Ostrel, 36, is chosen to lead both peoples (the first leader of both peoples; 152 of 548 voices)",
+  "who": [
+   1023
+  ],
+  "big": 3,
+  "why": "the first leader of both peoples",
+  "votes": {
+   "1023": 152,
+   "826": 105,
+   "898": 35,
+   "801": 78,
+   "1074": 103,
+   "1065": 75
+  }
+ },
+ {
+  "year": 110,
+  "kind": "speaker",
+  "country": "Ostrel",
+  "text": "Greta Sandvik, 51, becomes speaker for Ostrel (the old speaker now leads both peoples; 119 of 309 voices)",
+  "who": [
+   826
+  ],
+  "big": 2,
+  "why": "the old speaker now leads both peoples",
+  "old": 1023
+ },
+ {
+  "year": 110,
+  "kind": "table_talk",
+  "country": "Ostrel",
+  "text": "Aud Ekholt of Ostrel at the table",
+  "who": [
+   875
+  ],
+  "big": 2,
+  "words": "One country, Per, and nobody asked us. Asta Isdal leading both? Well. I want to know who counts the grain now. I went hungry once; I'll not do it quietly again. If there's a place near her, I mean to find it."
+ },
+ {
+  "year": 110,
+  "kind": "table_talk",
+  "country": "Calder",
+  "text": "Delia Merrick of Calder at the table",
+  "who": [
+   985
+  ],
+  "big": 2,
+  "words": "One country, and Asta Isdal over it, and nobody asked us. I haven't forgotten the stolen food, or the hurt. Still, we can't undo it. I want Calder folk near her when food's decided. We hold together, and we watch."
+ },
+ {
+  "year": 110,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Asta Isdal of Ostrel: half, equal_say",
+  "who": [
+   1023
+  ],
+  "big": 2,
+  "why": "I remember hunger, so I want common barns filled. But Calder folk have always kept their own, and many want out. I like holding the lead, yet sharing it with Cora may keep the whole, and nobody need bleed again.",
+  "say": "Half of each harvest goes to the common barns, shared evenly. Half stays with your family. And Cora Fairburn will have an equal say beside me. Neither people should be ruled unheard."
+ },
+ {
+  "year": 110,
+  "kind": "food_rule",
+  "country": null,
+  "text": "Asta Isdal sets the food rule for both peoples: half of every harvest goes into common storehouses and is shared evenly, and each family keeps the other half",
+  "who": [
+   1023
+  ],
+  "big": 3,
+  "rule": "half",
+  "before": "undecided"
+ },
+ {
+  "year": 110,
+  "kind": "equal_say",
+  "country": null,
+  "text": "Asta Isdal gives Cora Fairburn an equal say",
+  "who": [
+   1023,
+   801
+  ],
+  "big": 2
+ },
+ {
+  "year": 110,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Cora Fairburn of Calder: stay",
+  "who": [
+   801
+  ],
+  "big": 2,
+  "why": "Half my people still want Calder alone, and I haven't forgotten the raid. But bellies are full, our say is equal, and neighbours have fed us before. I'll stay, and use that say to win us more ground.",
+  "say": "Half to the common barns, half to our own hearths, and our voice weighed even with theirs. Calder stays. I'll hold you to it, Asta, and we'll speak next of ground."
+ },
+ {
+  "year": 110,
+  "kind": "bad_year",
+  "country": "Ostrel",
+  "text": "The harvest fails around Ostrel",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 110,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails around Calder",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 110,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Gideon Oakes and Signe Isdal, born in different countries, marry in Calder",
+  "who": [
+   1248,
+   1188
+  ],
+  "big": 1
+ },
+ {
+  "year": 110,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Eskil Ostmark's household moves to Calder, leaving Halvar Aldvik behind",
+  "who": [
+   948,
+   553
+  ],
+  "big": 0
+ },
+ {
+  "year": 110,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Bennet Holloway's household moves to Ostrel, leaving Giles Holloway behind",
+  "who": [
+   812,
+   708
+  ],
+  "big": 0
+ },
+ {
+  "year": 110,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "16 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 16
+ },
+ {
+  "year": 110,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "13 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 13
+ },
+ {
+  "year": 111,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Arne Bergan and Pearl Cartwell, born in different countries, marry in Ostrel",
+  "who": [
+   1223,
+   1184
+  ],
+  "big": 1
+ },
+ {
+  "year": 111,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Harriet Northcott and Jens Lindmo, born in different countries, marry in Ostrel",
+  "who": [
+   1264,
+   1255
+  ],
+  "big": 1
+ },
+ {
+  "year": 111,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Cilla Moen's household moves to Ostrel, leaving Torsten Moen behind",
+  "who": [
+   698,
+   768
+  ],
+  "big": 0
+ },
+ {
+  "year": 111,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "14 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 14
+ },
+ {
+  "year": 111,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "14 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 14
+ },
+ {
+  "year": 112,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Maud Thackery and Sigurd Nesheim, born in different countries, marry in Calder",
+  "who": [
+   1237,
+   1269
+  ],
+  "big": 1
+ },
+ {
+  "year": 112,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Jasper Thackery and Jorun Vesterby, born in different countries, marry in Calder",
+  "who": [
+   1246,
+   1272
+  ],
+  "big": 1
+ },
+ {
+  "year": 112,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Una Lockhart and Yngve Moen, born in different countries, marry in Calder",
+  "who": [
+   1278,
+   1240
+  ],
+  "big": 1
+ },
+ {
+  "year": 112,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Torsten Moen's household moves to Ostrel, leaving Yngve Moen behind",
+  "who": [
+   768,
+   1240
+  ],
+  "big": 0
+ },
+ {
+  "year": 112,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "14 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 14
+ },
+ {
+  "year": 113,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Lena Drummond works out a threshing floor with rollers",
+  "who": [
+   1026
+  ],
+  "big": 1,
+  "what": "a threshing floor with rollers"
+ },
+ {
+  "year": 113,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "11 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 11
+ },
+ {
+  "year": 114,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Asta Isdal of Ostrel: half, nothing_more",
+  "who": [
+   1023
+  ],
+  "big": 2,
+  "why": "I'd like fuller barns, having gone hungry in 105. But no one is hungry now and both peoples trust me. Taking more would sour Calder, and belts need not tighten yet. My seed drill may win us more.",
+  "say": "The rule stands: half to the common stores, half to your own hearth. It has fed us all. Now let us see whether my seed drill can fill both barns fuller."
+ },
+ {
+  "year": 114,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Cora Fairburn of Calder: stay",
+  "who": [
+   801
+  ],
+  "big": 2,
+  "why": "Bellies are full, our say is equal, and the half rule leaves our hearths something. Giles and the raid still sting, but Barrow and Pemberton fed us. I want more, and that drill might give it.",
+  "say": "Calder stays. Half to the stores, half to our hearths, as before. But show me this seed drill, Asta, and let Calder ground be among the first sown with it."
+ },
+ {
+  "year": 114,
+  "kind": "drought",
+  "country": null,
+  "text": "The great drought begins. The rains fail everywhere.",
+  "who": [],
+  "big": 3
+ },
+ {
+  "year": 114,
+  "kind": "famine_deaths",
+  "country": "Calder",
+  "text": "5 people of Calder die of hunger",
+  "who": [
+   921,
+   1289,
+   1410,
+   758,
+   799
+  ],
+  "big": 1,
+  "dead": 5
+ },
+ {
+  "year": 114,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Torsten Kvern's household moves to Calder, leaving Magnus Hauge behind",
+  "who": [
+   818,
+   923
+  ],
+  "big": 0
+ },
+ {
+  "year": 114,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Rufus Hobbs's household moves to Ostrel, leaving Tobias Hobbs behind",
+  "who": [
+   663,
+   644
+  ],
+  "big": 0
+ },
+ {
+  "year": 114,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "17 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 17
+ },
+ {
+  "year": 114,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "12 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 115,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Asta Isdal of Ostrel: share_all, ration",
+  "who": [
+   1023
+  ],
+  "big": 2,
+  "why": "Nine are dead and a month's food remains. I went hungry in 105, and Elna is three. Calder will dislike it, but full family barns beside empty ones would turn us against each other sooner.",
+  "say": "Cora, nine of ours are buried. Until the rains return, every harvest goes to the common stores, Ostrel's and Calder's alike. We all eat less, my own children too. Save seed for sowing."
+ },
+ {
+  "year": 115,
+  "kind": "food_rule",
+  "country": null,
+  "text": "Asta Isdal sets the food rule for both peoples: every harvest goes into common storehouses and is shared out almost evenly",
+  "who": [
+   1023
+  ],
+  "big": 3,
+  "rule": "share_all",
+  "before": "half"
+ },
+ {
+  "year": 115,
+  "kind": "ration",
+  "country": null,
+  "text": "The joined country rations food",
+  "who": [
+   1023
+  ],
+  "big": 1
+ },
+ {
+  "year": 115,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Cora Fairburn of Calder: stay",
+  "who": [
+   801
+  ],
+  "big": 2,
+  "why": "Our own went hungrier than Ostrel's, and five are dead. One month's store won't keep us alone. Barrow and Pemberton fed us once. I miss our own hearth share, and I'll want it back when rain comes.",
+  "say": "Calder stays, and our harvest goes in. Count it openly, Asta, with Calder eyes beside yours. When the rains return, we talk again about what a family keeps."
+ },
+ {
+  "year": 115,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Bo Moen and Rosa Pemberton, born in different countries, marry in Ostrel",
+  "who": [
+   1312,
+   1204
+  ],
+  "big": 1
+ },
+ {
+  "year": 115,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Asta Dahlrun and Conrad Stroud, born in different countries, marry in Calder",
+  "who": [
+   1309,
+   1319
+  ],
+  "big": 1
+ },
+ {
+  "year": 115,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Pella Moen and Victor Holloway, born in different countries, marry in Calder",
+  "who": [
+   1308,
+   1315
+  ],
+  "big": 1
+ },
+ {
+  "year": 115,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Signe Moen's household moves to Calder, leaving Dorte Moen behind",
+  "who": [
+   751,
+   1088
+  ],
+  "big": 0
+ },
+ {
+  "year": 115,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Bram Eide's household moves to Ostrel, leaving Rolf Eide behind",
+  "who": [
+   862,
+   795
+  ],
+  "big": 0
+ },
+ {
+  "year": 115,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "15 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 15
+ },
+ {
+  "year": 115,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "14 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 14
+ },
+ {
+  "year": 116,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Asta Isdal of Ostrel: share_all, ration",
+  "who": [
+   1023
+  ],
+  "big": 2,
+  "why": "One month put by and no rain promised. I know 105. Elna is four. I want more in those stores, and Calder will grumble, but trust will bear it if my own house eats less too.",
+  "say": "The stores stay shared. We all eat less this year and save, my household the same as yours. Cora, sit with me over the counting, so Calder sees every sack."
+ },
+ {
+  "year": 116,
+  "kind": "ration",
+  "country": null,
+  "text": "The joined country rations food",
+  "who": [
+   1023
+  ],
+  "big": 1
+ },
+ {
+  "year": 116,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Cora Fairburn of Calder: stay",
+  "who": [
+   801
+  ],
+  "big": 2,
+  "why": "A month's store won't carry us alone. Asta eats short same as us and lets me see the sacks. I miss our own hearth, but I'll not starve children over pride. I'll count close.",
+  "say": "We stay, and we'll eat less with you. I'll sit at your counting, Asta, and count every sack. When the rains return, we talk again about our own hearths."
+ },
+ {
+  "year": 116,
+  "kind": "famine_deaths",
+  "country": "Ostrel",
+  "text": "17 people of Ostrel die of hunger",
+  "who": [
+   935,
+   953,
+   1035,
+   1076,
+   1177,
+   1228,
+   1252,
+   1354,
+   1361,
+   1377,
+   1461,
+   1475,
+   1009,
+   1173,
+   698,
+   1558,
+   1575
+  ],
+  "big": 2,
+  "dead": 17
+ },
+ {
+  "year": 116,
+  "kind": "famine_deaths",
+  "country": "Calder",
+  "text": "16 people of Calder die of hunger",
+  "who": [
+   657,
+   851,
+   956,
+   1167,
+   1277,
+   1393,
+   1398,
+   1443,
+   795,
+   1153,
+   1309,
+   1550,
+   1568,
+   650,
+   615,
+   667
+  ],
+  "big": 2,
+  "dead": 16
+ },
+ {
+  "year": 116,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Oscar Jessop and Signe Sandvik, born in different countries, marry in Calder",
+  "who": [
+   1206,
+   1179
+  ],
+  "big": 1
+ },
+ {
+  "year": 116,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Torsten Vesterby and Tess Marlow, born in different countries, marry in Calder",
+  "who": [
+   1328,
+   1317
+  ],
+  "big": 1
+ },
+ {
+  "year": 116,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Leif Brekke and Clara Jessop, born in different countries, marry in Calder",
+  "who": [
+   1282,
+   1158
+  ],
+  "big": 1
+ },
+ {
+  "year": 116,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Bess Northcott's household moves to Calder, leaving Noel Northcott behind",
+  "who": [
+   654,
+   682
+  ],
+  "big": 0
+ },
+ {
+  "year": 116,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Ulla Tangen's household moves to Calder, leaving Asta Tangen behind",
+  "who": [
+   712,
+   640
+  ],
+  "big": 0
+ },
+ {
+  "year": 116,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Edda Brekke's household moves to Calder, leaving Katla Brekke behind",
+  "who": [
+   687,
+   1010
+  ],
+  "big": 0
+ },
+ {
+  "year": 116,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Viggo Nesheim's household moves to Ostrel, leaving Falk Nesheim behind",
+  "who": [
+   690,
+   778
+  ],
+  "big": 0
+ },
+ {
+  "year": 116,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "14 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 14
+ },
+ {
+  "year": 116,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "12 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 117,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Asta Isdal of Ostrel: share_all, ration",
+  "who": [
+   1023
+  ],
+  "big": 2,
+  "why": "Pella and Birla are dead and the stores are bare. Splitting now would leave whoever has least to die. Eating less is cruel, but seed and something put by may spare Elna.",
+  "say": "I buried my Pella and my sister. The stores are empty. We share still, all of us, and eat sparingly. Save your seed; I have a drill that may waste less of it."
+ },
+ {
+  "year": 117,
+  "kind": "ration",
+  "country": null,
+  "text": "The joined country rations food",
+  "who": [
+   1023
+  ],
+  "big": 1
+ },
+ {
+  "year": 117,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Cora Fairburn of Calder: stay",
+  "who": [
+   801
+  ],
+  "big": 2,
+  "why": "The stores are bare and Calder went hungrier than Ostrel. Alone we'd starve faster. Asta has buried her own, and Barrow and Pemberton fed us once. I want my own hearth back, but not this year.",
+  "say": "We stay. But Calder buried sixteen, so no one asks our weakest to eat less than they can bear. Count every sack before us, Asta, and show me this drill."
+ },
+ {
+  "year": 117,
+  "kind": "famine_deaths",
+  "country": "Ostrel",
+  "text": "8 people of Ostrel die of hunger",
+  "who": [
+   889,
+   922,
+   1048,
+   1176,
+   1193,
+   1303,
+   1557,
+   524
+  ],
+  "big": 1,
+  "dead": 8
+ },
+ {
+  "year": 117,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Elna Skarvik and Dunstan Rook, born in different countries, marry in Ostrel",
+  "who": [
+   1151,
+   1332
+  ],
+  "big": 1
+ },
+ {
+  "year": 117,
+  "kind": "famine_deaths",
+  "country": "Calder",
+  "text": "9 people of Calder die of hunger",
+  "who": [
+   605,
+   661,
+   695,
+   870,
+   1059,
+   1114,
+   1125,
+   813,
+   1565
+  ],
+  "big": 1,
+  "dead": 9
+ },
+ {
+  "year": 117,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Jorun Storli's household moves to Calder, leaving Inka Storli behind",
+  "who": [
+   710,
+   719
+  ],
+  "big": 0
+ },
+ {
+  "year": 117,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Magnus Havnes's household moves to Calder, leaving Birla Aldvik behind",
+  "who": [
+   770,
+   720
+  ],
+  "big": 0
+ },
+ {
+  "year": 117,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Bennet Holloway's household moves to Ostrel, leaving Giles Holloway behind",
+  "who": [
+   812,
+   708
+  ],
+  "big": 0
+ },
+ {
+  "year": 117,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "13 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 13
+ },
+ {
+  "year": 117,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "10 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 10
+ },
+ {
+  "year": 118,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Asta Isdal of Ostrel: share_all, nothing_more",
+  "who": [
+   1023
+  ],
+  "big": 2,
+  "why": "Nils, Pella, Birla. Twice I asked people to eat less, and the stores are still bare. Elna is six and thin. Splitting now would leave the unluckiest to die. I still want full stores, but not from empty bellies.",
+  "say": "Everything goes to the common stores, shared as before, Ostrel and Calder alike. I won't ask you to eat less this year. Cora, sit with me: let us find what else will grow dry."
+ },
+ {
+  "year": 118,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Cora Fairburn of Calder: stay",
+  "who": [
+   801
+  ],
+  "big": 2,
+  "why": "Nothing is put by, and Calder alone would starve sooner. But we went hungrier under even shares, and I mean to know why. Barrow and Pemberton fed us. I want seed that lives dry.",
+  "say": "I'll sit with you, Asta. Calder's sheaves go in with yours. But we buried nine, so we count the sacks together, door by door. Now, what grows without rain?"
+ },
+ {
+  "year": 118,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Sigurd Aldvik and Alma Cartwell, born in different countries, marry in Calder",
+  "who": [
+   1077,
+   1111
+  ],
+  "big": 1
+ },
+ {
+  "year": 118,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Finn Moen and Elsie Rook, born in different countries, marry in Calder",
+  "who": [
+   1351,
+   1363
+  ],
+  "big": 1
+ },
+ {
+  "year": 118,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Jorun Sandvik's household moves to Calder, leaving Ulla Sandvik behind",
+  "who": [
+   779,
+   791
+  ],
+  "big": 0
+ },
+ {
+  "year": 118,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Hilde Skarvik's household moves to Ostrel, leaving Gorm Dahlrun behind",
+  "who": [
+   715,
+   833
+  ],
+  "big": 0
+ },
+ {
+  "year": 118,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "16 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 16
+ },
+ {
+  "year": 118,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "11 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 11
+ },
+ {
+  "year": 119,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Asta Isdal of Ostrel: share_all, ration",
+  "who": [
+   1023
+  ],
+  "big": 2,
+  "why": "One month in the stores and no rain promised. Nils, Pella, Birla: I will not watch Elna go after them. Sharing held everyone alive last harvest. Eating less now, while trusted, may buy us weeks.",
+  "say": "We stay sharing, Ostrel and Calder alike. But we have one month put by. I ask every table to take less, mine first, so no child goes without later."
+ },
+ {
+  "year": 119,
+  "kind": "ration",
+  "country": null,
+  "text": "The joined country rations food",
+  "who": [
+   1023
+  ],
+  "big": 1
+ },
+ {
+  "year": 119,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Cora Fairburn of Calder: stay",
+  "who": [
+   801
+  ],
+  "big": 2,
+  "why": "One month put by is no time to split. Ostrel's harvest was worse than ours, and leaving them now sits ill with me. Barrow and Pemberton fed us. But I still want more, and I'll watch the shares.",
+  "say": "Calder stays, and we'll pull our belts in. Your table first, Asta, I'll hold you to that. And let the store tally be read aloud, so every house sees who gets what."
+ },
+ {
+  "year": 119,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Bo Isdal and Flora Ashdown, born in different countries, marry in Calder",
+  "who": [
+   1293,
+   1347
+  ],
+  "big": 1
+ },
+ {
+  "year": 119,
+  "kind": "pathfinder",
+  "country": "Calder",
+  "text": "Tess Merrick, 29, becomes pathfinder of Calder (child of Delia Merrick)",
+  "who": [
+   1221
+  ],
+  "big": 1,
+  "why": "child of Delia Merrick",
+  "old": 985
+ },
+ {
+  "year": 119,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Noel Northcott's household moves to Calder, leaving Alma Brindle behind",
+  "who": [
+   682,
+   1073
+  ],
+  "big": 0
+ },
+ {
+  "year": 119,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Jorun Sandvik's household moves to Ostrel, leaving Ulla Tangen behind",
+  "who": [
+   779,
+   712
+  ],
+  "big": 0
+ },
+ {
+  "year": 119,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "12 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 119,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "10 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 10
+ },
+ {
+  "year": 120,
+  "kind": "table_talk",
+  "country": "Ostrel",
+  "text": "Siv Sandvik of Ostrel at the table",
+  "who": [
+   1267
+  ],
+  "big": 2,
+  "words": "One month in the stores, Ivar. One. I've buried Jens, our Dorte, my little one. Sharing evenly kept most alive, I'll grant Asta that. But sharing grows nothing. We should be deciding now what's cut, before hunger decides it."
+ },
+ {
+  "year": 120,
+  "kind": "table_talk",
+  "country": "Calder",
+  "text": "Bram Eide of Calder at the table",
+  "who": [
+   862
+  ],
+  "big": 2,
+  "words": "Six dry years, and a month's food in the stores. A month, Nanna. Sharing evenly has kept us fed, but sharing won't fill an empty store. I buried two brothers. I want Asta saying what we plant and eat now, before people start dying."
+ },
+ {
+  "year": 120,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Asta Isdal of Ostrel: share_all, ration",
+  "who": [
+   1023
+  ],
+  "big": 2,
+  "why": "Two are dead and there is one month in the stores. Elna will go hungrier now, and it tears at me, but an empty store would take her. I mean to see us all through, and further.",
+  "say": "We keep one store for Ostrel and Calder alike. I ask everyone to eat less again this year. I know what I ask. My own children will eat from the same measure."
+ },
+ {
+  "year": 120,
+  "kind": "ration",
+  "country": null,
+  "text": "The joined country rations food",
+  "who": [
+   1023
+  ],
+  "big": 1
+ },
+ {
+  "year": 120,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Cora Fairburn of Calder: petition half",
+  "who": [
+   801
+  ],
+  "big": 2,
+  "why": "I won't leave folk who buried two. But two years I've swallowed my doubt about even shares. Under half, a family had cause to dig deeper and something of its own. Better I ask openly than let grumbling turn to splitting.",
+  "say": "Asta, we stay, and we'll eat less beside you. But let each family keep half its harvest again, and half go to the common store. No Ostrel child goes without while I have a voice."
+ },
+ {
+  "year": 120,
+  "kind": "drought_ends",
+  "country": null,
+  "text": "The rains return after 6 dry years.",
+  "who": [],
+  "big": 2
+ },
+ {
+  "year": 120,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Frida Vesterby and Miles Stroud, born in different countries, marry in Calder",
+  "who": [
+   1357,
+   1367
+  ],
+  "big": 1
+ },
+ {
+  "year": 120,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Runa Dahlrun's household moves to Calder, leaving Yngve Skarvik behind",
+  "who": [
+   819,
+   952
+  ],
+  "big": 0
+ },
+ {
+  "year": 120,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Siv Sandvik's household moves to Calder, leaving Rolf Sandvik behind",
+  "who": [
+   1267,
+   1175
+  ],
+  "big": 0
+ },
+ {
+  "year": 120,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "12 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 120,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "12 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 121,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Asta Isdal of Ostrel: half, nothing_more",
+  "who": [
+   1023
+  ],
+  "big": 2,
+  "why": "Twenty-one months put by, so I can give Calder this without fearing for Elna. They grew richly and have asked twice over. I want our fields to yield more, and keeping half may stir that. If hunger nears, I change it.",
+  "say": "Cora, yes. Half to the common stores, shared evenly, and half stays with each family. Ostrel had a thin harvest, and none of us will be left hungry. If the stores run low, we meet again."
+ },
+ {
+  "year": 121,
+  "kind": "food_rule",
+  "country": null,
+  "text": "Asta Isdal sets the food rule for both peoples: half of every harvest goes into common storehouses and is shared evenly, and each family keeps the other half",
+  "who": [
+   1023
+  ],
+  "big": 3,
+  "rule": "half",
+  "before": "share_all"
+ },
+ {
+  "year": 121,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Cora Fairburn of Calder: stay",
+  "who": [
+   801
+  ],
+  "big": 2,
+  "why": "I asked for half and got it. Ostrel had a thin year, and Barrow and Pemberton fed us when we were wanting. Holding back or walking off now would shame me.",
+  "say": "You heard us, Asta, and I thank you. Calder will bring its half. Ostrel had a thin year, and we've not forgotten who fed us."
+ },
+ {
+  "year": 121,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Vera Harker and Torsten Nesheim, born in different countries, marry in Calder",
+  "who": [
+   1395,
+   1399
+  ],
+  "big": 1
+ },
+ {
+  "year": 122,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Lena Brekke and Lars Aasen, born in different countries, marry in Ostrel",
+  "who": [
+   1431,
+   1388
+  ],
+  "big": 1
+ },
+ {
+  "year": 122,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Abel Stroud and Edda Granlund, born in different countries, marry in Calder",
+  "who": [
+   1428,
+   1373
+  ],
+  "big": 1
+ },
+ {
+  "year": 123,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Winnie Stroud and Dag Haugland, born in different countries, marry in Calder",
+  "who": [
+   1425,
+   1418
+  ],
+  "big": 1
+ },
+ {
+  "year": 123,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Jonas Stroud and Hilde Vesterby, born in different countries, marry in Calder",
+  "who": [
+   1437,
+   1371
+  ],
+  "big": 1
+ },
+ {
+  "year": 124,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Elias Oakes works out river-fed ditches",
+  "who": [
+   1439
+  ],
+  "big": 1,
+  "what": "river-fed ditches"
+ },
+ {
+  "year": 124,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Rosa Colby and Joren Dahlrun, born in different countries, marry in Ostrel",
+  "who": [
+   1427,
+   1329
+  ],
+  "big": 1
+ },
+ {
+  "year": 124,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Siv Lindmo's household moves to Ostrel, leaving Bo Isdal behind",
+  "who": [
+   802,
+   1293
+  ],
+  "big": 0
+ },
+ {
+  "year": 126,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Halvar Sandvik and Hester Nesheim, born in different countries, marry in Ostrel",
+  "who": [
+   1435,
+   1491
+  ],
+  "big": 1
+ },
+ {
+  "year": 126,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Grace Pemberton and Halvar Sandvik, born in different countries, marry in Calder",
+  "who": [
+   1490,
+   1484
+  ],
+  "big": 1
+ },
+ {
+  "year": 127,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Walter Jessop and Runa Northcott, born in different countries, marry in Calder",
+  "who": [
+   1306,
+   1485
+  ],
+  "big": 1
+ },
+ {
+  "year": 128,
+  "kind": "speaker",
+  "country": "Calder",
+  "text": "Walter Quill, 52, becomes speaker for Calder (the old leader stepped down; 114 of 274 voices)",
+  "who": [
+   1065
+  ],
+  "big": 2,
+  "why": "the old leader stepped down",
+  "old": 801
+ },
+ {
+  "year": 128,
+  "kind": "leader_dies",
+  "country": "Ostrel",
+  "text": "Greta Sandvik, leader of Ostrel, dies at 69 (age)",
+  "who": [
+   826
+  ],
+  "big": 1
+ },
+ {
+  "year": 128,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Gunna Rydland and Bennet Quill, born in different countries, marry in Ostrel",
+  "who": [
+   1369,
+   1454
+  ],
+  "big": 1
+ },
+ {
+  "year": 128,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Rolf Lien and Winnie Stroud, born in different countries, marry in Calder",
+  "who": [
+   1513,
+   1472
+  ],
+  "big": 1
+ },
+ {
+  "year": 128,
+  "kind": "speaker",
+  "country": "Ostrel",
+  "text": "Birla Lindmo, 43, becomes speaker for Ostrel (the old leader died; 105 of 304 voices)",
+  "who": [
+   1143
+  ],
+  "big": 2,
+  "why": "the old leader died",
+  "old": 826
+ },
+ {
+  "year": 128,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Corin Lindmo's household moves to Calder, leaving Sigurd Brekke behind",
+  "who": [
+   949,
+   774
+  ],
+  "big": 0
+ },
+ {
+  "year": 129,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Asta Isdal of Ostrel: half, ration",
+  "who": [
+   1023
+  ],
+  "big": 2,
+  "why": "Ten months is thinner than I like, and I remember Pella. Ostrel's harvest was poor, but the half shared covers them. Changing the rule would stir old quarrels. Eating a little less now costs less than burying anyone.",
+  "say": "The rule stays: half to the common stores, half to your own barns. But we have ten months put by, so I ask every table, Ostrel and Calder, mine too, to eat a little less this year."
+ },
+ {
+  "year": 129,
+  "kind": "ration",
+  "country": null,
+  "text": "The joined country rations food",
+  "who": [
+   1023
+  ],
+  "big": 1
+ },
+ {
+  "year": 129,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Walter Quill of Calder: stay",
+  "who": [
+   1065
+  ],
+  "big": 2,
+  "why": "The half rule leaves my own barn to my family, and we have ten months put by. I went hungry in 116 and would sooner tighten my belt now. No cause to quarrel.",
+  "say": "Calder will stand with this. Half to the store, half to our barns, and a smaller bowl at my own table too. Saving now is better than going hungry later."
+ },
+ {
+  "year": 129,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Jorun Vesterby's household moves to Calder, leaving Jens Vesterby behind",
+  "who": [
+   912,
+   735
+  ],
+  "big": 0
+ },
+ {
+  "year": 129,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Bo Moen's household moves to Calder, leaving Jens Dahlrun behind",
+  "who": [
+   1312,
+   1258
+  ],
+  "big": 0
+ },
+ {
+  "year": 129,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Dag Kolstad's household moves to Ostrel, leaving Katla Moen behind",
+  "who": [
+   901,
+   967
+  ],
+  "big": 0
+ },
+ {
+  "year": 129,
+  "kind": "migration",
+  "country": "Ostrel",
+  "text": "10 people leave Ostrel for Calder",
+  "who": [],
+  "big": 1,
+  "n": 10
+ },
+ {
+  "year": 129,
+  "kind": "migration",
+  "country": "Calder",
+  "text": "12 people leave Calder for Ostrel",
+  "who": [],
+  "big": 1,
+  "n": 12
+ },
+ {
+  "year": 131,
+  "kind": "pathfinder",
+  "country": "Ostrel",
+  "text": "Tarn Ekholt, 58, becomes pathfinder of Ostrel (cousin of Aud Ekholt)",
+  "who": [
+   1004
+  ],
+  "big": 1,
+  "why": "cousin of Aud Ekholt",
+  "old": 875
+ },
+ {
+  "year": 131,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Hester Ashdown and Eskil Lindmo, born in different countries, marry in Ostrel",
+  "who": [
+   1566,
+   1541
+  ],
+  "big": 1
+ },
+ {
+  "year": 134,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Per Nesheim and Bess Ingram, born in different countries, marry in Ostrel",
+  "who": [
+   1590,
+   1579
+  ],
+  "big": 1
+ },
+ {
+  "year": 135,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Pearl Quill's household moves to Ostrel, leaving Walter Quill behind",
+  "who": [
+   1112,
+   1065
+  ],
+  "big": 0
+ },
+ {
+  "year": 137,
+  "kind": "family_split",
+  "country": "Ostrel",
+  "text": "Grace Ingram's household moves to Calder, leaving Bess Ingram behind",
+  "who": [
+   1141,
+   1579
+  ],
+  "big": 0
+ },
+ {
+  "year": 138,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Kit Colby works out grafted fruit trees",
+  "who": [
+   1547
+  ],
+  "big": 1,
+  "what": "grafted fruit trees"
+ },
+ {
+  "year": 139,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Asta Isdal of Ostrel: half, nothing_more",
+  "who": [
+   1023
+  ],
+  "big": 2,
+  "why": "Fifteen months put by and nobody hungry. Half shared guards against another year like the one that took Pella and Nils. I want fuller barns, but asking people to eat less now buys little.",
+  "say": "The rule stands: half to the common stores, half to your own hearth. No one went hungry. Now let us see what more our fields can be coaxed to give."
+ },
+ {
+  "year": 139,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Walter Quill of Calder: stay",
+  "who": [
+   1065
+  ],
+  "big": 2,
+  "why": "The half rule is what Calder asked for in 120, and my own barn stays mine. No one went hungry, we have fifteen months put by, and both peoples trust Asta. Nothing here is worth a quarrel.",
+  "say": "Half to the store, half to our own hearths. It has fed us. Calder stays, and I'd like us first in the fields, trying what more they'll bear."
+ },
+ {
+  "year": 139,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Nora Quill and Orm Kvern, born in different countries, marry in Ostrel",
+  "who": [
+   1622,
+   1634
+  ],
+  "big": 1
+ },
+ {
+  "year": 140,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Inka Marlow and Hugh Quill, born in different countries, marry in Calder",
+  "who": [
+   1668,
+   1680
+  ],
+  "big": 1
+ },
+ {
+  "year": 141,
+  "kind": "pathfinder",
+  "country": "Ostrel",
+  "text": "Sigurd Tangen, 28, becomes pathfinder of Ostrel (child of Tarn Ekholt)",
+  "who": [
+   1554
+  ],
+  "big": 1,
+  "why": "child of Tarn Ekholt",
+  "old": 1004
+ },
+ {
+  "year": 142,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Lena Solberg and Joren Kvern, born in different countries, marry in Ostrel",
+  "who": [
+   1708,
+   1673
+  ],
+  "big": 1
+ },
+ {
+  "year": 144,
+  "kind": "leader_dies",
+  "country": "Calder",
+  "text": "Walter Quill, leader of Calder, dies at 68 (age)",
+  "who": [
+   1065
+  ],
+  "big": 1
+ },
+ {
+  "year": 144,
+  "kind": "speaker",
+  "country": "Calder",
+  "text": "Victor Harker, 50, becomes speaker for Calder (the old leader died; 139 of 296 voices)",
+  "who": [
+   1280
+  ],
+  "big": 2,
+  "why": "the old leader died",
+  "old": 1065
+ },
+ {
+  "year": 145,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Asta Isdal of Ostrel: half, nothing_more",
+  "who": [
+   1023
+  ],
+  "big": 2,
+  "why": "Thirteen months put by, nobody hungry, both peoples trust me. I still remember Pella and want fuller barns, but I've changed the rule before and half has held. No cause to stir it.",
+  "say": "The rule stays: half to the common stores, half to your own hearth. It has fed us all. If your own barn can spare a little for leaner days, put it by."
+ },
+ {
+  "year": 145,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Victor Harker of Calder: stay",
+  "who": [
+   1280
+  ],
+  "big": 2,
+  "why": "No one went hungry, the stores hold thirteen months, and our people trust Asta. The rule is what Cora asked for and got. Stirring trouble now would gain Calder nothing and could cost us our equal say.",
+  "say": "Calder stays. Half to the stores, half to our hearths; it has fed us. And I'll ask every family to put a little by, for leaner days."
+ },
+ {
+  "year": 145,
+  "kind": "leader_dies",
+  "country": "Ostrel",
+  "text": "Birla Lindmo, leader of Ostrel, dies at 60 (age)",
+  "who": [
+   1143
+  ],
+  "big": 1
+ },
+ {
+  "year": 145,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Per Moen and Hester Holloway, born in different countries, marry in Calder",
+  "who": [
+   1756,
+   1763
+  ],
+  "big": 1
+ },
+ {
+  "year": 145,
+  "kind": "speaker",
+  "country": "Ostrel",
+  "text": "Nils Kvern, 39, becomes speaker for Ostrel (the old leader died; 117 of 377 voices)",
+  "who": [
+   1445
+  ],
+  "big": 2,
+  "why": "the old leader died",
+  "old": 1143
+ },
+ {
+  "year": 146,
+  "kind": "chief",
+  "country": "Ostrel",
+  "text": "Nils Kvern of Ostrel, 40, is chosen to lead both peoples (the old leader stepped down; 271 of 703 voices)",
+  "who": [
+   1445
+  ],
+  "big": 3,
+  "why": "the old leader stepped down",
+  "votes": {
+   "1445": 271,
+   "1407": 126,
+   "1389": 47,
+   "1280": 120,
+   "1473": 47,
+   "1438": 92
+  }
+ },
+ {
+  "year": 146,
+  "kind": "speaker",
+  "country": "Ostrel",
+  "text": "Bennet Quill, 40, becomes speaker for Ostrel (the old speaker now leads both peoples; 109 of 390 voices)",
+  "who": [
+   1454
+  ],
+  "big": 2,
+  "why": "the old speaker now leads both peoples",
+  "old": 1445
+ },
+ {
+  "year": 146,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Nils Kvern of Ostrel: half, ration",
+  "who": [
+   1445
+  ],
+  "big": 2,
+  "why": "The rule has held and both peoples trust me. Ostrel's harvest was poor, and fourteen months is thin if another fails. I want full barns, and a country that grows under my hand.",
+  "say": "The halving stays as it is. But this year we all eat a little less, Ostrel and Calder alike, my own table too, and put it by."
+ },
+ {
+  "year": 146,
+  "kind": "ration",
+  "country": null,
+  "text": "The joined country rations food",
+  "who": [
+   1445
+  ],
+  "big": 1
+ },
+ {
+  "year": 146,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Victor Harker of Calder: stay",
+  "who": [
+   1280
+  ],
+  "big": 2,
+  "why": "The halving is what Cora won for us, nobody has gone hungry, and our people trust Nils. He saves from his own table too. If I mean to stand higher among them, steadiness serves better than quarrel.",
+  "say": "Calder will stay and save alongside Ostrel. My own table goes lean first. But we will watch the stores, Nils, and expect every mouthful counted fairly."
+ },
+ {
+  "year": 146,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Bo Moen's household moves to Ostrel, leaving Per Moen behind",
+  "who": [
+   1312,
+   1756
+  ],
+  "big": 0
+ },
+ {
+  "year": 149,
+  "kind": "invention",
+  "country": "Calder",
+  "text": "Elias Oakes works out a crop almanac",
+  "who": [
+   1439
+  ],
+  "big": 1,
+  "what": "a crop almanac"
+ },
+ {
+  "year": 150,
+  "kind": "table_talk",
+  "country": "Ostrel",
+  "text": "Dunstan Rook of Ostrel at the table",
+  "who": [
+   1332
+  ],
+  "big": 2,
+  "words": "Forty years one country, and bellies full. Half to the storehouse, well, I'd sooner keep more of what my own hands grow. Still, fifteen months put by is no small thing. Eat, and don't look for trouble. Nils can keep it so."
+ },
+ {
+  "year": 150,
+  "kind": "table_talk",
+  "country": "Calder",
+  "text": "Siv Sandvik of Calder at the table",
+  "who": [
+   1267
+  ],
+  "big": 2,
+  "words": "Fifteen months put by, and nobody went hungry. I buried Jens in a hungry time, so I don't sneer at it. Half to the common store is a fair price. Still, don't go soft. Fill our own barn well. Trusting Nils won't feed anyone."
+ },
+ {
+  "year": 150,
+  "kind": "mixed_marriage",
+  "country": "Ostrel",
+  "text": "Einar Lindmo and Mabel Pemberton, born in different countries, marry in Ostrel",
+  "who": [
+   1776,
+   1889
+  ],
+  "big": 1
+ },
+ {
+  "year": 151,
+  "kind": "mixed_marriage",
+  "country": "Calder",
+  "text": "Arne Solberg and Grace Jessop, born in different countries, marry in Calder",
+  "who": [
+   1898,
+   1924
+  ],
+  "big": 1
+ },
+ {
+  "year": 153,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Jasper Eastley's household moves to Ostrel, leaving Adela Jessop behind",
+  "who": [
+   1207,
+   1305
+  ],
+  "big": 0
+ },
+ {
+  "year": 156,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Nils Kvern of Ostrel: half, nothing_more",
+  "who": [
+   1445
+  ],
+  "big": 2,
+  "why": "Both peoples trust me and the rule has served. Ten months is thinner than I like, but folk already went through a poor year without hunger. Changing what works, or pressing them now, would spend trust for little.",
+  "say": "The rule stands: half to the common stores, half to your own hearth. It has kept us all fed. Mend your barns, sow well, and let us fill them together."
+ },
+ {
+  "year": 156,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Victor Harker of Calder: stay",
+  "who": [
+   1280
+  ],
+  "big": 2,
+  "why": "The rule is what Cora asked for, bellies are full, and our folk trust Nils. Breaking now would be pride, not need. I'd rise higher by standing steady and being useful.",
+  "say": "Half to the stores, half to our own hearths. It has served us. Calder stays. Mend your barns, friends, and if Ostrel runs short, we'll not turn our backs."
+ },
+ {
+  "year": 157,
+  "kind": "invention",
+  "country": "Ostrel",
+  "text": "Torsten Granlund works out a two-man seed press",
+  "who": [
+   1415
+  ],
+  "big": 1,
+  "what": "a two-man seed press"
+ },
+ {
+  "year": 157,
+  "kind": "pathfinder",
+  "country": "Calder",
+  "text": "Rufus Ashdown, 28, becomes pathfinder of Calder (child of Tess Merrick)",
+  "who": [
+   1829
+  ],
+  "big": 1,
+  "why": "child of Tess Merrick",
+  "old": 1221
+ },
+ {
+  "year": 158,
+  "kind": "bad_year",
+  "country": "Ostrel",
+  "text": "The harvest fails around Ostrel",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 158,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails around Calder",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 166,
+  "kind": "speaker",
+  "country": "Calder",
+  "text": "Victor Harker, 44, becomes speaker for Calder, child of Victor Harker (the old leader stepped down; 166 of 367 voices)",
+  "who": [
+   1682
+  ],
+  "big": 2,
+  "why": "the old leader stepped down",
+  "old": 1280
+ },
+ {
+  "year": 166,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Nils Kvern of Ostrel: half, nothing_more",
+  "who": [
+   1445
+  ],
+  "big": 2,
+  "why": "The rule has held twenty years under me and both peoples trust it. Seventeen months put by is good. I would like more, but I will not pinch bellies after an ordinary harvest.",
+  "say": "The rule stays: half to the common stores, half to your own hearth. We have food put by and trust between us. Tend your fields well, and let us fill the barns higher."
+ },
+ {
+  "year": 166,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Victor Harker of Calder: stay",
+  "who": [
+   1682
+  ],
+  "big": 2,
+  "why": "No one has gone hungry, the barns hold well over a year, and Nils is trusted. I'd like more say for Calder someday, but I see no wrong here worth quarrelling over.",
+  "say": "Half to the stores, half to our own hearths. That has served us, Nils. Calder stands with you, and we'll help fill those barns."
+ },
+ {
+  "year": 170,
+  "kind": "chief",
+  "country": "Ostrel",
+  "text": "Ragna Brekke of Ostrel, 40, is chosen to lead both peoples (the old leader died; 270 of 889 voices)",
+  "who": [
+   1843
+  ],
+  "big": 3,
+  "why": "the old leader died",
+  "votes": {
+   "1906": 152,
+   "1929": 163,
+   "1843": 270,
+   "1682": 35,
+   "1830": 168,
+   "1741": 101
+  }
+ },
+ {
+  "year": 171,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Ragna Brekke of Ostrel: half, nothing_more",
+  "who": [
+   1843
+  ],
+  "big": 2,
+  "why": "Bellies are full and both peoples trust me. The rule has held since Asta restored it, and meddling would only sow doubt. I worked to get this place and see no cause to halve it.",
+  "say": "The rule stands: half to the common stores, half to your own hearth. It has fed us all. Victor, my door is open to you, as ever."
+ },
+ {
+  "year": 171,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Victor Harker of Calder: stay",
+  "who": [
+   1682
+  ],
+  "big": 2,
+  "why": "Nobody has gone hungry, the barns hold past a year, and my people trust Ragna. I'd still like Calder to have a greater voice, and an open door may serve that better than a quarrel.",
+  "say": "Calder stands with the rule, Ragna. It has fed us well. I'll take you up on that open door, for there's talk I'd have with you about Calder's say."
+ },
+ {
+  "year": 178,
+  "kind": "speaker",
+  "country": "Ostrel",
+  "text": "Hale Quill, 47, becomes speaker for Ostrel, child of Bennet Quill (the old leader stepped down; 222 of 571 voices)",
+  "who": [
+   1868
+  ],
+  "big": 2,
+  "why": "the old leader stepped down",
+  "old": 1454
+ },
+ {
+  "year": 179,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Ragna Brekke of Ostrel: half, nothing_more",
+  "who": [
+   1843
+  ],
+  "big": 2,
+  "why": "Both peoples are fed and trust me, and there is over a year's food put by. The rule has held since Asta restored it. Changing it would unsettle what works.",
+  "say": "The rule stands: half to the common stores, half to your own hearth. It has fed us all, Ostrel and Calder alike. I see no cause to change it."
+ },
+ {
+  "year": 179,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Victor Harker of Calder: stay",
+  "who": [
+   1682
+  ],
+  "big": 2,
+  "why": "The barns are full, nobody went hungry, and my people trust Ragna. I'd still like Calder to carry more weight, but picking a quarrel over a rule that feeds us would be foolish.",
+  "say": "Calder stands by the rule. It has kept our bellies full, and we'll bring our half to the stores as we always have."
+ },
+ {
+  "year": 179,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails around Calder",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 180,
+  "kind": "family_split",
+  "country": "Calder",
+  "text": "Prue Brindle's household moves to Ostrel, leaving Prue Brindle behind",
+  "who": [
+   1331,
+   1743
+  ],
+  "big": 0
+ },
+ {
+  "year": 181,
+  "kind": "pathfinder",
+  "country": "Ostrel",
+  "text": "Tove Tangen, 30, becomes pathfinder of Ostrel (child of Sigurd Tangen)",
+  "who": [
+   2260
+  ],
+  "big": 1,
+  "why": "child of Sigurd Tangen",
+  "old": 1554
+ },
+ {
+  "year": 186,
+  "kind": "bad_year",
+  "country": "Calder",
+  "text": "The harvest fails around Calder",
+  "who": [],
+  "big": 1
+ },
+ {
+  "year": 189,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Ragna Brekke of Ostrel: half, nothing_more",
+  "who": [
+   1843
+  ],
+  "big": 2,
+  "why": "Both peoples are fed, trust me, and want no parting. Seventeen months lie put by. Calder once kept all its own and Ostrel shared all; half sits between, and I will not stir old quarrels.",
+  "say": "The rule stays: half to the common stores, half to your own barn. Both peoples have eaten well under it. Look to your stores, and if it pinches anyone, come and tell me."
+ },
+ {
+  "year": 189,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Victor Harker of Calder: stay",
+  "who": [
+   1682
+  ],
+  "big": 2,
+  "why": "No one went hungry, the stores hold well past a year, and my folk trust Ragna. I'd like Calder to carry more weight, but quarrelling over a fair rule would only hurt them.",
+  "say": "Calder stays. The rule has fed us well. I'll see to our stores, Ragna, and if it pinches any of mine, you'll hear it from me first."
+ },
+ {
+  "year": 194,
+  "kind": "speaker",
+  "country": "Calder",
+  "text": "Effie Cartwell, 48, becomes speaker for Calder (the old leader stepped down; 146 of 513 voices)",
+  "who": [
+   2160
+  ],
+  "big": 2,
+  "why": "the old leader stepped down",
+  "old": 1682
+ },
+ {
+  "year": 194,
+  "kind": "pathfinder",
+  "country": "Ostrel",
+  "text": "Yngve Tangen, 51, becomes pathfinder of Ostrel (sibling of Tove Tangen)",
+  "who": [
+   2102
+  ],
+  "big": 1,
+  "why": "sibling of Tove Tangen",
+  "old": 2260
+ },
+ {
+  "year": 195,
+  "kind": "decision",
+  "country": "Ostrel",
+  "text": "Ragna Brekke of Ostrel: half, nothing_more",
+  "who": [
+   1843
+  ],
+  "big": 2,
+  "why": "Both peoples are fed, trust me and want no parting. Ostrel's poor harvest is what sharing is for, and thirteen months lie put by. Calder gave richly; asking more of them would be unfair without need.",
+  "say": "The rule stands: half to the common store, half to your own hearth. Ostrel had a thin year and no one went hungry. That is what we built it for."
+ },
+ {
+  "year": 195,
+  "kind": "decision",
+  "country": "Calder",
+  "text": "Effie Cartwell of Calder: stay",
+  "who": [
+   2160
+  ],
+  "big": 2,
+  "why": "We had the fat year and I'd like more of it in our barns. But Cora Fairburn won us this half, nobody starved, and a thin year could be ours next. I'll not squeeze Ostrel.",
+  "say": "Half stands, and Calder will carry its half in full. We had plenty this year. When our own fields fail, Ragna, I'll expect the same open door, and I'll come knocking loud."
+ },
+ {
+  "year": 197,
+  "kind": "pathfinder",
+  "country": "Calder",
+  "text": "Lottie Brindle, 43, becomes pathfinder of Calder (child of Rufus Ashdown)",
+  "who": [
+   2345
+  ],
+  "big": 1,
+  "why": "child of Rufus Ashdown",
+  "old": 1829
+ },
+ {
+  "year": 197,
+  "kind": "bad_year",
+  "country": "Ostrel",
+  "text": "The harvest fails around Ostrel",
+  "who": [],
+  "big": 1
+ }
+]
