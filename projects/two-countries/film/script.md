@@ -1,6 +1,6 @@
 # Two countries, then one: narration script
 
-About 2,620 words, roughly 19:24. Every character line is word for word from the AI log; some are shortened. Facts and sources are in `script.txt`.
+About 2,630 words, roughly 19:28. Every character line is word for word from the AI log; some are shortened. Facts and sources are in `script.txt`.
 
 ## 0:00 Concept
 
@@ -20,7 +20,7 @@ Everyone you'll see has a name, a family, a temper, and memories that change wha
 
 Between the two countries lies a river valley. Black soil, deep water, and nobody farming it.
 
-We locked these rules before the first run. When we decided to force the merger, we wrote those rules down and locked them too.
+We tuned these rules on hundreds of practice runs, then locked them before the real ones. When we decided to force the merger, we wrote those rules down and locked them too.
 
 One more thing we built in. Some time around year one hundred and fifteen, a great drought hits both countries, for four to six years. We chose that. Nobody inside this world knows it's coming.
 
@@ -32,7 +32,7 @@ And yes, there are rules for war. Armies, generals, sieges. Keep an eye on those
 
 *(6-second pause)*
 
-## 2:16 Alone
+## 2:19 Alone
 
 Both of these countries are going to let people starve. They just do it differently.
 
@@ -68,7 +68,7 @@ And when somebody in Ostrel finally works out that seed drill, it's a young woma
 
 *(4-second pause)*
 
-## 5:25 Discovery
+## 5:28 Discovery
 
 Year one hundred. Two people walk into the same valley from opposite sides.
 
@@ -96,7 +96,7 @@ And Marcus takes it.
 
 So on the day it could have started, there is no war.
 
-## 7:18 Neighbours
+## 7:21 Neighbours
 
 It takes six years for somebody to die over that valley.
 
@@ -128,7 +128,7 @@ Asta signs. Then she offers to trade, and he says yes to that as well. Three yea
 
 Cora starts building a wall. She'll never finish it.
 
-## 9:42 One country
+## 9:45 One country
 
 Year one hundred and ten. No vote. No war. No warning. A decree nobody asked for makes the two countries one.
 
@@ -160,7 +160,7 @@ Then the rain stops.
 
 *(4-second pause)*
 
-## 11:43 The drought
+## 11:46 The drought
 
 This is the drought we built in. It will last six years, the longest our rules allow. Nobody in this story knows that.
 
@@ -174,7 +174,7 @@ No more family barns. In the middle of a drought, Calder has just lost the one t
 
 When the rains return. That year, the sharing holds. Not one person starves.
 
-The next spring there's a month of food put by, and Asta asks for more.
+The next year begins with one month of food put by, and Asta asks for more.
 
 > **Asta:** We all eat less this year and save, my household the same as yours.
 
@@ -214,7 +214,7 @@ Seventeen more die. One of them is Nils Kvern, Asta's husband.
 
 *(5-second pause)*
 
-She has lost her daughter, her sister, and her husband in two years, under a rule she could change with one word. The next spring, she has to decide again. What she thinks is this.
+She has lost her daughter, her sister, and her husband in two years, under a rule she could change with one word. And the next year, she has to decide again. What she thinks is this.
 
 > **Asta (thinking):** Nils, Pella, Birla… Elna is six and thin. Splitting now would leave the unluckiest to die.
 
@@ -232,7 +232,7 @@ That year, nobody starves. The year after, two do. Then it's year one hundred an
 
 > **Siv:** I've buried Jens, our Dorte, my little one. Sharing evenly kept most alive, I'll grant Asta that. But sharing grows nothing.
 
-That spring, Cora finally asks. Not to leave. For half.
+And now Cora finally asks. Not to leave. For half.
 
 > **Cora:** Let each family keep half its harvest again, and half go to the common store. No Ostrel child goes without while I have a voice.
 
@@ -242,7 +242,7 @@ And then, after six years, it rains.
 
 *(8-second pause)*
 
-## 16:49 Half
+## 16:53 Half
 
 In one harvest, the storehouse goes from almost nothing to more than a year of food. So now Asta has a choice she hasn't had in years. She can keep it all shared. Or she can keep her word.
 

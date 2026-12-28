@@ -13,7 +13,7 @@ N: This is Ostrel, our socialist country. The harvest goes into common storehous
 N: This is Calder, our capitalist country. Every family keeps what its own fields grow, and passes it on. People work at full effort, and invent half as much again. That has a price too. Some barns are full. Some are empty.
 N: Everyone you'll see has a name, a family, a temper, and memories that change what they do. All of that runs in code. But the leaders, the explorers, and a few others are played by an AI, and each one knows only what that person has seen, or been told. We never used the words socialist or capitalist with any of them.
 N: Between the two countries lies a river valley. Black soil, deep water, and nobody farming it.
-N: We locked these rules before the first run. When we decided to force the merger, we wrote those rules down and locked them too.
+N: We tuned these rules on hundreds of practice runs, then locked them before the real ones. When we decided to force the merger, we wrote those rules down and locked them too.
 N: One more thing we built in. Some time around year one hundred and fifteen, a great drought hits both countries, for four to six years. We chose that. Nobody inside this world knows it's coming.
 N: And yes, there are rules for war. Armies, generals, sieges. Keep an eye on those.
 TEXT: One run of a toy model with rules we chose. Not proof about real economies.
@@ -109,7 +109,7 @@ N: No more family barns. In the middle of a drought, Calder has just lost the on
 CORA: Calder stays, and our harvest goes in. Count it openly, Asta, with Calder eyes beside yours. When the rains return, we talk again about what a family keeps.
 N: When the rains return. That year, the sharing holds. Not one person starves.
 HOLD: 3
-N: The next spring there's a month of food put by, and Asta asks for more.
+N: The next year begins with one month of food put by, and Asta asks for more.
 ASTA: We all eat less this year and save, my household the same as yours.
 N: It isn't enough.
 HOLD: 4
@@ -132,7 +132,7 @@ N: Then the harvest comes in, and it fails again. This is the bottom. Seven hund
 HOLD: 6
 N: Seventeen more die. One of them is Nils Kvern, Asta's husband.
 HOLD: 5
-N: She has lost her daughter, her sister, and her husband in two years, under a rule she could change with one word. The next spring, she has to decide again. What she thinks is this.
+N: She has lost her daughter, her sister, and her husband in two years, under a rule she could change with one word. And the next year, she has to decide again. What she thinks is this.
 ASTA (thought): Nils, Pella, Birla… Elna is six and thin. Splitting now would leave the unluckiest to die.
 N: Elna is her youngest. She keeps the rule.
 ASTA: Everything goes to the common stores, shared as before, Ostrel and Calder alike.
@@ -141,7 +141,7 @@ CORA: We buried nine, so we count the sacks together, door by door. Now, what gr
 HOLD: 4
 N: That year, nobody starves. The year after, two do. Then it's year one hundred and twenty, there's one month left in the stores, and ordinary people have started to say it at their own tables. This is Siv.
 SIV: I've buried Jens, our Dorte, my little one. Sharing evenly kept most alive, I'll grant Asta that. But sharing grows nothing.
-N: That spring, Cora finally asks. Not to leave. For half.
+N: And now Cora finally asks. Not to leave. For half.
 CORA: Let each family keep half its harvest again, and half go to the common store. No Ostrel child goes without while I have a voice.
 HOLD: 4
 N: And then, after six years, it rains.
