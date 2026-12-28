@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Two countries storyboard</title>
+<meta name="claude:search" content="Storyboard page for a pixel art film about two simulated countries, Ostrel and Calder. Shows 33 frames with times, narration and camera moves, plus the map, buildings, character sheets, three thumbnails and voice samples to play. Dark teal page with rust and wheat accents; also a shot list or animatic board.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Pixelify+Sans:wght@500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0e3336;--deep:#092427;--ink:#f3ecd8;--soft:#a9c9c2;--teal:#6fd0bf;--rust:#f0935a;--rustbg:#5a2418;--wheat:#ffd860}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Atkinson Hyperlegible",Verdana,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Pixelify Sans","Courier New",monospace;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(28px,4vw,38px);margin-bottom:12px}.sec{color:var(--wheat)}#board .grid{margin-top:24px}
+p{margin:0;max-width:68ch}img{display:block;width:100%;height:auto}
+.hero img{height:min(56vw,62vh);object-fit:cover;object-position:50% 40%;image-rendering:pixelated}
+.band{padding:clamp(28px,4vw,56px) max(16px,calc((100vw - 1240px)/2),4vw)}
+.deep{background:var(--deep)}.rust{background:var(--rustbg)}
+.top{display:grid;grid-template-columns:1.3fr 1fr;gap:28px 48px;align-items:start}
+.top p+p{margin-top:12px}
+ul{margin:0;padding:0;list-style:none}li{padding:10px 0;border-top:1px solid #ffffff2e}li b{color:var(--wheat)}
+nav{display:flex;gap:8px;overflow-x:auto;margin-top:20px}nav a{flex:none;color:var(--ink);background:#ffffff17;padding:11px 16px;text-decoration:none}nav a:hover{background:#ffffff2e}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 20px}
+figure{margin:0}figcaption{padding-top:10px}
+button{font:inherit;color:inherit;border:0;padding:0;background:none;cursor:zoom-in;display:block;width:100%}
+:focus-visible{outline:3px solid var(--wheat);outline-offset:3px}
+.t{color:var(--soft)}.t b{color:var(--ink);font-size:20px;margin-right:6px}
+mark{background:var(--rust);color:#26100a;padding:1px 8px;margin-left:4px;font-weight:700}
+.cam{color:var(--soft);margin-top:6px;font-size:15px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.two>div>p{margin-top:12px}
+.sw{display:flex;margin-top:12px;height:44px}.sw i{flex:1}
+.line{display:flex;flex-wrap:wrap;gap:6px 0;margin-top:4px}.line span:not(:last-child)::after{content:"→";color:var(--rust);margin:0 8px}
+.voice{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}audio{width:100%;margin-top:8px;height:44px}
+dialog{border:0;padding:0;background:#000;color:var(--ink);width:min(96vw,1440px);max-width:none}dialog::backdrop{background:#000c}
+dialog img{image-rendering:pixelated}dialog div{display:flex;gap:8px;padding:10px;align-items:center;background:var(--deep)}dialog p{flex:1}dialog button{width:auto;min-width:44px;height:44px;padding:0 16px;background:#ffffff1f;cursor:pointer}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.top{grid-template-columns:1fr}}
+@media(max-width:560px){.grid,.two,.voice{grid-template-columns:1fr}}
+</style></head><body>
+<div class="hero"><img src="img/map.png" width="1920" height="1080" alt="Map of the valley: Ostrel's teal roofs around one storehouse on the left, the river in the middle, Calder's rust roofs, barns and fences on the right"></div>
+<section class="band top"><div><h1>Two countries: look and storyboard</h1><p style="margin-top:14px">Every picture here is drawn by the same code that will animate the film, at the final 480 by 270 size. Times come from a rough read of the whole script: 21 minutes 13 seconds with the pauses.</p>
+<nav><a href="#voice">Voice</a><a href="#board">Storyboard</a><a href="#places">Places</a><a href="#people">People</a><a href="#thumbs">Thumbnails</a></nav></div>
+<ul><li><b>No battles.</b> Nobody went to war in this run, so the raid (frame 15) and the drought decision (frame 26) take those places.</li><li><b>Pictures I added.</b> The log has events, not scenery. Weather, time of day, faces, clothes and rooms are mine; who did what isn't.</li></ul></section>
+<section class="band deep" id="voice"><h2>Voice samples</h2><p style="margin-bottom:16px">I can't hear these, so please trust your ears over my labels. All three narrators read the same 20 seconds.</p><div class="voice">
+<div><p><b>Narrator A.</b> American man. The times on this page use this voice.</p><audio controls preload="none" src="audio/am_michael.mp3"></audio></div>
+<div><p><b>Narrator B.</b> British man.</p><audio controls preload="none" src="audio/bm_george.mp3"></audio></div>
+<div><p><b>Narrator C.</b> A second American man.</p><audio controls preload="none" src="audio/am_puck.mp3"></audio></div>
+<div><p><b>Asta and Cora, year 117.</b> Characters get their own voices.</p><audio controls preload="none" src="audio/scene-117.mp3"></audio></div></div></section>
+<section class="band" id="board"><h2>Storyboard</h2><p>33 frames in order. Each has its time, the narration it sits under, and the camera move. Select a frame to enlarge it.</p><!--BOARD--></section>
+<section class="band deep" id="places"><h2>Places and colours</h2><div class="two">
+<div><img src="img/buildO.png" width="1440" height="810" loading="lazy" alt="Ostrel buildings: home, round storehouse, well, cart and grain bin"><div class="sw"><i style="background:#1c5a64"></i><i style="background:#2f8a8a"></i><i style="background:#58b8a8"></i><i style="background:#2c6690"></i><i style="background:#6b4a38"></i><i style="background:#ece0c8"></i></div><p><b>Ostrel is one thing repeated.</b> Same teal roof, same timber home, and one round storehouse taller than everything else.</p></div>
+<div><img src="img/buildC.png" width="1440" height="810" loading="lazy" alt="Calder buildings: two different homes, a private barn, shed, fence and wall"><div class="sw"><i style="background:#84301c"></i><i style="background:#c45a2c"></i><i style="background:#dca038"></i><i style="background:#8a2c44"></i><i style="background:#6c7080"></i><i style="background:#e8dcc4"></i></div><p><b>Calder never repeats.</b> Rust roofs, but every home is a different size, and each has its own barn, chimney and fence.</p></div></div></section>
+<section class="band rust" id="people"><h2>People</h2><div class="two">
+<div><img src="img/castO.png" width="1440" height="810" loading="lazy" alt="Ostrel characters: Greta, Minna, Hale, Aud, Asta, Pella and Elna"><p><b>Leader family</b></p><p class="line"><span>Greta</span><span>Cilla</span><span>Katla</span><span>Edda</span><span>Asta</span><span>Pella and Elna</span></p><p><b>Explorer family</b></p><p class="line"><span>Minna</span><span>Sten</span><span>Odd</span><span>Aud</span></p></div>
+<div><img src="img/castC.png" width="1440" height="810" loading="lazy" alt="Calder characters: Conrad, Cyrus, Marcus, Delia, Cora and Effie"><p><b>Leader family</b></p><p class="line"><span>Prue</span><span>Winnie</span><span>Clara</span><span>Cora</span></p><p><b>Explorer family</b></p><p class="line"><span>Cyrus</span><span>Vera</span><span>Lena</span><span>Delia</span></p></div></div>
+<p style="margin-top:20px">Hale, Conrad and Effie aren't in those lines. Marcus is Cora's father.</p></section>
+<section class="band" id="thumbs"><h2>Thumbnails</h2><div class="grid">
+<figure><img src="img/t1.png" width="1920" height="1080" loading="lazy" alt="Thumbnail: I deleted the border, over the two villages"><figcaption><p><b>A, my pick.</b> Says what I did, and shows both sides.</p></figcaption></figure>
+<figure><img src="img/t2.png" width="1920" height="1080" loading="lazy" alt="Thumbnail: 4 days of food, Asta and Cora either side of one sack"><figcaption><p><b>B.</b> The lowest point, with the two leads.</p></figcaption></figure>
+<figure><img src="img/t3.png" width="1920" height="1080" loading="lazy" alt="Thumbnail: Share it or keep it, a woman and child outside a lit barn"><figcaption><p><b>C.</b> The question the film ends on.</p></figcaption></figure></div></section>
+<dialog id="big"><img alt=""><div><p></p><button id="prev">Back</button><button id="next">Next</button><button id="shut">Close</button></div></dialog>
+<script>{const d=document.getElementById('big'),f=[...document.querySelectorAll('figure button')];let n=0;
+const show=i=>{n=(i+f.length)%f.length;const s=f[n].firstChild,m=d.querySelector('img');m.src=s.src;m.alt=s.alt;d.querySelector('p').textContent='Frame '+(n+1)};
+f.forEach((b,i)=>b.onclick=()=>{show(i);d.showModal()});prev.onclick=()=>show(n-1);next.onclick=()=>show(n+1);shut.onclick=()=>d.close();
+d.onkeydown=e=>{if(e.key=='ArrowLeft')show(n-1);if(e.key=='ArrowRight')show(n+1)};d.onclick=e=>{if(e.target==d)d.close()}}</script>
+</body></html>

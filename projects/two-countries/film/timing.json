@@ -1,0 +1,930 @@
+[
+{
+"section": "CONCEPT",
+"t": 0
+},
+{
+"i": 0,
+"who": "N",
+"thought": false,
+"t": 0,
+"d": 10.99,
+"text": "Two countries, same land, same weather odds. One shares its food. One lets you keep what you earn. For a hundred years, neither knows the other exists."
+},
+{
+"section": "THE RULES",
+"t": 12.54
+},
+{
+"i": 1,
+"who": "N",
+"thought": false,
+"t": 12.54,
+"d": 11.05,
+"text": "Then they meet. And ten years after that, I force them to become one country, with no warning, right before the worst drought either of them has ever seen."
+},
+{
+"i": 2,
+"who": "N",
+"thought": false,
+"t": 23.94,
+"d": 15.98,
+"text": "Quick bit on how this works. Both countries start with a hundred and fifty people. The land's just as good on both sides. The odds of a bad year are the same, four in a hundred. And if you don't get enough to eat, you can die."
+},
+{
+"i": 3,
+"who": "N",
+"thought": false,
+"t": 40.27,
+"d": 19.14,
+"text": "This is Ostrel. It's our socialist country. Everybody's harvest goes into one big storehouse, and it gets shared out almost evenly. The catch is, I'm assuming that when everything's shared, people work about ten percent less, and new ideas come slower."
+},
+{
+"i": 4,
+"who": "N",
+"thought": false,
+"t": 59.75,
+"d": 20.2,
+"text": "And this is Calder, our capitalist country. Here, your family keeps whatever your fields grow, and you pass it on to your kids. People work flat out, and they come up with new ideas about one and a half times as often. The catch here is that some barns are full, and some are empty."
+},
+{
+"i": 5,
+"who": "N",
+"thought": false,
+"t": 80.3,
+"d": 22.04,
+"text": "Everyone you're going to see has a name, a family, a temper, and memories that change what they do. That's mostly just code. But the leaders, the explorers and a few others are played by an AI, and they only know what that person would know. I never used the words socialist or capitalist with any of them."
+},
+{
+"i": 6,
+"who": "N",
+"thought": false,
+"t": 102.69,
+"d": 10.2,
+"text": "In between the two countries there's a river valley. Good soil, plenty of water, and nobody's farming it. You can probably see where that's going."
+},
+{
+"i": 7,
+"who": "N",
+"thought": false,
+"t": 113.24,
+"d": 8.62,
+"text": "I did hundreds of practice runs to tune all this, then locked the rules before the real ones. Same with the merger."
+},
+{
+"i": 8,
+"who": "N",
+"thought": false,
+"t": 122.21,
+"d": 12.01,
+"text": "Oh, and the drought. I put that in on purpose. Somewhere around year 115, the rain stops for four to six years, and nobody in there knows it's coming."
+},
+{
+"i": 9,
+"who": "N",
+"thought": false,
+"t": 134.57,
+"d": 7.72,
+"text": "There are rules for war as well. Armies, generals, sieges, all of it. Keep that in the back of your mind."
+},
+{
+"section": "ALONE",
+"t": 149.84
+},
+{
+"i": 10,
+"who": "N",
+"thought": false,
+"t": 149.84,
+"d": 6.1,
+"text": "So, I'll tell you now, people starve in both of these countries. It just doesn't look the same."
+},
+{
+"i": 11,
+"who": "N",
+"thought": false,
+"t": 156.29,
+"d": 18.45,
+"text": "Ostrel's first leader is a woman called Greta Aasen, and her explorer is Minna Torvund. Over in Calder, the leader is Conrad Langley, and his explorer is Cyrus Hobbs. You don't have to memorise that, but we are going to meet some of their descendants."
+},
+{
+"i": 12,
+"who": "N",
+"thought": false,
+"t": 175.1,
+"d": 20.16,
+"text": "Early on, sharing looks like the obvious winner. In the first twenty-seven years, Ostrel loses one person to hunger. One. Calder loses thirty-five. And it's never one big disaster, it's a few people at a time. Even Conrad, who runs the place, loses his son Victor."
+},
+{
+"i": 13,
+"who": "N",
+"thought": false,
+"t": 195.61,
+"d": 5.85,
+"text": "Then we get to year 28. Ostrel's harvest fails, and the storehouse is empty."
+},
+{
+"i": 14,
+"who": "N",
+"thought": false,
+"t": 203.8,
+"d": 23.08,
+"text": "And this is the thing about sharing. When it runs out, it runs out for everybody. A third of the country goes hungry at the same time, and there's no rich neighbour to go and ask, because there aren't any rich neighbours. Ten people die. One of them is a boy called Ivar Brekke. He's twelve. His mum, Elna, dies that same year."
+},
+{
+"i": 15,
+"who": "N",
+"thought": false,
+"t": 230.23,
+"d": 5.27,
+"text": "After that, though, nobody in Ostrel starves for the next twenty-nine years."
+},
+{
+"i": 16,
+"who": "N",
+"thought": false,
+"t": 235.85,
+"d": 7.34,
+"text": "Calder never has a year that bad. What happens there is quieter, and it tends to hit the same families."
+},
+{
+"i": 17,
+"who": "N",
+"thought": false,
+"t": 243.54,
+"d": 11.56,
+"text": "Take the Fairburns. Prue Fairburn starves in year 12, and she leaves four kids. Nine years later, one of those kids starves too. That's Harriet. She's eleven."
+},
+{
+"i": 18,
+"who": "N",
+"thought": false,
+"t": 255.45,
+"d": 18.82,
+"text": "Or take the explorers. In year 44, Calder's explorer dies of hunger. That's Cyrus Hobbs's son, and he'd only had the job a year. So his sister Vera takes over. Six years later there's another bad harvest, and Vera starves as well."
+},
+{
+"i": 19,
+"who": "N",
+"thought": false,
+"t": 274.62,
+"d": 16.11,
+"text": "That same year, so does Winnie, another one of Prue's daughters. And here's what gets me. There was food. The best-off house in Calder had more than two and a half times what it needed. It just wasn't Vera's house, and it wasn't Winnie's."
+},
+{
+"i": 20,
+"who": "N",
+"thought": false,
+"t": 294.08,
+"d": 10.45,
+"text": "Now, Vera had a daughter called Lena, and Winnie had a daughter called Clara. Try to remember those two, because their kids end up in the middle of all this."
+},
+{
+"i": 21,
+"who": "N",
+"thought": false,
+"t": 304.88,
+"d": 17.6,
+"text": "But Calder's not just the sad one. Look at what they build. By year 99 they've come up with ten big inventions, and Ostrel has six. Calder gets the seed drill forty-one years earlier. And in an average year, people there actually eat better."
+},
+{
+"i": 22,
+"who": "N",
+"thought": false,
+"t": 322.83,
+"d": 8.79,
+"text": "What Ostrel does is grow. They're up to 421 people by now, and Calder's at 296."
+},
+{
+"i": 23,
+"who": "N",
+"thought": false,
+"t": 331.97,
+"d": 12.86,
+"text": "So, ninety-nine years in. Sixteen people have starved in Ostrel, and that all happened in three years. In Calder it's seventy-nine, spread across thirty-nine different years."
+},
+{
+"i": 24,
+"who": "N",
+"thought": false,
+"t": 345.18,
+"d": 13.7,
+"text": "And when somebody in Ostrel finally does figure out that seed drill, she's twenty-three, and her name is Asta Isdal. She's Greta's great-great-granddaughter. You'll be seeing a lot of her."
+},
+{
+"section": "DISCOVERY",
+"t": 364.43
+},
+{
+"i": 25,
+"who": "N",
+"thought": false,
+"t": 364.43,
+"d": 6.17,
+"text": "Okay. Year 100. Two people walk into the same valley from opposite sides."
+},
+{
+"i": 26,
+"who": "N",
+"thought": false,
+"t": 373.95,
+"d": 20.95,
+"text": "The one from Ostrel is Aud Ekholt. She's Minna's great-granddaughter. She's curious about everything, and she's got a bit of a temper. The one from Calder is Delia Merrick, and that's Lena's daughter. Delia's calm, she's loyal, and she's honestly not that curious, which is a funny thing in an explorer."
+},
+{
+"i": 27,
+"who": "N",
+"thought": false,
+"t": 395.24,
+"d": 10.39,
+"text": "Neither of them has ever met a stranger before. They share a fire, they manage to talk, and then they both go home and tell people. Here's Aud."
+},
+{
+"i": 28,
+"who": "AUD",
+"thought": false,
+"t": 405.98,
+"d": 6.78,
+"text": "Between us lies black soil and deep water, and nobody farms it. Nobody! I say we put a plough in it before they think to."
+},
+{
+"i": 29,
+"who": "N",
+"thought": false,
+"t": 413.12,
+"d": 1.51,
+"text": "And here's Delia."
+},
+{
+"i": 30,
+"who": "DELIA",
+"thought": false,
+"t": 414.98,
+"d": 5.97,
+"text": "They're well fed, good harvest, big storehouses they all share. I saw a few spears, nine or so."
+},
+{
+"i": 31,
+"who": "N",
+"thought": false,
+"t": 421.31,
+"d": 13.16,
+"text": "Okay, so well fed, nine or so spears. Then Delia tells someone, and they tell someone else, and by the time it's about to reach the guy in charge of Calder, it sounds like this."
+},
+{
+"i": 32,
+"who": "GILES",
+"thought": false,
+"t": 434.82,
+"d": 6.53,
+"text": "Some three hundred and fifty souls, fat and content, sharing great storehouses, with hardly a spear among them."
+},
+{
+"i": 33,
+"who": "N",
+"thought": false,
+"t": 441.7,
+"d": 13.4,
+"text": "See what happened there? And that's the version Calder's leader gets. His name's Marcus Harker. He sends some families to start ploughing, and he asks Ostrel for sixty percent of the valley."
+},
+{
+"i": 34,
+"who": "N",
+"thought": false,
+"t": 455.44,
+"d": 7.53,
+"text": "Ostrel's leader is a man called Hale Granlund. He sends families too, and he says no to the sixty."
+},
+{
+"i": 35,
+"who": "HALE",
+"thought": false,
+"t": 463.32,
+"d": 4.84,
+"text": "I have answered: half each, as neighbours. We go with ploughs, not spears."
+},
+{
+"i": 36,
+"who": "N",
+"thought": false,
+"t": 468.52,
+"d": 3.65,
+"text": "And Marcus takes the deal. He's not happy about it."
+},
+{
+"i": 37,
+"who": "MARCUS",
+"thought": true,
+"t": 472.52,
+"d": 8.13,
+"text": "I wanted sixty, and it galls me. But fifty is far more than we plough now, I've seven guards, and nobody wants blood."
+},
+{
+"i": 38,
+"who": "N",
+"thought": false,
+"t": 480.99,
+"d": 4.37,
+"text": "So that's the first day this could've turned into a war, and it didn't."
+},
+{
+"section": "NEIGHBOURS",
+"t": 489.92
+},
+{
+"i": 39,
+"who": "N",
+"thought": false,
+"t": 489.92,
+"d": 4.59,
+"text": "It's another six years before anybody gets killed over that valley."
+},
+{
+"i": 40,
+"who": "N",
+"thought": false,
+"t": 494.85,
+"d": 22.49,
+"text": "For a while it's actually kind of nice. They trade. People start moving across, in both directions. There's a dad from Ostrel called Bo Vesterby who goes to live in Calder. And there's Ida Harker, who goes the other way. Ida is Marcus's daughter, so now Calder's leader has a kid living in the other country."
+},
+{
+"i": 41,
+"who": "N",
+"thought": false,
+"t": 517.69,
+"d": 17.98,
+"text": "Then Hale dies, and Ostrel picks a new leader, and it's Asta. The seed drill one. She's twenty-eight, and there's about a month of food left in the storehouse. So she sends more families out to the valley, and she's really clear about how far they can go."
+},
+{
+"i": 42,
+"who": "ASTA",
+"thought": false,
+"t": 536.02,
+"d": 2.35,
+"text": "Up to our half and not a furrow past."
+},
+{
+"i": 43,
+"who": "N",
+"thought": false,
+"t": 538.72,
+"d": 8.17,
+"text": "And they go past it. So that's the deal broken. Two years later Ostrel's harvest fails, and eight people starve."
+},
+{
+"i": 44,
+"who": "N",
+"thought": false,
+"t": 549.24,
+"d": 17.75,
+"text": "The year after that, eight people from Ostrel go and try to take food from Calder's stores. Nobody told them to. One of them is a woman called Tove Nesheim. And one of them is Aud. The same Aud who found this place, and sat by a fire with Delia."
+},
+{
+"i": 45,
+"who": "N",
+"thought": false,
+"t": 570.34,
+"d": 17.51,
+"text": "It doesn't work. They get driven back with nothing, and two men on the Calder side are dead. One's called Edwin Jessop. The other one's Bo Vesterby, the dad who moved over from Ostrel. He got killed by people from the country he was born in."
+},
+{
+"i": 46,
+"who": "N",
+"thought": false,
+"t": 592.2,
+"d": 4.29,
+"text": "If I had to bet on when a war starts, I'd say right here."
+},
+{
+"i": 47,
+"who": "MARCUS",
+"thought": true,
+"t": 596.84,
+"d": 5.03,
+"text": "Two dead, and I want blood. But Ida is over there, and hunger drives them."
+},
+{
+"i": 48,
+"who": "N",
+"thought": false,
+"t": 602.23,
+"d": 8.15,
+"text": "His daughter's over there. So he doesn't do it. Instead he trains more guards, and he offers them a new line on the map."
+},
+{
+"i": 49,
+"who": "MARCUS",
+"thought": false,
+"t": 610.73,
+"d": 7.32,
+"text": "We bury our own, and no one robs us again. I will have more guards. I will also offer Ostrel one line."
+},
+{
+"i": 50,
+"who": "N",
+"thought": false,
+"t": 618.39,
+"d": 2.3,
+"text": "And this is what Asta's thinking."
+},
+{
+"i": 51,
+"who": "ASTA",
+"thought": true,
+"t": 621.05,
+"d": 4.12,
+"text": "A war would starve my children too. Take the peace, then ask for bread."
+},
+{
+"i": 52,
+"who": "N",
+"thought": false,
+"t": 625.51,
+"d": 6.38,
+"text": "So she says yes. Then she asks if they can start trading again, and he says yes to that."
+},
+{
+"i": 53,
+"who": "N",
+"thought": false,
+"t": 632.24,
+"d": 17.43,
+"text": "Three years later Marcus steps down, and Calder picks his other daughter, Cora Fairburn. Her mum is Clara. Remember Clara? So Cora's an ex-soldier, she's brave, she's ambitious, and both her grandmother and her great-grandmother starved to death."
+},
+{
+"i": 54,
+"who": "N",
+"thought": false,
+"t": 650.02,
+"d": 4.69,
+"text": "That same year she starts building a wall. She never gets to finish it."
+},
+{
+"section": "ONE COUNTRY",
+"t": 659.27
+},
+{
+"i": 55,
+"who": "N",
+"thought": false,
+"t": 659.27,
+"d": 10.86,
+"text": "Because in year 110, a decree shows up out of nowhere, and it says you're all one country now. Nobody voted for it. Nobody won a war."
+},
+{
+"i": 56,
+"who": "N",
+"thought": false,
+"t": 674.47,
+"d": 20.14,
+"text": "So, yeah, that was me. I'd already run two of these worlds all the way to the end, and neither of them went to war. So I went back to the first one, to year 110, and I took the border away. And I picked that year on purpose, because I wanted them to have to go through the drought together."
+},
+{
+"i": 57,
+"who": "N",
+"thought": false,
+"t": 694.96,
+"d": 4.25,
+"text": "People have opinions. This is Aud, at home in Ostrel."
+},
+{
+"i": 58,
+"who": "AUD",
+"thought": false,
+"t": 699.56,
+"d": 2.43,
+"text": "One country, Per, and nobody asked us."
+},
+{
+"i": 59,
+"who": "N",
+"thought": false,
+"t": 702.34,
+"d": 3.95,
+"text": "Which, fair enough. And this is Delia, over in Calder."
+},
+{
+"i": 60,
+"who": "DELIA",
+"thought": false,
+"t": 706.64,
+"d": 4.63,
+"text": "I haven't forgotten the stolen food, or the hurt. Still, we can't undo it."
+},
+{
+"i": 61,
+"who": "N",
+"thought": false,
+"t": 711.62,
+"d": 14.95,
+"text": "They have to pick one leader for everybody, and Asta wins. She gets 152 votes out of 548, so it's not exactly a landslide. And more than a third of Calder wants out already."
+},
+{
+"i": 62,
+"who": "N",
+"thought": false,
+"t": 726.92,
+"d": 11.78,
+"text": "And the first thing she's got to sort out is, whose food is it? She could just make everybody share. Ostrel's bigger, and that's how she grew up. But she goes for the middle."
+},
+{
+"i": 63,
+"who": "ASTA",
+"thought": false,
+"t": 739.05,
+"d": 8.41,
+"text": "Half of each harvest goes to the common barns, shared evenly. Half stays with your family. And Cora Fairburn will have an equal say beside me."
+},
+{
+"i": 64,
+"who": "N",
+"thought": false,
+"t": 747.8,
+"d": 13.63,
+"text": "So they open up the barns in Calder, and they carry the grain out. Delia's barn is one of them. And now Cora has to answer for her people. She's allowed to say no. She can just leave."
+},
+{
+"i": 65,
+"who": "CORA",
+"thought": false,
+"t": 761.78,
+"d": 7.96,
+"text": "Half to the common barns, half to our own hearths, and our voice weighed even with theirs. Calder stays. I'll hold you to it, Asta."
+},
+{
+"i": 66,
+"who": "N",
+"thought": false,
+"t": 770.09,
+"d": 8.94,
+"text": "And you know what, it works. For four years nobody starves, and the number of people in Calder who want out drops by more than half."
+},
+{
+"i": 67,
+"who": "N",
+"thought": false,
+"t": 779.38,
+"d": 1.6,
+"text": "Then the rain stops."
+},
+{
+"section": "THE DROUGHT",
+"t": 786.53
+},
+{
+"i": 68,
+"who": "N",
+"thought": false,
+"t": 786.53,
+"d": 12.07,
+"text": "This is the drought I told you about. It's going to last six years, which is as long as my rules let it. They don't know that. As far as they know, it could rain tomorrow."
+},
+{
+"i": 69,
+"who": "N",
+"thought": false,
+"t": 798.96,
+"d": 13.44,
+"text": "The fields at home are growing less than half of what they should. Nine people die in the first year. And Asta's been hungry before, so she doesn't wait around. She drops the half-and-half deal."
+},
+{
+"i": 70,
+"who": "ASTA",
+"thought": false,
+"t": 812.75,
+"d": 7.1,
+"text": "Nine of ours are buried. Until the rains return, every harvest goes to the common stores, Ostrel's and Calder's alike."
+},
+{
+"i": 71,
+"who": "N",
+"thought": false,
+"t": 820.2,
+"d": 16.64,
+"text": "Now think about that if you're from Calder. Keeping what you grow was the whole idea of your country, and now it's gone, in the middle of a drought. The number of people who want out more than doubles. It's nearly one in three. So it's down to Cora."
+},
+{
+"i": 72,
+"who": "CORA",
+"thought": false,
+"t": 837.19,
+"d": 10.09,
+"text": "Calder stays, and our harvest goes in. Count it openly, Asta, with Calder eyes beside yours. When the rains return, we talk again about what a family keeps."
+},
+{
+"i": 73,
+"who": "N",
+"thought": false,
+"t": 847.63,
+"d": 3.11,
+"text": "And that year, it's enough. Nobody starves."
+},
+{
+"i": 74,
+"who": "N",
+"thought": false,
+"t": 854.09,
+"d": 5.74,
+"text": "The next year starts with one month of food in the stores. So Asta asks for more."
+},
+{
+"i": 75,
+"who": "ASTA",
+"thought": false,
+"t": 860.18,
+"d": 3.9,
+"text": "We all eat less this year and save, my household the same as yours."
+},
+{
+"i": 76,
+"who": "N",
+"thought": false,
+"t": 864.44,
+"d": 2.26,
+"text": "And this time it isn't enough."
+},
+{
+"i": 77,
+"who": "N",
+"thought": false,
+"t": 871.05,
+"d": 4.99,
+"text": "Thirty-three people die. Seventeen from Ostrel, sixteen from Calder."
+},
+{
+"i": 78,
+"who": "N",
+"thought": false,
+"t": 876.39,
+"d": 13.65,
+"text": "Tove Nesheim is one of them. She's the one who went on that raid with Aud. Her son Per dies too, and he's nine. A woman called Siv Sandvik loses her husband, Jens, and their little boy."
+},
+{
+"i": 79,
+"who": "N",
+"thought": false,
+"t": 890.39,
+"d": 8.15,
+"text": "And Asta said her own family would eat the same as everybody else. Her daughter Pella dies that year. She's fifteen."
+},
+{
+"i": 80,
+"who": "N",
+"thought": false,
+"t": 904.89,
+"d": 7.68,
+"text": "That same year, three couples get married, and every one of them is somebody from Ostrel and somebody from Calder."
+},
+{
+"i": 81,
+"who": "N",
+"thought": false,
+"t": 915.92,
+"d": 22.04,
+"text": "So then it's year 117, and Asta and Cora have to do this again. Sharing everything was Asta's idea, and she's just lost her daughter. Cora's lost sixteen of her people. And every single year of this, Cora gets asked what Calder's going to do, and one of the answers she can give is, we're leaving."
+},
+{
+"i": 82,
+"who": "ASTA",
+"thought": false,
+"t": 938.31,
+"d": 6.04,
+"text": "I buried my Pella and my sister. The stores are empty. We share still, all of us, and eat sparingly."
+},
+{
+"i": 83,
+"who": "CORA",
+"thought": false,
+"t": 949.7,
+"d": 0.85,
+"text": "We stay."
+},
+{
+"i": 84,
+"who": "CORA",
+"thought": false,
+"t": 953.9,
+"d": 7.57,
+"text": "But Calder buried sixteen, so no one asks our weakest to eat less than they can bear. Count every sack before us, Asta."
+},
+{
+"i": 85,
+"who": "N",
+"thought": false,
+"t": 961.82,
+"d": 2.77,
+"text": "And this is what she doesn't say out loud."
+},
+{
+"i": 86,
+"who": "CORA",
+"thought": true,
+"t": 964.95,
+"d": 8.02,
+"text": "The stores are bare and Calder went hungrier than Ostrel. Alone we'd starve faster… I want my own hearth back, but not this year."
+},
+{
+"i": 87,
+"who": "N",
+"thought": false,
+"t": 976.32,
+"d": 10.45,
+"text": "And then the harvest fails again. This is as bad as it gets. There are 731 people left, and they've got about four days of food."
+},
+{
+"i": 88,
+"who": "N",
+"thought": false,
+"t": 993.12,
+"d": 4.74,
+"text": "Seventeen more people die. One of them is Nils, Asta's husband."
+},
+{
+"i": 89,
+"who": "N",
+"thought": false,
+"t": 1003.21,
+"d": 13.7,
+"text": "So in two years she's lost her daughter, her sister and her husband. And it's her rule. She could change it whenever she wants. Then the next year she has to decide again, and this is what's in her head."
+},
+{
+"i": 90,
+"who": "ASTA",
+"thought": true,
+"t": 1017.25,
+"d": 5.48,
+"text": "Nils, Pella, Birla… Elna is six and thin. Splitting now would leave the unluckiest to die."
+},
+{
+"i": 91,
+"who": "N",
+"thought": false,
+"t": 1023.09,
+"d": 3.39,
+"text": "Elna's her youngest. And Asta keeps the rule."
+},
+{
+"i": 92,
+"who": "ASTA",
+"thought": false,
+"t": 1026.83,
+"d": 4.69,
+"text": "Everything goes to the common stores, shared as before, Ostrel and Calder alike."
+},
+{
+"i": 93,
+"who": "N",
+"thought": false,
+"t": 1031.87,
+"d": 8.11,
+"text": "Cora's lost both her parents in those same two years. They were old, it wasn't hunger. She doesn't walk away either."
+},
+{
+"i": 94,
+"who": "CORA",
+"thought": false,
+"t": 1040.33,
+"d": 5.57,
+"text": "We buried nine, so we count the sacks together, door by door. Now, what grows without rain?"
+},
+{
+"i": 95,
+"who": "N",
+"thought": false,
+"t": 1050.25,
+"d": 13.21,
+"text": "Nobody starves that year. Two people do the year after. And then it's year 120, and there's one month of food left. This is Siv, who lost her husband and her little boy."
+},
+{
+"i": 96,
+"who": "SIV",
+"thought": false,
+"t": 1063.8,
+"d": 8.79,
+"text": "I've buried Jens, our Dorte, my little one. Sharing evenly kept most alive, I'll grant Asta that. But sharing grows nothing."
+},
+{
+"i": 97,
+"who": "N",
+"thought": false,
+"t": 1072.94,
+"d": 6.85,
+"text": "And that's when Cora finally asks for something. It isn't to leave. She wants to go back to half."
+},
+{
+"i": 98,
+"who": "CORA",
+"thought": false,
+"t": 1080.14,
+"d": 7.83,
+"text": "Let each family keep half its harvest again, and half go to the common store. No Ostrel child goes without while I have a voice."
+},
+{
+"i": 99,
+"who": "N",
+"thought": false,
+"t": 1092.32,
+"d": 2.67,
+"text": "And then, after six years, it rains."
+},
+{
+"section": "HALF",
+"t": 1104.54
+},
+{
+"i": 100,
+"who": "N",
+"thought": false,
+"t": 1104.54,
+"d": 14.23,
+"text": "One harvest, and they go from almost nothing to more than a year of food. So now Asta doesn't have to give Cora anything. The stores are full, she's in charge, and she could just leave it all shared."
+},
+{
+"i": 101,
+"who": "ASTA",
+"thought": false,
+"t": 1119.12,
+"d": 4.86,
+"text": "Cora, yes. Half to the common stores, shared evenly, and half stays with each family."
+},
+{
+"i": 102,
+"who": "N",
+"thought": false,
+"t": 1127.33,
+"d": 20.71,
+"text": "And nobody ever changes that rule again. Cora lives to seventy-six. Asta lives to eighty. And little Elna, who was six and thin, she makes it to seventy-four. From the year the rain came back to the day I stopped the run, that's eighty-one years, and not one more person starved."
+},
+{
+"i": 103,
+"who": "N",
+"thought": false,
+"t": 1148.39,
+"d": 8.32,
+"text": "So was I right to force them together? We can sort of check, because I've still got the version where I left the border alone."
+},
+{
+"i": 104,
+"who": "N",
+"thought": false,
+"t": 1157.06,
+"d": 28.03,
+"text": "If they stay apart, a couple more people starve in Ostrel during the drought, but fewer starve in Calder. So the drought looks harder on Calder when they're joined, and you can't skip over that. But after the drought, if they stay apart, another forty-nine people starve in Calder, a few at a time, same as it always was. Together, that number's zero. And apart, five more people get killed in raids. Together, that's zero too."
+},
+{
+"i": 105,
+"who": "N",
+"thought": false,
+"t": 1185.45,
+"d": 20.82,
+"text": "But apart, there are also more people alive at the end. It's 2,055, against 1,874. And the weather didn't come out the same in both, so some of this is just luck. This is one run. I can tell you what happened in it. I can't tell you it'd happen every time."
+},
+{
+"i": 106,
+"who": "N",
+"thought": false,
+"t": 1206.62,
+"d": 8.21,
+"text": "Oh, and remember how I said there were rules for war? Two hundred years, and nobody in this world ever used them."
+},
+{
+"i": 107,
+"who": "N",
+"thought": false,
+"t": 1218.18,
+"d": 5.97,
+"text": "And by the end, more than half the people alive have family from both sides of that river."
+},
+{
+"i": 108,
+"who": "N",
+"thought": false,
+"t": 1227.5,
+"d": 17.49,
+"text": "One last thing, from right near the end. Calder's had a great harvest, Ostrel's had a bad one, so Calder's the one paying in. And the woman who speaks for Calder by then is called Effie Cartwell. She could complain about it. This is what she says."
+},
+{
+"i": 109,
+"who": "EFFIE",
+"thought": false,
+"t": 1245.35,
+"d": 6.08,
+"text": "When our own fields fail, Ragna, I'll expect the same open door, and I'll come knocking loud."
+},
+{
+"i": 110,
+"who": "N",
+"thought": false,
+"t": 1254.78,
+"d": 10.62,
+"text": "So let me ask you. It's year 115. Your barn's full, your neighbour's barn is empty, and you've got no idea when it's going to rain."
+},
+{
+"i": 111,
+"who": "N",
+"thought": false,
+"t": 1265.75,
+"d": 1.79,
+"text": "Would you open the door?"
+}
+]

@@ -1,0 +1,89 @@
+// One page for every shot of the film: ?shot=<id>. The shots are data (shots.js), the things are the kit (kit.js).
+import { createApp, setFrame, setStyle, withUrlEnv, bakeScene, layerStack, keyLight, mergeEnv, hexToLinear, rampFrom, skyGradient, Plate, starField, createSlantView, createYSort, valueNoise, bakeOcclusion, paintSurfaces, Z } from './engine/pixelcore.js';
+import { paintLobes } from './engine/lobes.js';
+import { mottled } from './engine/lobes/mottled.js';
+import { RAMP, BUILD, CAST, M, folk, person, place, tree, ground, crop } from './kit.js';
+import { SHOTS } from './shots.js';
+import { overlay } from './overlay.js';
+
+const W = 480, H = 270; setFrame(W, H); setStyle({ seed: 7 });
+const id = new URLSearchParams(globalThis.location?.search ?? '').get('shot') ?? Object.keys(SHOTS)[0];
+const S = typeof SHOTS[id] === 'function' ? SHOTS[id]() : SHOTS[id]; if (!S) throw new Error('no shot ' + id);
+const lin = hexToLinear, ramp = rampFrom;
+
+const MOOD = {
+  day: { sky: [0x3d7fb4, 0x6cb0cc, 0xa4d6d8, 0xe4f0d8], cloud: [0xf8f4e4, 0xffffff, 0xd8e4e4, 0xb0ccd4], hills: [0x7fae9c, 0x5f9474, 0x47794f], sun: 0xfff0d0, i: 1.5, amb: 0x7488a4, haze: 0xc8e0dc, az: 130, el: 48 },
+  dawn: { sky: [0x3f5288, 0x8c7aa4, 0xe8a894, 0xfcdca0], cloud: [0xffe4b8, 0xfcc89c, 0xc08c98, 0x8c749c], hills: [0x9c88a0, 0x6c7488, 0x465c60], sun: 0xffcf98, i: 1.45, amb: 0x5c6484, haze: 0xe8b8a0, az: 155, el: 26 },
+  dusk: { sky: [0x24244c, 0x5c3c6c, 0xb85c5c, 0xf4a45c], cloud: [0xfcb468, 0xe07c58, 0x8c4c68, 0x4c3860], hills: [0x7c506c, 0x4c3c5c, 0x30304c], sun: 0xffa868, i: 1.35, amb: 0x46466c, haze: 0xb86c64, az: 25, el: 24 },
+  night: { sky: [0x080c20, 0x101a38, 0x1c2c50, 0x30446c], cloud: [0x3c5078, 0x30446c, 0x1c2c50, 0x142040], hills: [0x1c2c4c, 0x142440, 0x0e1a30], sun: 0x90b0e8, i: .55, amb: 0x1c2844, haze: 0x24365c, az: 120, el: 45, stars: 1 },
+  drought: { sky: [0xa87c4c, 0xcca468, 0xe4c88c, 0xf8e4b4], cloud: [0xf8e8c0, 0xf0d8a0, 0xd8b47c, 0xc4a068], hills: [0xcca878, 0xac8458, 0x8a6444], sun: 0xffe4b0, i: 1.6, amb: 0x90785c, haze: 0xe4c490, az: 100, el: 60, noCloud: 1, disc: 1 },
+  bleak: { sky: [0x54484c, 0x7c6860, 0xa88c78, 0xc8ac90], cloud: [0xb8a08c, 0xa08878, 0x7c6860, 0x645458], hills: [0x94806f, 0x74625a, 0x544648], sun: 0xe8ccb0, i: 1.0, amb: 0x605860, haze: 0xb0988a, az: 140, el: 40 },
+  rain: { sky: [0x26323e, 0x3a4c58, 0x566c74, 0x7c9490], cloud: [0x7c9094, 0x5c7078, 0x3c4c58, 0x2a3844], hills: [0x54706f, 0x3e5854, 0x2c423c], sun: 0xb8d0d0, i: .85, amb: 0x54666f, haze: 0x6c8488, az: 120, el: 55, heavy: 1 },
+  room: { sky: [0x0c0a10, 0x0c0a10], hills: [], sun: 0x8098c8, i: .25, amb: 0x3a2e34, haze: 0x201820, az: 130, el: 50, inside: 1 },
+};
+const m = { ...MOOD[S.mood ?? 'day'], ...(S.light ?? {}) }, TOP = S.top ?? 104, V = createSlantView({ turn: S.turn ?? (S.mood === 'room' ? 0 : 24), slant: S.slant ?? .5, x: 0, y: 0, z: Z.WALL });
+const stack = layerStack({ planes: 3, near: 0, sky: true, haze: { color: m.haze, from: .06, to: .3, limit: false } });
+const LAYERS = stack.layers.map((l) => (l.finish ? { ...l, z: Z.WALL, finish: false } : l)), PLAY = LAYERS[LAYERS.length - 1].name;
+const at = (x, y) => V.plan(x, y), box = ([x0, y0, x1, y1]) => [[x0, y0], [x1, y0], [x1, y1], [x0, y1]];
+const scaled = (o, k) => (k === 1 ? o : JSON.parse(JSON.stringify(o), (key, v) => (typeof v === 'number' && !['edge', 'thick'].includes(key) ? v * k : v)));
+
+const river = S.river && { bank: S.river.bank, low: S.river.low, at: (x, y) => S.river.pts.reduce((r, p, i, q) => (i && y >= q[i - 1][0] ? q[i - 1][1] + (p[1] - q[i - 1][1]) * (((t) => t * t * (3 - 2 * t))(Math.min(1, (y - q[i - 1][0]) / (p[0] - q[i - 1][0])))) : r), S.river.pts[0][1]), w: (y) => S.river.w[0] + (S.river.w[1] - S.river.w[0]) * (y - TOP) / (H - TOP) };
+// a zone or crop is given in picture px: [x, y, long, deep] on the plan's own axes
+const zoneBox = (z) => { const [a, b] = at(z.at[0], z.at[1]); return [a, b, a + z.at[2], b + z.at[3]]; };
+const zones = (S.zones ?? []).map((z) => ({ ...z, poly: z.px ? z.px.map(([x, y]) => at(x, y)) : box(zoneBox(z)) }));
+
+const stages = [
+  { name: 'sky', paint(c) { const L = c.layers.sky; L.brush({ z: 1, occ: 0, emis: 0 }); const T = ramp(m.sky, 9), hor = Math.min(H, TOP + 26);
+    skyGradient(L, 0, 0, L.w, hor, T, { curve: 1.1, seam: 5 }); L.rect(0, hor, L.w, L.h - hor, T[8]);
+    if (m.stars) for (let i = 0; i < 120; i++) { const q = valueNoise(i * 5.3, 2, 8); L.rect((i * 211) % L.w, (i * 67 + (i % 7) * 13) % Math.max(20, hor - 40), 1, 1, q > .7 ? 0xf0f4ff : q > .45 ? 0xa8bce0 : 0x5c74a4); }
+    if (m.disc) { for (let y = -13; y <= 13; y++) for (let x = -13; x <= 13; x++) if (x * x + y * y < 170) L.rect((S.sunx ?? 360) + x, (S.suny ?? 34) + y, 1, 1, x * x + y * y < 110 ? 0xfffbe4 : 0xfcecc0); }
+    if (!m.inside && !m.noCloud) { const P = new Plate(L.w, L.h); paintLobes(P, { laid: mottled({ cell: m.heavy ? [150, 40] : [96, 20], cover: m.heavy ? .8 : S.cloud ?? .36, belly: 4, fade: .1 }), box: [0, 4, L.w, Math.max(20, TOP - 8)], colors: [1, 2, 3, 4], sun: [1, .6], seed: S.seed ?? 5 }); P.flush(L, m.cloud); } } },
+  { name: 'hills', paint(c) { if (m.inside) return; const s = (S.seed ?? 5) * 13;
+    [['bg3', 0, 34, .0055, 22], ['bg2', 1, 18, .009, 14], ['bg1', 2, 6, .014, 9]].forEach(([n, i, up, fq, am]) => { const L = c.layers[n], T = ramp([m.hills[i]], 5, { spread: .1 }), z = LAYERS.find((l) => l.name === n).z;
+      for (let x = 0; x < L.w; x++) { const e = valueNoise(x * fq, i * 9, s) * am * 1.6 + valueNoise(x * fq * 4, i, s + 2) * am * .5 - am * .6, y0 = Math.round(TOP - up * .7 - e * (S.hill ?? 1)), sl = valueNoise((x + 6) * fq, i * 9, s) - valueNoise(x * fq, i * 9, s);
+        const tr = i > 0 ? Math.round(3 * valueNoise(x * .3, i, s + 5) * (valueNoise(x * .03, i, s + 6) > .45 ? 1.6 : .2)) : 0;
+        for (let y = Math.max(0, y0 - tr); y < L.h; y++) { const d = y - y0, k = valueNoise(x * .05 + d * .05, d * .11, s + 7); L.brush({ z, occ: 0, emis: 0, nx: sl > 0 ? -.35 : .3, ny: -.45 }).rect(x, y, 1, 1, T[d < 0 ? 1 : (d < 2 ? 3 : k > .62 ? 3 : k < .3 ? 1 : 2)]); } } }); } },
+  { name: 'ground', paint(c) { const L = c.layers[PLAY];
+    if (m.inside) { // turn 0: one back wall across the picture, a floor of boards before it
+      const wy = S.wallY ?? 128, [, wb] = at(0, wy); ground(L, V, { top: 0, seed: 3, zones: [{ kind: 'floor', dir: 'b', poly: [[-900, -900], [900, -900], [900, 900], [-900, 900]] }] });
+      const wall = S.wall ?? 'plaster', put = (rows, x) => place(L, V, rows, [x, wb]); put([{ kind: 'box', at: [-10, -6, 500, 0], h: 150, material: wall }], 0);
+      put([{ kind: 'box', at: [-10, 0, 500, 2], h: [0, 5], material: 'beam' }, { kind: 'box', at: [-10, 0, 500, 3], h: [86, 92], material: 'beam' }], 0);
+      for (const x of S.posts ?? [8, 118, 236, 354, 464]) put([{ kind: 'box', at: [0, 0, 7, 3], h: [0, 150], material: 'beam' }], x);
+      for (const [x, lit] of S.windows ?? []) put([{ kind: 'box', at: [0, 0, 40, 2], h: [38, 76], material: 'beam' }, { kind: 'opening', face: 'b+', at: [3, 3, 18, 35], deep: 1, material: 'beam', back: lit ? 'glow' : 'nightpane' }, { kind: 'opening', face: 'b+', at: [22, 3, 37, 35], deep: 1, material: 'beam', back: lit ? 'glow' : 'nightpane' }], x);
+      return; }
+    ground(L, V, { top: TOP, seed: S.seed ?? 5, dry: S.dry ?? 0, zones, river }); } },
+  { name: 'things', paint(c) { const L = c.layers[PLAY];
+    for (const z of [...(S.zones ?? [])].filter((z) => z.crop).sort((p, q) => p.at[1] - q.at[1])) crop(L, V, zoneBox(z), { kind: z.crop, dry: z.dry, h: z.h ?? 9, step: z.step ?? 6 });
+    const T = [...(S.things ?? []).map((t) => ({ y: t[2], t })), ...(S.trees ?? []).map((t) => ({ y: t[1], tr: t }))].sort((p, q) => p.y - q.y);
+    for (const { t, tr } of T) { if (tr) tree(L, tr[0], tr[1], { dry: S.dry, ...(tr[2] ?? {}) }); else { const [n, x, y, o = {}, turn = 0] = t; place(L, V, scaled(BUILD[n]({ lit: S.lit, ...o }), o.k ?? S.k ?? 1), at(x, y), turn); } }
+    bakeOcclusion(L, { floor: V.floor.z }); } },
+];
+
+const people = (S.people ?? []).map((p) => { const def = p.who ? CAST[p.who] : folk(p.side ?? 'O', p.k ?? 0), R = person(p.kid ? { ...def, kid: true } : def, p.size ?? S.size ?? 34, p.hold); return { p, R }; });
+const base = { sky: { top: lin(m.sky[0]), bottom: lin(m.sky[m.sky.length - 1]) }, ambient: { near: lin(m.amb), far: lin(m.amb).map((v) => v * 1.5) }, sun: { color: lin(m.sun), intensity: m.i }, gi: { sky: lin(m.amb).map((v) => v * .5) }, bloom: { threshold: .95, halo: 0 }, lights: { dither: .02, floor: V.floor }, litClamp: 1, actorLight: m.inside ? .85 : .95 };
+const ENV = withUrlEnv(stack.apply(mergeEnv(base, keyLight({ azimuth: m.az, elevation: m.el, face: m.inside ? 1 : .72 }))));
+const order = createYSort((it) => it.row, V.floor.z, { rise: true });
+
+/** nobody stands in a strict profile: a third of the way round to us */
+const turned = (d) => (d < 0 || d > 180 ? d : d < 90 ? Math.max(d, 38) : Math.min(d, 142));
+function flame(ui, x, y, w, h, t) { const T = [0xb8381c, 0xf07028, 0xffb03c, 0xfff0a0]; T.forEach((c, i) => { const k = 1 - i * .24, ww = w * k; for (let dx = -ww / 2; dx <= ww / 2; dx++) { const n = valueNoise((dx + i * 9) * .35, t * 5 + 3, 6), hh = h * k * (1 - (dx / (ww / 2 + 1)) ** 2) * (.55 + n * .75); ui.rect(Math.round(x + dx), Math.round(y - hh), 1, Math.max(1, Math.round(hh)), c, 1); } }); }
+
+const scene = (app) => ({
+  camera: { x: 0, y: 0 },
+  enter() { const baked = bakeScene({ layers: LAYERS, stages, view: [W, H], size: [W, H], seed: 7 }); app.renderer.setEnvironment(ENV); app.setLayers(baked); },
+  render(r) {
+    for (const l of S.lamps ?? []) r.addLight({ x: l[0], y: l[1], color: lin(l[3] ?? 0xffb060), intensity: l[4] ?? 1, radius: l[2] ?? 90, kind: 'point', soft: true, lift: l[5] ?? 14 });
+    const items = people.map(({ p, R }) => { const [a, b] = at(p.x, p.y); return { row: V.row(a, b), draw(rr) {
+      R.heading = turned(p.face ?? 0) * Math.PI / 180; R.set(p.legs ?? 'stand', p.stride ?? .12); for (const g of p.do ? [p.do].flat() : []) R.set(g, p.amt ?? 1, { aim: p.aim, side: p.arm ?? 1 });
+      Object.assign(R.pose, p.pose ?? {}); R.build(); R.draw(rr, p.x, p.y); } }; });
+    order.draw(r, items);
+    if (S.rain) for (let i = 0; i < S.rain; i++) { const k = valueNoise(i * 7.7, 1, 3), x = (i * 97.3 + r.time * 60) % W, y = (i * 53.1 + r.time * 300) % H, n = 4 + Math.round(k * 5); r.ui.rect(Math.round(x), Math.round(y), 1, n, k > .6 ? 0xc4dce0 : 0x84a4b0, k > .6 ? .6 : .4); }
+  },
+  drawUi(ui) { const t = app.renderer?.time ?? 0;
+    for (const f of S.flames ?? []) flame(ui, f[0], f[1], f[2] ?? 14, f[3] ?? 18, t);
+    for (const [x, y, n = 6] of S.smoke ?? []) for (let i = 0; i < n * 3; i++) { const k = i / n / 3, q = valueNoise(i * 1.3 + t, 4, 2); ui.rect(Math.round(x + k * 14 + (q - .5) * 8), Math.round(y - k * 34), 2 + Math.round(k * 4), 2, 0xd8d0c8, .34 * (1 - k)); }
+    overlay(ui, S.ui ?? [], t); },
+  inspect: () => ({ shot: id }), boxes: () => people.map(({ p }, i) => ({ name: 'p' + i, x: p.x - 12, y: p.y - (p.size ?? S.size ?? 34), w: 24, h: p.size ?? S.size ?? 34 })),
+});
+const app = await createApp({ canvas: document.getElementById('view'), width: W, height: H, seed: 7, rendererOptions: { depth: stack.depth }, scenes: { main: scene }, initial: 'main' });
+app.start();
