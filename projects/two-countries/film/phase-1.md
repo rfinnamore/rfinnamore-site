@@ -44,7 +44,7 @@
 - 101: trade begins.
 - 103: Ostrel's families plough past the line. Asta had said "not a furrow past". The agreement breaks.
 - 105: Ostrel's harvest fails and 8 starve.
-- 106: eight hungry people from Ostrel, Aud among them, raid Calder's stores without orders. Two die: Edwin Jessop and Bo Vesterby. Marcus chooses a new line, not revenge.
+- 106: eight people from Ostrel, Aud among them, raid Calder's stores without orders. Two die: Edwin Jessop and Bo Vesterby. Marcus chooses a new line, not revenge.
 - 109: Cora takes over and starts a wall.
 
 **One country (110 to 113)**
@@ -77,7 +77,7 @@
 1. **The ford (100).** Two strangers, equally startled, share a fire. Aud: "Nobody farms it. Nobody! I say we put a plough in it before they think to."
 2. **The story changes (100).** Delia says "well fed" with "nine or so" spears. Two tellings later it is "fat and content… hardly a spear among them."
 3. **Sixty or half (100).** Marcus: "It galls me… Better a sure half for our children than a quarrel."
-4. **Aud comes back (106).** The woman who shared the fire returns at night to take food.
+4. **Aud comes back (106).** The woman who shared the fire returns with a raiding band to take food. They are driven back empty-handed.
 5. **Bo Vesterby (106).** Killed by the people he was born among.
 6. **"But Ida is over there" (106).** Marcus wants blood and chooses a line on a map.
 7. **The decree (110).** Aud at her table: "One country, Per, and nobody asked us." Delia at hers: "We hold together, and we watch."
