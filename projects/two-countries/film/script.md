@@ -1,6 +1,6 @@
 # Two countries, then one: narration script
 
-About 2,938 words, roughly 21:31. Every character line is word for word from the AI log; some are shortened. Facts and sources are in `script.txt`.
+About 2,938 words, roughly 20:21. Every character line is word for word from the AI log; some are shortened. Facts and sources are in `script.txt`.
 
 ## 0:00 Concept
 

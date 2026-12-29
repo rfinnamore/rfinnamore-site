@@ -15,7 +15,7 @@ export function retime(film, keys) {
       if (kind === 'line') q[1] = list(q[1]);
       if (kind === 'menu') q[5] = list(q[5]);
       if (kind === 'who' && q.length > 6) q[6] = sub(q[6]);
-      if (kind === 'toll') { q[1] = [sub(q[1][0]), q[1][1]]; q[2] = [sub(q[2][0]), q[2][1]]; if (q[3]) q[3] = q[3].map((r) => r && [sub(r[0]), ...r.slice(1)]); }
+      if (kind === 'toll') { q[1] = [sub(q[1][0]), ...q[1].slice(1)]; q[2] = [sub(q[2][0]), ...q[2].slice(1)]; if (q[3]) q[3] = q[3].map((r) => r && [sub(r[0]), ...r.slice(1)]); }
       if (kind === 'part') q[4] = sub(q[4]);
       if (kind === 'strips') q[0] = q[0].map((r) => [sub(r[0]), ...r.slice(1, 6), [sub(r[6][0]), ...r[6].slice(1)]]);
       if (kind === 'ideas') { q[0] = list(q[0]); q[1] = [sub(q[1][0]), ...q[1].slice(1)]; }

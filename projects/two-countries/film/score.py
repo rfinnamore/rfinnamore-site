@@ -181,7 +181,7 @@ for s in FILM:
         if k == 'line': [put(fx, t + x[0], pulse('D3' if len(x) > 4 else 'G5', .3, .25, .12), .10 if len(x) > 4 else .04) for x in r[1]]
         if k == 'menu': [put(fx, t + x[0], pulse('A3' if x[1] == 3 else 'E5', .12, .25, .08), .06) for x in r[5]]
         if k == 'who': put(fx, t + .02, blip('G5', 'D6'), .05); [put(fx, t + r[6] + j * .35 if len(r) > 6 else t + 1 + j * .35, pulse('D3' if '*' in x else 'A5', .12, .5, .06), .035 if '*' not in x else .09) for j, x in enumerate(r[3] if len(r) > 3 else [])]
-        if k == 'toll': [put(fx, t + t0 + j * d, pulse('D4', .04, .25, .03), .035) for t0, n in (r[1], r[2]) for d in [min(1 / 6, 1.6 / n)] for j in range(n)]
+        if k == 'toll': [put(fx, t + t0 + j * d, pulse('D4', .04, .25, .03), .035) for t0, n, *q in (r[1], r[2]) for d in [min(1 / 6, (q or [1.6])[0] / n)] for j in range(n)]
         if k == 'pops': [put(fx, t + j * .06, pulse('C6', .02, .5, .02), .025) for j in range(40)]
         if k == 'part': put(fx, t + r[4], pulse('D3', .6, .25, .3), .12)
         if k == 'strips': [put(fx, t + x[0] + j * .055, pulse('G5', .015, .5, .02), .02) for x in r[0] for j in range(30)]; [put(fx, t + x[0] + v / 60, pulse('D3', .12, .25, .08), .06) for x in r[0] for v in x[3]]
