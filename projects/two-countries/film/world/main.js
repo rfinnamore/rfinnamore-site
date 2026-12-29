@@ -1,16 +1,18 @@
 // One page for every shot of the film: ?shot=<id>. The shots are data (shots.js), the things are the kit (kit.js).
-import './frame.js'; // first: the kit sizes itself by the frame
+import { W, H, TALL } from './frame.js'; // first: the kit sizes itself by the frame
 import { createApp, setStyle, withUrlEnv, bakeScene, layerStack, keyLight, mergeEnv, hexToLinear, rampFrom, skyGradient, Plate, starField, createSlantView, createYSort, valueNoise, bakeOcclusion, paintSurfaces, Z } from './engine/pixelcore.js';
 import { paintLobes } from './engine/lobes.js';
 import { mottled } from './engine/lobes/mottled.js';
 import { RAMP, BUILD, CAST, M, folk, person, place, tree, ground, crop } from './kit.js';
 import { SHOTS } from './shots.js';
 import { FILM } from './film.js';
-import { SUBS } from './subs.js';
-import { overlay, subtitle } from './overlay.js';
+import { SUBS as FILM_SUBS } from './subs.js';
+import { SUBS as SHORT_SUBS } from './short-subs.js';
+import { SHORT } from './short.js';
+import { overlay, subtitle, frameSize } from './overlay.js';
 
-const W = 480, H = 270; setStyle({ seed: 7 });
-for (const f of FILM) SHOTS[f.id] = f;
+const SUBS = TALL ? SHORT_SUBS : FILM_SUBS; setStyle({ seed: 7 }); frameSize(W, H);
+for (const f of [...FILM, ...SHORT]) SHOTS[f.id] = f;
 const id = new URLSearchParams(globalThis.location?.search ?? '').get('shot') ?? Object.keys(SHOTS)[0];
 const S = typeof SHOTS[id] === 'function' ? SHOTS[id]() : SHOTS[id]; if (!S) throw new Error('no shot ' + id);
 const [WW, WH] = S.world ?? [W, H], START = S.from ?? 0;
@@ -53,10 +55,10 @@ const stages = [
         for (let y = Math.max(0, y0 - tr); y < L.h; y++) { const d = y - y0, k = valueNoise(x * .05 + d * .05, d * .11, s + 7); L.brush({ z, occ: 0, emis: 0, nx: sl > 0 ? -.35 : .3, ny: -.45 }).rect(x, y, 1, 1, T[d < 0 ? 1 : (d < 2 ? 3 : k > .62 ? 3 : k < .3 ? 1 : 2)]); } } }); } },
   { name: 'ground', paint(c) { const L = c.layers[PLAY];
     if (m.inside) { // turn 0: one back wall across the picture, a floor of boards before it
-      const wy = S.wallY ?? 128, [, wb] = at(0, wy); ground(L, V, { top: 0, seed: 3, zones: [{ kind: 'floor', dir: 'b', poly: [[-900, -900], [900, -900], [900, 900], [-900, 900]] }] });
-      const wall = S.wall ?? 'plaster', put = (rows, x) => place(L, V, rows, [x, wb]); put([{ kind: 'box', at: [-10, -6, WW + 20, 0], h: 150, material: wall }], 0);
-      put([{ kind: 'box', at: [-10, 0, WW + 20, 2], h: [0, 5], material: 'beam' }, { kind: 'box', at: [-10, 0, WW + 20, 3], h: [86, 92], material: 'beam' }], 0);
-      for (const x of S.posts ?? [8, 118, 236, 354, 464]) put([{ kind: 'box', at: [0, 0, 7, 3], h: [0, 150], material: 'beam' }], x);
+      const wy = S.wallY ?? 128, [, wb] = at(0, wy); ground(L, V, { top: 0, seed: 3, zones: [{ kind: 'floor', dir: 'b', poly: [[-2000, -2000], [2000, -2000], [2000, 2000], [-2000, 2000]] }] });
+      const wall = S.wall ?? 'plaster', put = (rows, x) => place(L, V, rows, [x, wb]); put([{ kind: 'box', at: [-10, -6, WW + 20, 0], h: S.tall ?? 150, material: wall }], 0);
+      put([{ kind: 'box', at: [-10, 0, WW + 20, 2], h: [0, 5], material: 'beam' }, { kind: 'box', at: [-10, 0, WW + 20, 3], h: [S.beam ?? 86, (S.beam ?? 86) + 6], material: 'beam' }], 0);
+      for (const x of S.posts ?? [8, 118, 236, 354, 464]) put([{ kind: 'box', at: [0, 0, 7, 3], h: [0, S.tall ?? 150], material: 'beam' }], x);
       for (const [x, lit] of S.windows ?? []) put([{ kind: 'box', at: [0, 0, 40, 2], h: [38, 76], material: 'beam' }, { kind: 'opening', face: 'b+', at: [3, 3, 18, 35], deep: 1, material: 'beam', back: lit ? 'glow' : 'nightpane' }, { kind: 'opening', face: 'b+', at: [22, 3, 37, 35], deep: 1, material: 'beam', back: lit ? 'glow' : 'nightpane' }], x);
       return; }
     ground(L, V, { top: TOP, seed: S.seed ?? 5, dry: S.dry ?? 0, zones, river }); } },

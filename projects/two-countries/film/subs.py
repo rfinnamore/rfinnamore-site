@@ -1,7 +1,7 @@
 """Subtitles and phrase times. Finds the pauses inside each voiced line and pins the punctuation to them.
-usage: subs.py <folder of voiced lines>  -> phrases.json, subs.srt, world/subs.js"""
+usage: subs.py <folder of voiced lines> [short]  -> phrases.json, subs.srt, world/subs.js (or short-…)"""
 import json, re, sys, os, numpy as np, soundfile as sf
-H = os.path.dirname(os.path.abspath(__file__)); D = sys.argv[1]; L = [l for l in json.load(open(f'{H}/timing.json')) if 'text' in l]
+H = os.path.dirname(os.path.abspath(__file__)); D = sys.argv[1]; SH = 'short-' if len(sys.argv) > 2 else ''; L = [l for l in json.load(open(f'{H}/{SH}timing.json')) if 'text' in l]
 def pauses(a, sr):
     n = int(sr * .01); e = np.sqrt(np.convolve(a ** 2, np.ones(n * 2) / (n * 2), 'same')[::n]); q = e < max(.006, e.max() * .04); r = []; s = None
     for i, v in enumerate(list(q) + [False]):
@@ -43,7 +43,7 @@ def times(text, wav):
     if P and max(len(x) / max(.05, q - r) for x, r, q in zip(ph, s, e)) > 27: # a pause pinned to the wrong comma: go by length alone
         c = [t0, *c, t1]; return list(zip(ph, c, c[1:]))
     return list(zip(ph, s, e))
-MAX = 38; out = []; subs = []
+MAX = 40 if SH else 38; out = []; subs = []
 for l in L:
     T = times(l['text'], f"{D}/{l['i']:03d}.wav"); out.append({'i': l['i'], 'who': l['who'], 'ph': [[p, round(l['t'] + a, 2), round(l['t'] + b, 2)] for p, a, b in T]})
     words = []
@@ -71,7 +71,7 @@ for l in L:
 for a, b in zip(subs, subs[1:]): a[1] = min(a[1], b[0]) if b[0] - a[1] < .25 else a[1]
 for a, b in zip(subs, subs[1:]):
     if 0 < b[0] - a[1] < .3: a[1] = b[0]
-json.dump(out, open(f'{H}/phrases.json', 'w'), ensure_ascii=False); open(f'{H}/world/subs.js', 'w').write('// written by ../subs.py: [from, to, words, who] in film seconds; * marks a thought\nexport const SUBS = ' + json.dumps(subs, ensure_ascii=False).replace('], [', '],\n[') + ';\n')
+json.dump(out, open(f'{H}/{SH}phrases.json', 'w'), ensure_ascii=False); open(f'{H}/world/{SH}subs.js', 'w').write('// written by ../subs.py: [from, to, words, who] in film seconds; * marks a thought\nexport const SUBS = ' + json.dumps(subs, ensure_ascii=False).replace('], [', '],\n[') + ';\n')
 f = lambda t: '%02d:%02d:%02d,%03d' % (t // 3600, t // 60 % 60, t % 60, round(t % 1 * 1000) % 1000)
-open(f'{H}/subs.srt', 'w').write('\n'.join(f"{i}\n{f(a)} --> {f(b)}\n{'' if w == 'N' else w.strip('*').title() + (' (thinking)' if '*' in w else '') + ': '}{s}\n" for i, (a, b, s, w) in enumerate(subs, 1)))
+open(f'{H}/{SH}subs.srt', 'w').write('\n'.join(f"{i}\n{f(a)} --> {f(b)}\n{'' if w == 'N' else w.strip('*').title() + (' (thinking)' if '*' in w else '') + ': '}{s}\n" for i, (a, b, s, w) in enumerate(subs, 1)))
 print(len(subs), 'subtitles, longest', max(len(s[2]) for s in subs), 'fastest', max((round(len(s[2]) / (s[1] - s[0])), s[2]) for s in subs))

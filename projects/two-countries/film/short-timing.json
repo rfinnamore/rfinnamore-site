@@ -1,0 +1,78 @@
+[
+{
+"section": "SHORT",
+"t": 0
+},
+{
+"i": 0,
+"who": "N",
+"thought": false,
+"t": 0.15,
+"d": 5.97,
+"text": "I made a socialist country and a capitalist country. Then I deleted the border."
+},
+{
+"i": 1,
+"who": "N",
+"thought": false,
+"t": 6.47,
+"d": 6.23,
+"text": "Now they're one country, four years into a drought, and people from both sides have starved."
+},
+{
+"i": 2,
+"who": "N",
+"thought": false,
+"t": 13.05,
+"d": 12.76,
+"text": "Asta's from the side that shares. She's just lost her daughter. Cora's from the side that keeps what it earns. She's buried sixteen people, and every year, she's allowed to walk out."
+},
+{
+"i": 3,
+"who": "ASTA",
+"thought": false,
+"t": 26.46,
+"d": 6.04,
+"text": "I buried my Pella and my sister. The stores are empty. We share still, all of us, and eat sparingly."
+},
+{
+"i": 4,
+"who": "CORA",
+"thought": false,
+"t": 33.75,
+"d": 0.85,
+"text": "We stay."
+},
+{
+"i": 5,
+"who": "N",
+"thought": false,
+"t": 35.65,
+"d": 2.77,
+"text": "And this is what she doesn't say out loud."
+},
+{
+"i": 6,
+"who": "CORA",
+"thought": true,
+"t": 38.77,
+"d": 8.02,
+"text": "The stores are bare and Calder went hungrier than Ostrel. Alone we'd starve faster… I want my own hearth back, but not this year."
+},
+{
+"i": 7,
+"who": "N",
+"thought": false,
+"t": 47.75,
+"d": 8.0,
+"text": "And then the harvest fails again. There are 731 people left, and they've got about four days of food."
+},
+{
+"i": 8,
+"who": "N",
+"thought": false,
+"t": 57.0,
+"d": 2.75,
+"text": "So if you were Cora, would you have stayed?"
+}
+]

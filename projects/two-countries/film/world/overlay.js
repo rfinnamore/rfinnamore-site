@@ -1,6 +1,9 @@
 // What stands on the picture: name cards with a family line, years, counters, captions. Exact colours, whole px.
 import { draw, measure, scaleFont, FONT_UI, FONT_BOLD, FONT_TINY } from './engine/ui/font.js';
 const U2 = scaleFont(FONT_UI, 2), B2 = scaleFont(FONT_BOLD, 2), B3 = scaleFont(FONT_BOLD, 3), B4 = scaleFont(FONT_BOLD, 4), B5 = scaleFont(FONT_BOLD, 5), INK = 0x14121c, PAPER = 0xf6ead0, C = { O: 0x58b8a8, C: 0xe88848, N: 0xf4d078 };
+let FW = 480, FH = 270, CX = 240;
+/** the picture's size, for the Short */
+export const frameSize = (w, h) => { FW = w; FH = h; CX = w >> 1; };
 const panel = (ui, x, y, w, h, c) => { ui.rect(x, y, w, h, INK, .86); ui.rect(x, y, w, 2, c); ui.rect(x, y + h - 1, w, 1, c, .5); };
 const KIND = {
   /** name, what they are, side, family line oldest first, where */
@@ -8,7 +11,7 @@ const KIND = {
     panel(ui, x, y, w, h, C[side]); draw(ui, name.toUpperCase(), x + 9, y + 7, { font: B2, color: PAPER }); draw(ui, role, x + 9, y + 26, { color: C[side] });
     line.forEach((l, i) => { const ly = y + 40 + i * 10, last = i === line.length - 1; ui.rect(x + 10, ly + 1, 5, 5, last ? C[side] : 0x6c6878); if (!last) ui.rect(x + 12, ly + 6, 1, 5, 0x6c6878); draw(ui, l, x + 21, ly, { color: last ? PAPER : 0xa8a4b0 }); }); },
   year(ui, n) { const s = 'YEAR ' + n, w = measure(s, B2) + 16; ui.rect(12, 12, w, 23, INK, .86); ui.rect(12, 12, 3, 23, C.N); draw(ui, s, 21, 17, { font: B2, color: PAPER }); },
-  big(ui, s, y, side = 'N', size = 3) { draw(ui, s, 240, y, { font: size === 3 ? B3 : B2, color: side === 'P' ? PAPER : C[side], outline: INK, align: 'center' }); },
+  big(ui, s, y, side = 'N', size = 3) { draw(ui, s, CX, y, { font: size === 3 ? B3 : B2, color: side === 'P' ? PAPER : C[side], outline: INK, align: 'center' }); },
   sub(ui, s) { const w = measure(s) + 16; ui.rect(240 - (w >> 1), 246, w, 15, INK, .82); draw(ui, s, 240, 250, { color: PAPER, align: 'center' }); },
   label(ui, s, x, y, side = 'N', font) { const f = font === 'big' ? B2 : FONT_BOLD, w = measure(s, f) + 10; ui.rect(x - (w >> 1), y, w, font === 'big' ? 21 : 13, INK, .82); draw(ui, s, x, y + 3, { font: f, color: C[side], align: 'center' }); },
   note(ui, lines, x, y, w, side = 'N') { panel(ui, x, y, w, lines.length * 12 + 14, C[side]); lines.forEach((l, i) => draw(ui, l, x + 9, y + 9 + i * 12, { color: i ? PAPER : C[side], font: i ? FONT_UI : FONT_BOLD })); },
@@ -19,7 +22,7 @@ const KIND = {
   /** a thumbnail's words: few and huge */
   shout(ui, s, x, y, n, color = PAPER) { draw(ui, s, x, y, { font: n === 5 ? B5 : n === 4 ? B4 : B3, color, outline: INK, align: 'center' }); },
   split(ui, x) { ui.rect(x - 2, 0, 4, 270, INK); },
-  dim(ui, a = .5) { ui.rect(0, 0, 480, 270, INK, a); },
+  dim(ui, a = .5) { ui.rect(0, 0, FW, FH, INK, a); },
   table(ui, head, rows, x, y, cols) { const w = cols.reduce((a, b) => a + b, 0) + 16; panel(ui, x, y, w, rows.length * 17 + 30, C.N); let cx = x + 10; head.forEach((h, i) => { draw(ui, h, i ? cx + cols[i] - 8 : cx, y + 9, { font: FONT_BOLD, color: C.N, align: i ? 'right' : 'left' }); cx += cols[i]; });
     rows.forEach((r, k) => { let rx = x + 10; r.forEach((v, i) => { draw(ui, String(v), i ? rx + cols[i] - 8 : rx, y + 27 + k * 17, { font: i ? FONT_BOLD : FONT_UI, color: PAPER, align: i ? 'right' : 'left' }); rx += cols[i]; }); }); },
 };
@@ -70,7 +73,7 @@ const LIVE = {
   /** two mothers, two daughters, two grandchildren still to come */
   tree(ui, t, cols) { for (const [side, x, names] of cols) names.forEach(([t0, s, role], i) => { if (t < t0) return; const y = 24 + i * 62; if (i) ui.rect(x - 1, y - 16, 3, 16, C[side]); panel(ui, x - 96, y, 192, 46, C[side]); draw(ui, s, x, y + 8, { font: B2, color: PAPER, align: 'center' }); draw(ui, role, x, y + 26, { font: U2, color: C[side], align: 'center' }); }); },
   years(ui, t, a, b, d) { KIND.year(ui, Math.round(a + (b - a) * Math.min(1, t / d))); },
-  fade(ui, t, a, b, d) { const k = a + (b - a) * Math.min(1, t / d); if (k > 0) ui.rect(0, 0, 480, 270, 0x08070c, Math.round(k * 8) / 8); },
+  fade(ui, t, a, b, d) { const k = a + (b - a) * Math.min(1, t / d); if (k > 0) ui.rect(0, 0, FW, FH, 0x08070c, Math.round(k * 8) / 8); },
 };
 /** rows are [kind, …] for the whole shot, or [from, to, kind, …] in its seconds: those pop up 5 px as they come */
 export function overlay(ui, list, t = 0) { for (const row of list) {
@@ -80,6 +83,13 @@ export function overlay(ui, list, t = 0) { for (const row of list) {
   const dy = Math.max(0, 5 - Math.floor((t - a) * 24) * 2); KIND[k](dy ? { rect: (x, y, ...q) => ui.rect(x, y + dy, ...q), bitmap: (p, w, h, x, y, ...q) => ui.bitmap(p, w, h, x, y + dy, ...q) } : ui, ...arg); } }
 const SIDE = { ASTA: 'O', AUD: 'O', HALE: 'O', SIV: 'O', CORA: 'C', DELIA: 'C', MARCUS: 'C', GILES: 'C', EFFIE: 'C' };
 /** the words being said, one line at a time, twice the size of the small print */
-export function subtitle(ui, subs, T, end) { const s = subs.find(([a, b]) => T >= a && T < b); if (!s) return; const [, , text, who] = s, name = who.replace('*', ''), side = SIDE[name], w = measure(text, U2);
+export function subtitle(ui, subs, T, end) { const s = subs.find(([a, b]) => T >= a && T < b); if (!s) return; const [, , text, who] = s, name = who.replace('*', ''), side = SIDE[name], w = measure(text, U2); if (FH > FW) return tall(ui, text, who, side);
   ui.rect(240 - (w >> 1) - 7, 243, w + 14, 21, INK, .84); if (side) { const tag = name + (who.endsWith('*') ? ' (THINKING)' : ''), tw = measure(tag, FONT_BOLD) + 10, x = end === 'right' ? 247 + (w >> 1) - tw : 240 - (w >> 1) - 7; ui.rect(x, 230, tw, 13, C[side]); draw(ui, tag, x + 5, 233, { font: FONT_BOLD, color: INK }); }
   draw(ui, text, 240, 246, { font: U2, color: side ? C[side] : PAPER, align: 'center' }); }
+
+/** the Short's words: one or two even lines, above the app's own buttons */
+function tall(ui, text, who, side) { const ws = text.split(' '); let rows = [text];
+  if (measure(text, U2) > 236) { let best = 1e9; for (let i = 1; i < ws.length; i++) { const p = [ws.slice(0, i).join(' '), ws.slice(i).join(' ')], m = Math.max(...p.map((x) => measure(x, U2))); if (m < best) { best = m; rows = p; } } }
+  const w = Math.max(...rows.map((r) => measure(r, U2))), x = CX - (w >> 1) - 8, y = 344; ui.rect(x, y, w + 16, rows.length * 19 + 7, INK, .88);
+  if (side) { const tag = who.replace('*', '') + (who.endsWith('*') ? ' (THINKING)' : ''), tw = measure(tag, FONT_BOLD) + 12; ui.rect(x, y - 14, tw, 14, C[side]); draw(ui, tag, x + 6, y - 10, { font: FONT_BOLD, color: INK }); }
+  rows.forEach((r, i) => draw(ui, r, CX, y + 4 + i * 19, { font: U2, color: side ? C[side] : PAPER, align: 'center' })); }
