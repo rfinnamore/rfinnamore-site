@@ -54,6 +54,7 @@ function room(S, x0, x1, y0, y1, wall, floorM, floorTex, o = {}) {
   const wt = (u, y) => { const v = y - y0; return v < 0.55 ? { c: o.skirt ?? 0xf4dcc4 } : v < 0.68 ? -1 : o.paper ? o.paper(u, v) : 0; };
   S.quad([x0, y0, DEEP], [x1, y0, DEEP], [x1, y1, DEEP], [x0, y1, DEEP], { ...wall, keep: true, tex: (x, y) => { const e = o.hole?.(x, y - y0); return e ? null : wt(x, y); } }, [0, 0, -1]);
   S.quad([x0, y0, 0], [x0, y0, DEEP], [x0, y1, DEEP], [x0, y1, 0], { ...wall, keep: true, tex: (x, y, z) => o.left?.(z, y - y0) ?? wt(z, y) }, [1, 0, 0]); S.quad([x1, y0, 0], [x1, y0, DEEP], [x1, y1, DEEP], [x1, y1, 0], { ...wall, keep: true, tex: (x, y, z) => o.right?.(z, y - y0) ?? wt(z, y) }, [-1, 0, 0]);
+  if (o.ceiling) S.quad([x0, y1, 0], [x1, y1, 0], [x1, y1, DEEP], [x0, y1, DEEP], { ...wall, keep: true, tex: (x, y, z) => ({ c: z < 0.5 ? o.ceiling[1] : o.ceiling[0] }) }, [0, -1, 0]);
   S.quad([x0, y0, 0], [x1, y0, 0], [x1, y0, DEEP], [x0, y0, DEEP], { ...floorM, keep: true, tex: (x, y, z) => floorTex(x, z) }, [0, 1, 0]);
 }
 const planks = (x, z) => { const i = floor(x / 0.85), h = hash(i, floor((z + hash(i, 1) * 4) / 3.4)); return (((x / 0.85) % 1 + 1) % 1 < 0.09 ? -1 : 0) + (h > 0.7 ? 0.5 : h < 0.25 ? -0.5 : 0); };
@@ -90,7 +91,7 @@ function bedroom(S, o) {
   S.light = { ...lamp, lamp: [-5, BF + 6, 10], reach: 12 };
   if (open > 0) { S.quad([DOOR.x0 - 1, BF, 12.5], [DOOR.x1 + 2, BF, 12.5], [DOOR.x1 + 2, BC, 12.5], [DOOR.x0 - 1, BC, 12.5], { ...HONEY, keep: true, tex: (x, y) => (y - BF < 2.8 ? -0.8 : 0.4) }, [0, 0, -1]); S.quad([DOOR.x0 - 1, BF, 8], [DOOR.x1 + 2, BF, 8], [DOOR.x1 + 2, BF, 12.5], [DOOR.x0 - 1, BF, 12.5], { ...WOOD, keep: true }, [0, 1, 0]); }
   o.hall?.(S); S.light = lamp;
-  room(S, X0, D0, BF, BC, PAPER, WOOD, planks, { skirt: 0xc8c4dc, hole: (x, v) => open > 0 && inDoor(x, v), paper: (u, v) => { const a = floor(u / 1.5), b = floor(v / 1.5 + (a & 1) * 0.5), p = ((u / 1.5) % 1 + 1) % 1 - 0.5, q = ((v / 1.5 + (a & 1) * 0.5) % 1 + 1) % 1 - 0.5; return abs(p) + abs(q) < 0.13 ? 1 : 0; },
+  room(S, X0, D0, BF, BC, PAPER, WOOD, planks, { ceiling: [0x34346c, 0x28285c], skirt: 0xc8c4dc, hole: (x, v) => open > 0 && inDoor(x, v), paper: (u, v) => { const a = floor(u / 1.5), b = floor(v / 1.5 + (a & 1) * 0.5), p = ((u / 1.5) % 1 + 1) % 1 - 0.5, q = ((v / 1.5 + (a & 1) * 0.5) % 1 + 1) % 1 - 0.5; return abs(p) + abs(q) < 0.13 ? 1 : 0; },
     right: (z, v) => (z > 0.7 && z < 4.2 && v < 6.3 ? { c: z < 0.95 || z > 3.95 || v > 6.05 ? 0xf0d8d0 : (z > 1.35 && z < 3.5 && (abs(v - 1.6) < 1 || abs(v - 4.4) < 1.2)) ? 0xb48094 : 0xcc9ca4 } : null) });
   // the door, hinged on its left side
   for (const [a, b, c, d] of [[DOOR.x0 - 0.3, 0, DOOR.x0, DOOR.h + 0.3], [DOOR.x1, 0, DOOR.x1 + 0.3, DOOR.h + 0.3], [DOOR.x0, DOOR.h, DOOR.x1, DOOR.h + 0.3]]) box(S, a, BF + b, 7.82, c, BF + d, 7.98, CUT);
@@ -134,31 +135,37 @@ export function flag(S, at, { icon = 'pad', h = 6.6, w = 2.75, t = 0, dir = -1, 
 const PILLOW = [WHITE, QUILT, mat([0x24407c, 0x3c6cb0, 0x64a0dc, 0xa0d4f8, 0xe0f8ff]), mat([0x7c4c10, 0xb87c18, 0xecb428, 0xffdc58, 0xfff4a0]), mat([0x3c2470, 0x5c40a4, 0x8468d0, 0xb098f0, 0xdcccff]), SEAT];
 /** n 0..1 of the wall is up. It stands across the door */
 export function pillows(S, n = 1) {
-  const rows = [[-7.5, -5.95, -4.95], [-6.95, -5.35], [-7.45, -5.9, -4.95]], all = rows.flatMap((r, j) => r.map((x, i) => [x, j, i])), k = Math.round(n * all.length);
-  all.slice(0, k).forEach(([x, j, i], q) => { const m = PILLOW[(q * 5 + 1) % 6], y = BF + 0.48 + j * 0.86, a = (hash(q, 7) - 0.5) * 0.22, st = q % 3 === 0; tube(S, [x - 0.55, y - a, 3.1 - j * 0.05], [x + 0.55, y + a, 3.1 - j * 0.05], 0.47, 0.47, m, { paint: st ? (X) => (floor((X + 40) / 0.36) & 1 ? null : WHITE) : null }); });
+  for (let q = 0; q < Math.round(n * PILE.length); q++) pillow(S, q, PILE[q]);
+}
+/** where the eight pillows of the wall belong */
+export const PILE = [[-7.5, -5.95, -4.95], [-6.95, -5.35], [-7.45, -5.9, -4.95]].flatMap((r, j) => r.map((x) => [x, BF + 0.48 + j * 0.86, 3.1 - j * 0.05]));
+/** pillow q with its middle at P, turned by a */
+export function pillow(S, q, P, a = (hash(q, 7) - 0.5) * 0.4) {
+  const m = PILLOW[(q * 5 + 1) % 6], c = cos(a) * 0.55, d = sin(a) * 0.55, A = [P[0] - c, P[1] - d, P[2]], st = q % 3 === 0;
+  tube(S, A, [P[0] + c, P[1] + d, P[2]], 0.47, 0.47, m, { paint: st ? (X, Y) => (floor(((X - A[0]) * c + (Y - A[1]) * d) / 0.55 / 0.36 + 9) & 1 ? null : WHITE) : null });
 }
 /** a removal box stood on end, a striped pole, a bowl */
 export function post(S, o = {}) {
-  const x0 = -4.35, x1 = -2.1, z = 1.2, y1 = BF + 4.35, m = CARD;
-  S.quad([x0, BF, z + 1.9], [x1, BF, z + 1.9], [x1, y1, z + 1.9], [x0, y1, z + 1.9], { ...m, keep: true, tex: () => -1.6 }, [0, 0, -1]); for (const [x, n] of [[x0, 1], [x1, -1]]) S.quad([x, BF, z], [x, BF, z + 1.9], [x, y1, z + 1.9], [x, y1, z], { ...m, keep: true, tex: () => -0.6 }, [n, 0, 0]);
-  for (const [a, b] of [[x0 - 0.12, x0 + 0.14], [x1 - 0.14, x1 + 0.12]]) box(S, a, BF, z - 0.05, b, y1, z + 0.1, m, () => 0.4);
+  const x0 = -4.35, x1 = -2.1, z = 1.2, m = CARD, F = BF + (o.postY ?? 0), y1 = F + 4.35;
+  S.quad([x0, F, z + 1.9], [x1, F, z + 1.9], [x1, y1, z + 1.9], [x0, y1, z + 1.9], { ...m, keep: true, tex: () => -1.6 }, [0, 0, -1]); for (const [x, n] of [[x0, 1], [x1, -1]]) S.quad([x, F, z], [x, F, z + 1.9], [x, y1, z + 1.9], [x, y1, z], { ...m, keep: true, tex: () => -0.6 }, [n, 0, 0]);
+  for (const [a, b] of [[x0 - 0.12, x0 + 0.14], [x1 - 0.14, x1 + 0.12]]) box(S, a, F, z - 0.05, b, y1, z + 0.1, m, () => 0.4);
   box(S, x0 - 0.3, y1, z - 0.3, x1 + 0.3, y1 + 0.95, z + 2, m, (x, y, z2, f) => (f === 't' ? 0.8 : y < y1 + 0.1 ? -1 : 0)); panel(S, (x0 + x1) / 2 - 0.42, y1 + 0.1, (x0 + x1) / 2 + 0.42, y1 + 0.86, z - 0.36, (u, v) => (hypot(u - 0.5, (v - 0.3) * 1.2) < 0.24 || [[0.14, 0.58], [0.38, 0.84], [0.62, 0.84], [0.86, 0.58]].some(([a, b]) => hypot(u - a, v - b) < 0.13) ? 0x5c2028 : null));
   if (o.guard !== false) dog(S, { at: [(x0 + x1) / 2, BF, z + 0.95], sit: true, helmet: true, s: 1, ...(o.guard ?? {}) });
 }
 export const BALLOT = [-0.95, BF, 0.55];
 /** a shoe box with a slot, on a stool */
 export function ballot(S, o = {}) {
-  const [x, y, z] = BALLOT; for (const e of [-0.55, 0.55]) S.limb([x + e, y, z], [x + e * 0.8, y + 1.3, z], 0.12, 0.12, WOOD); box(S, x - 0.8, y + 1.3, z - 0.3, x + 0.8, y + 1.5, z + 0.9, WOOD, (a, b, c, f) => (f === 't' ? 0.5 : 0));
+  const [x, , z] = BALLOT, y = BF + (o.ballotY ?? 0); for (const e of [-0.55, 0.55]) S.limb([x + e, y, z], [x + e * 0.8, y + 1.3, z], 0.12, 0.12, WOOD); box(S, x - 0.8, y + 1.3, z - 0.3, x + 0.8, y + 1.5, z + 0.9, WOOD, (a, b, c, f) => (f === 't' ? 0.5 : 0));
   box(S, x - 0.7, y + 1.5, z - 0.2, x + 0.7, y + 2.65, z + 0.8, mat([0x3c5888, 0x6490bc, 0x9cc8e4, 0xd4f0fc, 0xf8ffff]), (a, b, c, f) => (f === 't' ? (abs(c - z - 0.3) < 0.13 && abs(a - x) < 0.42 ? { c: 0x20184c } : 0.6) : b > y + 2.4 ? -1 : 0));
   panel(S, x - 0.36, y + 1.6, x + 0.36, y + 2.32, z - 0.26, (u, v) => (abs(v - (u < 0.36 ? 0.62 - u * 1.2 : u * 1.15 - 0.22)) < 0.17 && u > 0.05 && u < 0.98 ? 0xe03c48 : null));
-  const s = o.slip ?? 0.6; S.quad([x - 0.3, y + 2.62, z + 0.3], [x + 0.3, y + 2.62, z + 0.3], [x + 0.36, y + 2.62 + s, z + 0.3], [x - 0.24, y + 2.62 + s, z + 0.3], flat(0xfffaf0), [0, 0, -1]);
+  const s = o.slip ?? 0.6; if (s > 0) S.quad([x - 0.3, y + 2.62, z + 0.3], [x + 0.3, y + 2.62, z + 0.3], [x + 0.36, y + 2.62 + s, z + 0.3], [x - 0.24, y + 2.62 + s, z + 0.3], flat(0xfffaf0), [0, 0, -1]);
 }
 
 // ---- the closet: the next country
 export const SUITCASE = [6.35, BF + 1.75, 2.6];
 function closet(S, o) {
   const k = o.closet ?? 0; S.light = { lamp: [6.2, BC - 2.4, 1.6], glow: 0.35 + 0.42 * k, reach: 15, day: 0.25 + 0.3 * k, dir: [-0.3, 0.7, -0.6], haze: 0, near: 1e6, far: 2e6, most: 0 };
-  room(S, D1, X1, BF, BC, ROSE, WOOD, planks, { skirt: k > 0.5 ? 0xf0c8b8 : 0x8c5870, paper: (u, v) => (((u + 40) % 1.1) < 0.12 ? -0.9 : 0) });
+  room(S, D1, X1, BF, BC, ROSE, WOOD, planks, { ceiling: k > 0.5 ? [0x9c4860, 0x7c3458] : [0x44203c, 0x381838], skirt: k > 0.5 ? 0xf0c8b8 : 0x8c5870, paper: (u, v) => (((u + 40) % 1.1) < 0.12 ? -0.9 : 0) });
   box(S, D1, BF + 6.9, 5, X1, BF + 7.15, 8, PINE); for (const [x, w, h, m] of [[4.6, 1.3, 1.0, CARD], [6.1, 1.6, 0.7, SEAT]]) box(S, x, BF + 7.15, 5.4, x + w, BF + 7.15 + h, 7, m); tube(S, [D1, BF + 6.3, 6], [X1, BF + 6.3, 6], 0.1, 0.1, METAL);
   [[4.75, NAVY, 3.0], [5.35, ORANGE, 2.3], [6.95, mat([0x3c2470, 0x5c40a4, 0x8468d0, 0xb098f0]), 2.7], [7.6, WHITE, 3.3], [6.15, SEAT, 2.4]].forEach(([x, m, h]) => { S.limb([x, BF + 6.3, 6], [x, BF + 5.95, 6], 0.05, 0.05, METAL); tube(S, [x, BF + 5.6, 6], [x, BF + 5.9 - h, 6], 0.2, 0.42, m); tube(S, [x - 0.2, BF + 5.6, 5.9], [x - 0.42, BF + 4.2, 5.8], 0.17, 0.17, m); });
   box(S, 4.6, BF, 4.2, 5.6, BF + 0.7, 5.8, CARD, (x, y) => (y > BF + 0.5 ? 0.7 : 0)); box(S, 4.7, BF + 0.7, 4.3, 5.6, BF + 1.3, 5.7, WHITE, (x, y) => (y > BF + 1.12 ? 0.7 : -0.4));
@@ -173,4 +180,4 @@ function closet(S, o) {
 export const WIDE = { p: [0, 16, -34], yaw: 0, pitch: 0, f: 517, cx: 135, cy: 162 };
 /** the shot that opens the film on you, and closes it on him: same lens, same distance, another room */
 export const PLANT = (x, y) => ({ p: [x, y + 6, -13], yaw: 0, pitch: 0, f: 517, cx: 135, cy: 118 });
-export function house(S, o = {}) { S.look(o.cam ?? WIDE); outside(S, o); shell(S); downstairs(S, o); closet(S, o); bedroom(S, o); S.contour(0.5, 0.55, 9 - S.p[2]); o.after?.(S); }
+export function house(S, o = {}) { S.look(o.cam ?? WIDE); outside(S, o); o.yard?.(S); shell(S); downstairs(S, o); closet(S, o); bedroom(S, o); S.contour(0.5, 0.55, 9 - S.p[2]); o.after?.(S); }

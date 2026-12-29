@@ -1,0 +1,4 @@
+// check.mjs: every caption, measured. In the clear of the Shorts interface (y 38 and below, 8 px from the sides), two to four words, on screen long enough to read
+import { CAPTIONS, END } from './script.js'; import { extent } from './fx.js';
+let bad = 0, single = 0; CAPTIONS.forEach((c, i) => { const e = extent(c), n = c.lines.flat().length, d = c.b - c.a, over = i + 1 < CAPTIONS.length && c.b > CAPTIONS[i + 1].a + 1e-6, ok = 135 - e.x >= 8 && e.top >= 36 && e.bottom <= 112 && n >= 2 && n <= 4 && d >= 0.28 && d / n >= 0.115 && !over && c.b <= END; if (!ok) { bad++; console.log('BAD', c.id, c.lines.map((l) => l.join(' ')).join(' / '), { left: Math.round(135 - e.x), top: e.top, bottom: e.bottom, n, d: +d.toFixed(2), over }); } });
+console.log(`${CAPTIONS.length} captions, shortest ${Math.min(...CAPTIONS.map((c) => c.b - c.a)).toFixed(2)} s, ${bad ? bad + ' to fix' : 'all clear'}`);

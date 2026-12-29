@@ -27,11 +27,11 @@ const label2 = (S, s, x, y, c) => drawLines(rect(S, 2), [s], x / 2, y / 2, { col
 export function pad(S, P, s = 1) { const M = mat([0x3c2470, 0x5c40a4, 0x8468d0, 0xb098f0, 0xdcccff]); tube(S, [P[0] - 0.36 * s, P[1], P[2]], [P[0] + 0.36 * s, P[1], P[2]], 0.22 * s, 0.22 * s, M); for (const e of [-1, 1]) tube(S, [P[0] + e * 0.4 * s, P[1], P[2]], [P[0] + e * 0.54 * s, P[1] - 0.3 * s, P[2]], 0.2 * s, 0.14 * s, M); S.ball([P[0] - 0.28 * s, P[1] + 0.04, P[2] - 0.2 * s], 0.09 * s, WHITE); S.ball([P[0] + 0.28 * s, P[1] + 0.04, P[2] - 0.2 * s], 0.09 * s, ORANGE); }
 /** a bear made of sugar */
 export const gummy = (S, P, s, c) => { const M = mat(c); S.ball(P, 0.2 * s, M); S.ball([P[0], P[1] + 0.28 * s, P[2]], 0.16 * s, M); for (const e of [-1, 1]) { S.ball([P[0] + e * 0.12 * s, P[1] + 0.42 * s, P[2]], 0.07 * s, M); S.ball([P[0] + e * 0.18 * s, P[1] + 0.06 * s, P[2] - 0.1], 0.08 * s, M); S.ball([P[0] + e * 0.13 * s, P[1] - 0.2 * s, P[2] - 0.05], 0.1 * s, M); } };
-const GUMS = [[0x841c3c, 0xe85048, 0xffa088], [0x14584c, 0x48b058, 0xc4f090], [0xb87c18, 0xffdc58, 0xfff4a0], [0xb44820, 0xffa840, 0xffe0a0], [0x5c40a4, 0xb098f0, 0xf0e4ff]];
-const ham = (S, P, s = 1) => { const M = mat([0x8c3050, 0xd05870, 0xf88c90, 0xffc0b4]); tube(S, P, [P[0] + 0.4 * s, P[1] + 0.12 * s, P[2]], 0.42 * s, 0.34 * s, M); tube(S, [P[0] + 0.7 * s, P[1] + 0.24 * s, P[2]], [P[0] + 1.0 * s, P[1] + 0.36 * s, P[2]], 0.1 * s, 0.13 * s, WHITE); };
+export const GUMS = [[0x841c3c, 0xe85048, 0xffa088], [0x14584c, 0x48b058, 0xc4f090], [0xb87c18, 0xffdc58, 0xfff4a0], [0xb44820, 0xffa840, 0xffe0a0], [0x5c40a4, 0xb098f0, 0xf0e4ff]];
+export const ham = (S, P, s = 1) => { const M = mat([0x8c3050, 0xd05870, 0xf88c90, 0xffc0b4]); tube(S, P, [P[0] + 0.4 * s, P[1] + 0.12 * s, P[2]], 0.42 * s, 0.34 * s, M); tube(S, [P[0] + 0.7 * s, P[1] + 0.24 * s, P[2]], [P[0] + 1.0 * s, P[1] + 0.36 * s, P[2]], 0.1 * s, 0.13 * s, WHITE); };
 
 /** a placard; art(u, v) is its picture */
-const sign = (S, x, y, z, c, art) => { tube(S, [x, y, z], [x, y + 1.9, z], 0.09, 0.09, ORANGE); box(S, x - 0.8, y + 1.2, z - 0.25, x + 0.8, y + 2.4, z - 0.12, WHITE, (a, b, d, f) => { const u = (a - x + 0.6) / 1.2, v = 1 - (b - y - 1.35) / 0.9; return f === 'f' && u > 0 && u < 1 && v > 0 && v < 1 && art(u, v) ? { c } : 0; }); };
+export const sign = (S, x, y, z, c, art) => { tube(S, [x, y, z], [x, y + 1.9, z], 0.09, 0.09, ORANGE); box(S, x - 0.8, y + 1.2, z - 0.25, x + 0.8, y + 2.4, z - 0.12, WHITE, (a, b, d, f) => { const u = (a - x + 0.6) / 1.2, v = 1 - (b - y - 1.35) / 0.9; return f === 'f' && u > 0 && u < 1 && v > 0 && v < 1 && art(u, v) ? { c: art(u, v) === true ? c : art(u, v) } : 0; }); };
 const NIGHT = [0x34206c, 0x5c3484], TEALS = [0x1c3468, 0x286484], WARM = [0x6c2c64, 0xa84c6c], GOLD = [0x3c2468, 0x7c3c78];
 const CASTLE = { flag: {}, pillowsGone: true, pillows: 1, post: true, ballot: true, closet: 0.1 };
 export const FRAMES = {
