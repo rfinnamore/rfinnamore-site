@@ -22,6 +22,6 @@ Draw them again with `node boards.mjs all --cols 4 --scale 2 --out out/all.png`.
 
 Build it with `node film/render.mjs --out out/silent.mp4 --jobs 4`, then `sh film/master.sh`. The result is `out/get-a-cat.mp4`.
 
-To change the narrator, put a new take in `film/voices/raw/`, run `python3 film/voices/cut.py <take>`, and adjust the start times in `film/script.js`.
+To change the narrator, put a new take in `film/voices/raw/`, run `python3 film/voices/cut.py <take>`, and adjust the start times in `film/script.js`. The take needs a real pause between phrases: the script only cuts in silence, and names any place where it can't.
 
 This is a fan-style parody. It is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft.
