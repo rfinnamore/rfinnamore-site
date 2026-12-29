@@ -9,13 +9,13 @@ Would you have opened the door? Tell me in the comments.
 CHAPTERS
 0:00 Two countries
 0:12 The rules
-2:29 A hundred years alone
-6:04 First contact
-8:09 Neighbours
-10:59 One country
-13:06 The drought
-15:15 Year 117
-18:24 Half and half
+2:10 A hundred years alone
+5:27 First contact
+7:32 Neighbours
+10:13 One country
+12:17 The drought
+14:24 Year 117
+17:43 Half and half
 
 HOW IT WORKS
 Every citizen has a name, a family, a temper and memories, and simple code decides what they do. The leaders, the explorers and a few others were played by an AI that only knew what that person had seen or been told. It was never told the words "socialist" or "capitalist". The characters' lines come from what the AI wrote, some shortened.
@@ -36,7 +36,7 @@ Rules: 8b41711b78b1628c0abfb54334bff9f92e3d2e40c5b2b788f05c502b677a649a
 Merger rules, written after the first two runs ended in peace: 32e1f6e2f59fc12bbcb16f5ad56054178c29ad86ad0e17ae379e1a194fa03869
 
 MADE WITH
-Simulation: Mesa. Pixel art: drawn by code with pixelcore by xikhar (MIT). Voices: Kokoro text-to-speech, so every voice is synthetic. Music and effects: written in code for this video. No AI video generation.
+Simulation: Mesa. Pixel art: drawn by code with pixelcore by xikhar (MIT). Voices: ElevenLabs text-to-speech, so every voice is synthetic. Music and effects: written in code for this video. No AI video generation.
 
 # The Short
 Title: I deleted the border between a socialist and a capitalist country
