@@ -3,6 +3,8 @@ usage: score.py <folder of voiced lines> <from> <to> <out.wav> [parts.wav] [--sh
 import json, subprocess, sys, os, numpy as np, soundfile as sf
 SHORT = '--short' in sys.argv; sys.argv = [a for a in sys.argv if a != '--short']; H = os.path.dirname(os.path.abspath(__file__)); D, A, B, OUT = sys.argv[1], float(sys.argv[2]), float(sys.argv[3]), sys.argv[4]
 SR = 48000; N = int((B - A) * SR); mus, fx, vox = (np.zeros(N + SR) for _ in range(3)); rng = np.random.default_rng(7)
+KEYS = json.load(open(H + '/keys.json')).get('short' if SHORT else 'film') or [[0, 0], [1, 1]] # the score is written on the first voice's clock
+CLOCK = lambda t: float(np.interp(t, *zip(*KEYS))) if KEYS[-1][0] > 1 else t
 def put(bus, t, a, g=1.):
     i = int((t - A) * SR)
     if i < 0: a = a[-i:]; i = 0
@@ -29,6 +31,7 @@ OSTREL = [('C5', 1), ('A4', 1), ('F4', 1), ('A4', 1), ('Bb4', 1), ('A4', 1), ('G
 CALDER = [('E5', .5), ('G5', 1), ('E5', .5), ('C5', 1.5), ('D5', .5), ('E5', .5), ('D5', 1), ('A4', .5), ('C5', 2), ('G5', .5), ('A5', .5), ('G5', 1), ('E5', .5), ('D5', .5), ('C5', 1), ('D5', 1.5), ('G4', .5), ('B4', 2)]
 def part(t0, t1, bpm, chords, arp=0., bass=0., hats=0., pad=0., tune=None, tg=.0, duty=.25, step=.5, drums=0., fade=(.2, .8), beats=4):
     """chords change each `beats`; every voice's loudness is its own number"""
+    t0, t1 = CLOCK(t0), CLOCK(t1)
     if t1 < A or t0 > B: return
     q = 60 / bpm; L = int((t1 - t0 + 1.5) * SR); m = np.zeros(L); add = lambda t, a, g: (lambda i: m.__setitem__(slice(i, min(L, i + len(a))), m[i:min(L, i + len(a))] + a[:max(0, L - i)] * g))(int(t * SR))
     n = int(np.ceil((t1 - t0) / (q * beats)))
@@ -160,7 +163,7 @@ for s in FILM:
     if s.get('rain'): bed(a, b, lambda n: band(rng.standard_normal(n), 900, 5200) * slow(n, 1.5, .8) + .5 * band(rng.standard_normal(n), 200, 700), .085)
     if s.get('mood') == 'night' and not s.get('dry') and s['id'][0] in 'abci' and not any(u[0] == 'dim' for u in s.get('ui', [])): bed(a, b, cricket, .018)
     if s.get('flames'): bed(a, b, crackle, .09)
-    if s.get('mood') == 'room' and (a > 780 or SHORT): bed(a, b, lambda n: band(rng.standard_normal(n), 60, 200), .02)
+    if s.get('mood') == 'room' and (a > CLOCK(780) or SHORT): bed(a, b, lambda n: band(rng.standard_normal(n), 60, 200), .02)
     if s.get('mood') in ('day', 'dawn') and s.get('birds'): [put(fx, a + x + j * .13, chirp(), .035) for x in np.arange(.6, b - a, 2.3) for j in range(int(rng.integers(2, 4)))]
     w = [p for p in s.get('people', []) if p.get('path')]
     for i, p in enumerate(w[:3]):

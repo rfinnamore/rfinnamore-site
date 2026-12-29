@@ -8,6 +8,7 @@ if (args[0] === '--one') { // child: one part of one shot, raw frames into ffmpe
   const [, id, from, a, b, out] = args; console.warn = () => {}; const { drawPage } = await import(pathToFileURL(path.join(K, 'scripts/preview.mjs')).href);
   const p = await drawPage(path.join(HERE, 'world/main.js'), { params: 'shot=' + id, timeout: 100000 });
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', id[0] === 'v' ? '270x480' : '480x270', '-r', String(FPS), '-i', '-', '-c:v', 'libx264rgb', '-qp', '0', '-preset', 'veryfast', '-threads', '1', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+  if (+a / FPS > +from) await p.frame({ t: Math.max(0, (+a - 1) / FPS - +from) }); // the camera follows the clock of the frame before, so a part starts one frame early
   for (let f = +a; f < +b; f++) { await p.frame({ t: f / FPS - +from }); const v = p.view('final'); if (!ff.stdin.write(Buffer.from(v.data))) await new Promise((r) => ff.stdin.once('drain', r)); }
   ff.stdin.end(); await new Promise((r) => ff.on('close', r)); await p.stop(); process.exit(0);
 }

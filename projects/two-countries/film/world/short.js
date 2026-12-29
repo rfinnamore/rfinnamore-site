@@ -1,11 +1,12 @@
 // The upright Short, 270x480: year 117 framed again from nothing, not cut out of the wide film. Times are the Short's own.
+import { retime } from './retime.js'; import { KEYS } from './keys.js';
 import { cut, walk } from './sets.js';
 const big = 'big', K = (n, side, o = {}) => ({ side, k: n, ...o });
 const g = (n, x, y, dx, dy, per, k) => Array.from({ length: n }, (_, i) => ['grave', x + (i % per) * dx - Math.floor(i / per) * 8, y + Math.floor(i / per) * dy, { k }]);
 /** candlelight in a tall room: the wall fills the top half */
 const TABLE = { mood: 'room', wallY: 232, tall: 260, beam: 150, posts: [0, 131, 263], light: { amb: 0x34303c, sun: 0x7c90c8, i: .3 } };
 const CLOSE = { mood: 'room', wallY: 196, tall: 220, beam: 120, posts: [18, 246], light: { amb: 0x2c2c40, sun: 0x7c90c8, i: .3 } };
-export const SHORT = [
+export const SHORT = retime([
   cut('v01', 0, 6.35, { mood: 'day', top: 150, turn: 24, slant: .62, seed: 5, k: .62, hill: 1.2, birds: 3, river: { pts: [[150, 138], [270, 124], [480, 146]], w: [4, 26], bank: 5 }, border: [0, 5.25],
     zones: [{ kind: 'wheat', at: [12, 330, 60, 40], dir: 'a', crop: 'wheat', h: 5, step: 4 }, { kind: 'wheat', at: [176, 322, 56, 36], dir: 'a', crop: 'wheat', h: 5, step: 4 }],
     things: [['store', 36, 206, { k: .8 }], ['ohome', 6, 176], ['ohome', 74, 180], ['ohome', 2, 252], ['ohome', 76, 262], ['ohome', 34, 290], ['chome', 176, 178, { w: 62, d: 34, h: 32, rh: 22 }], ['barn', 222, 204, { w: 44, full: 1 }], ['chome', 166, 236, { w: 34, wall: 'stone' }], ['chome', 214, 254, { w: 50 }], ['barn', 170, 288], ['shed', 226, 300]],
@@ -31,4 +32,4 @@ export const SHORT = [
     { people: [{ who: 'asta', x: 74, y: 330, face: 20, acts: [[4, { pose: { nod: .3 } }]] }, { who: 'cora', x: 200, y: 332, face: 160, acts: [[4.4, { pose: { nod: .3 } }]] }], ui: [[.4, 9, 'big', '731 PEOPLE', 56, 'P', 3], [2.7, 9, 'big', 'FOUR DAYS', 96, 'N', 3], [2.7, 9, 'big', 'OF FOOD', 124, 'N', 3]] }),
   cut('v11', 56.6, 62.3, { ...TABLE, size: 190, windows: [[186]], flames: [[135, 272, 7, 16]], lamps: [[135, 300, 260, 0xffb870, 1.35, 26, .2]], things: [['table', 74, 300, { k: 2 }], ['bowl', 96, 306, { k: 2 }], ['bowl', 152, 306, { k: 2 }]] },
     { people: [{ who: 'asta', x: 46, y: 424, face: 22 }, { who: 'cora', x: 226, y: 424, face: 158, acts: [[1.6, { face: 80 }]] }], ui: [[1.9, 9, 'big', 'WOULD YOU', 56, 'P', 3], [1.9, 9, 'big', 'HAVE STAYED?', 84, 'P', 3], [3.4, 9, 'label', 'THE FULL 200 YEARS IS ON THE CHANNEL', 135, 124, 'N'], [3.4, 9, 'label', 'ONE RUN OF A TOY MODEL, NOT PROOF', 135, 142, 'N']] }),
-];
+], KEYS.short);

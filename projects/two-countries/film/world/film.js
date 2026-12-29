@@ -1,5 +1,6 @@
 // The film, cut by cut. from/to are film seconds (../phrases.json has when each phrase is said); every other time in a
 // shot is its own seconds. x, y are world px; cam keys are [second, x, y].
+import { retime } from './retime.js'; import { KEYS } from './keys.js';
 import { row, mapShot, HOMES_O } from './shots.js';
 import { ALONE, DISCOVERY, NEIGHBOURS } from './film-1.js';
 import { MERGED, DROUGHT, AFTER117, HALF } from './film-2.js';
@@ -11,7 +12,7 @@ const ROOM = { mood: 'room', light: { amb: 0x2c2c40, sun: 0x7c90c8, i: .3 } };
 const CANDLE = (x, y, r = 210, i = 1.35) => ({ flames: [[x, y, 5, 12]], lamps: [[x, y + 24, r, 0xffb870, i, 26, .22]] });
 const G = (n, x, y, dx, dy, per, k = 1.3) => Array.from({ length: n }, (_, i) => ['grave', x + (i % per) * dx - Math.floor(i / per) * 14, y + Math.floor(i / per) * dy, { k }]);
 
-export const FILM = [
+export const FILM = retime([
   // ---- the idea
   { id: 'f01', from: 0, to: 3.55, ...wide(mapShot([[0, .5, 'fade', 1, 0, .5], [.5, 3.4, 'big', 'TWO COUNTRIES', 26, 'P', 3]], { mood: 'dawn' }), { trees: EAST }), world: [560, 270], cam: [[0, 0, 0], [3.55, 43, 0]], birds: 5, birdx: 90 },
   { id: 'f02', from: 3.55, to: 5.45, mood: 'day', top: 78, size: 62, seed: 5, world: [560, 270], cam: [[0, 20, 0], [1.9, 43, 0]], zones: [{ kind: 'path', px: [[0, 206], [560, 190], [560, 236], [0, 246]] }], things: [['store', 250, 92, { k: 1.35 }], ['ohome', 40, 104, { k: 1.3 }], ['ohome', 460, 100, { k: 1.2 }], ['flag', 214, 176, { k: 1.3 }]],
@@ -65,4 +66,4 @@ export const FILM = [
   { id: 'g11', from: 981.5, to: 992.95, mood: 'room', wall: 'board', wallY: 146, size: 34, light: { amb: 0x34344a, i: .5, sun: 0x90a8d8 }, world: [480, 330], cam: [[0, 0, 60], [7, 0, 60], [10.4, 0, 60]], posts: [0, 80, 160, 240, 320, 400, 473], things: [['sacks', 218, 226, { n: 5 }]], lamps: [[240, 212, 230, 0xffc888, .9, 20, .12]], people: [{ who: 'asta', x: 190, y: 250, face: 20, acts: [[5.5, { pose: { nod: .3 } }]] }, { who: 'cora', x: 292, y: 252, face: 160, acts: [[6.2, { pose: { nod: .3 } }]] }], ui: [[.2, 12, 'big', '731 PEOPLE', 24, 'P', 3], [3.4, 12, 'big', 'ABOUT FOUR DAYS OF FOOD', 58, 'N', 2]] },
   { id: 'g12', from: 992.95, to: 1003.2, ...ROOM, wallY: 118, size: 106, posts: [0, 236, 473], windows: [[330]], ...CANDLE(238, 170, 190, 1.15), things: [['table', 170, 196, { k: 2.1 }], ['bowl', 196, 202, { k: 2 }], ['bowl', 262, 202, { k: 2 }], ['stool', 322, 212, { k: 2.6 }]], people: [{ who: 'asta', x: 128, y: 244, face: 22, acts: [[2.6, { pose: { nod: .4 } }]] }, { who: 'elna', x: 86, y: 246, face: 30, size: 64 }], ui: [[.2, 3, 'label', '17 MORE', 240, 24, 'N', 'big'], [2.4, 6.6, 'label', "NILS, ASTA'S HUSBAND", 344, 150, 'O'], [8.6, 12, 'fade', 0, 1, 1.4]] },
   ...AFTER117, ...HALF,
-];
+], KEYS.film);
