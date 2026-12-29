@@ -1,5 +1,5 @@
 # One of these 5 villagers is lying
-A 37 second mystery Short, 1080x1920, drawn in code at 270x480. **Status: approved and animated, with captions, wind, clock and effects. The six voices are not recorded yet: they need an OpenRouter key on the environment.**
+A 37 second mystery Short, 1080x1920, drawn in code at 270x480. **Status: finished.** Title: "One of these 5 villagers is lying." Pinned comment: "The fisherman lied. But who else is hiding something?"
 
 `sh film/master.sh` checks, renders, scores and joins the film (about 30 s). `film/script.js` holds the words and every time in the film; `film/film.js` moves the set and cast in `art/`; `film/score.mjs` is the sound; `film/check.mjs` tests line timing, captions, countdown, equal screen time, ground and loop. Voices: `python3 film/voices.py take`, choose in `PICK`, `python3 film/voices.py cut`, then `sh film/master.sh`.
 

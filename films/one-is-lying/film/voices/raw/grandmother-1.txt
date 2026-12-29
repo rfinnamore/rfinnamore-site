@@ -1,0 +1,2 @@
+grandmother-1 1.66s | I didn't hear a thing.
+   ```json { "fits_character": 6, "deadpan": 4, "human": 8, "apparent_age_and_gender": "elderly female", "word_errors": [], "artifacts": [], "note": "Voice captures the creaky elderly profile well, but leans cartoonish with too much pitch modulation instead of a flat, deadpan delivery." } ```

@@ -1,0 +1,2 @@
+blacksmith-3 1.90s | I never left my forge.
+   ```json { "fits_character": 9, "deadpan": 9, "human": 8, "apparent_age_and_gender": "Middle-aged to older male", "word_errors": [], "artifacts": [], "note": "Deep, slow, and appropriately flat delivery that fits the tired blacksmith persona very well." } ```

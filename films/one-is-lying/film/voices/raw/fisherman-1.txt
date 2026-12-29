@@ -1,0 +1,2 @@
+fisherman-1 2.30s | I was out in my boat till dawn.
+   ```json { "fits_character": 6, "deadpan": 8, "human": 7, "apparent_age_and_gender": "elderly male", "word_errors": [], "artifacts": [], "note": "Gravelly and flat delivery, but the tone leans slightly too exaggerated and trailer-like rather than a natural, weary fisherman." } ```

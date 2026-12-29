@@ -5,10 +5,10 @@ const VF = new URL('./voices/index.json', import.meta.url); export const VOICES 
 /** where each row starts */
 export const CUT = { open: 0, night: 3, baker: 8, blacksmith: 12, fisherman: 16, grandmother: 20, kid: 24, stare: 28, reveal: 31, him: 32.7, bite: 34, loop: 36.45 }, END = 37;
 /** what happens inside them. from: the countdown starts when the first line ends */
-export const AT = { from: 2.9, midnight: 4.75, cloud: 5.75, gone: 6.35, clear: 7.0, zero: 31, eyes: 33.05, out: 34.3, crunch: 35.15 };
+export const AT = { from: 2.9, midnight: 4.75, cloud: 5.75, gone: 6.35, clear: 7.0, zero: 31, eyes: 33.05, out: 34.3, crunch: 35.76 };
 // id, who, starts at, est. seconds, pages of two short lines, * in gold. Nothing that names a clue is gold before the reveal
 const SCRIPT = [
-  ['open1', 'narrator', 0.12, 1.45, ['One of these|five is *lying.']], ['open2', 'narrator', 1.65, 1.25, ['You have|*thirty *seconds.']],
+  ['open1', 'narrator', 0.06, 1.45, ['One of these|five is *lying.']], ['open2', 'narrator', 1.68, 1.2, ['You have|*thirty *seconds.']],
   ['snow', 'narrator', 3.25, 1.7, ['The snow|stopped', 'at *midnight.']], ['stole', 'narrator', 5.6, 1.7, ['Then someone|*stole *the *bell.']],
   ['baker', 'baker', 8.6, 1.6, ['I was baking|all night.']], ['blacksmith', 'blacksmith', 12.6, 1.6, ['I never left|my forge.']], ['fisherman', 'fisherman', 16.6, 2.0, ['I was out in my|boat till dawn.']], ['grandmother', 'grandmother', 20.6, 1.6, ["I didn't|hear a thing."]], ['kid', 'kid', 24.6, 2.0, ['I saw a lantern|go by the lake.']],
   ['last', 'narrator', 28.7, 0.9, ['Last chance.']], ['nobody', 'narrator', 31.4, 2.2, ['*Nobody sat|in that boat', 'last night.']], ['hiding', 'narrator', 34.15, 2.4, ['But someone|else', 'is hiding|*something...']] ];

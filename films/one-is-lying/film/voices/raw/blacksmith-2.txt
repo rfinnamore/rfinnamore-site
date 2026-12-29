@@ -1,0 +1,2 @@
+blacksmith-2 2.44s | I never left my forge.
+   ```json { "fits_character": 9, "deadpan": 8, "human": 8, "apparent_age_and_gender": "mature male", "word_errors": [], "artifacts": [], "note": "Wonderfully deep, slow, and gravelly delivery that fits a massive blacksmith well, maintaining a calm and flat tone throughout." } ```

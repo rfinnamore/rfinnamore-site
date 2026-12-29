@@ -1,0 +1,2 @@
+narrator-1 14.00s | One of these five is lying. You have 30 seconds. The snow stopped at midnight, then someone stole the bell. Last chance. Nobody sat in that boat last night, but someone else is hiding something.
+   ```json { "fits_character": 9, "deadpan": 9, "human": 9, "apparent_age_and_gender": "30s male", "word_errors": [], "artifacts": [], "note": "Excellent deadpan delivery with brisk pacing, clear pauses, and a dry, matter-of-fact tone perfectly fitting the mystery script." } ```

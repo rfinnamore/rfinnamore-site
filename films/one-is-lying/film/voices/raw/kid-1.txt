@@ -1,0 +1,2 @@
+kid-1 2.56s | I saw a lantern go by the lake.
+   ```json { "fits_character": 6, "deadpan": 5, "human": 6, "apparent_age_and_gender": "8-year-old female", "word_errors": [], "artifacts": ["digital processing"], "note": "The voice fits the age profile well, but the delivery has a melodic lilt rather than being completely flat and deadpan." } ```

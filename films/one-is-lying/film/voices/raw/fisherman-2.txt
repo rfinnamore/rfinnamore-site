@@ -1,0 +1,2 @@
+fisherman-2 2.26s | I was out in my boat till dawn.
+   ```json { "fits_character": 9, "deadpan": 9, "human": 10, "apparent_age_and_gender": "elderly male", "word_errors": [], "artifacts": [], "note": "Excellent fit for the prompt. Deep, weathered, and suitably flat without sounding robotic or melodramatic." } ```
