@@ -4,7 +4,7 @@ export const CLIPS = JSON.parse(readFileSync(new URL('./voices/index.json', impo
 /** 120 beats a minute; the film is 28 bars and then begins again */
 export const BEAT = 0.5, END = 56;
 /** where each breath of the narration starts */
-export const S = { a1: 0.36, a2: 2.62, a3: 4.76, b1: 7.0, b2: 9.74, c1: 11.96, c2: 13.96, d1: 16.3, d2: 18.7, d3: 20.1, d4: 21.5, e1: 23.96, e2: 25.96, e3: 27.44, f1: 29.2, f2: 31.62, f3: 35.0, g1: 37.0, g2: 39.2, h: 42.7, i1: 45.86, i2: 47.5, i3: 48.8, i4: 49.94, j: 52.2 };
+export const S = { a1: 0.36, a2: 2.42, a3: 4.86, b1: 7.0, b2: 9.74, c1: 11.96, c2: 13.96, d1: 16.3, d2: 18.7, d3: 19.98, d4: 21.47, e1: 23.96, e2: 25.96, e3: 27.44, f1: 29.2, f2: 31.62, f3: 35.0, g1: 37.0, g2: 39.2, h: 42.7, i1: 45.86, i2: 47.5, i3: 48.8, i4: 49.94, j: 52.1 };
 /** when word n (from 0) of a clip is said */
 export const W = (id, n) => S[id] + CLIPS[id].words[n][1];
 /** the captions: two to four words at a time, * in gold. Each starts with its first word */

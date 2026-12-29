@@ -32,4 +32,4 @@ The brother's last shot uses the same lens, distance and pose as the first shot 
 
 ## Voice
 
-Gemini 3.8 Flash TTS, voice Schedar, through OpenRouter. No key is stored here.
+Gemini 3.8 Flash TTS, voice Schedar, through OpenRouter. No key is stored here. The direction: very excited and energetic, gleeful, as if each step is the greatest idea anyone has ever had; each sentence in one breath, never pausing after "But" or "So"; building to the video game ban; a hush for the whisper, then bursting back in for the last line. An earlier, dry and calm read is in the history.
