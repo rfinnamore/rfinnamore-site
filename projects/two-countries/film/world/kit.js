@@ -140,6 +140,16 @@ export const CAST = {
   greta: { row: { head: .18, hem: .12, belt: true, hairLen: .04, brim: 0, hood: 'up' }, c: { skin: SK.fair, top: T.deepteal, legs: T.slate, shoes: T.umber, hair: HR.brown } },
   conrad: { row: { build: 1.18, head: .175, hem: .3, belt: true, brim: -1 }, c: { skin: SK.tan, top: T.ochre, legs: T.umber, shoes: T.black, hair: HR.brown, hat: T.umber } },
   minna: { row: { build: .95, head: .19, hem: .32, hairLen: .08, brim: -1 }, c: { skin: SK.fair, top: T.teal, legs: T.umber, shoes: T.black, hair: HR.brown, pack: T.umber, hat: T.gold } },
+  vera: { row: { build: .98, head: .18, hem: .3, hood: 'down', hairLen: .08, drape: { ramp: 'cloak', length: 'knee' } }, c: { skin: SK.deep, top: T.cream, legs: T.umber, shoes: T.black, hair: HR.dark, cloak: T.rust } },
+  lena: { row: { head: .185, hem: .4, skirtHem: .1, hairLen: .1 }, c: { skin: SK.deep, top: T.wine, skirt: T.ochre, legs: T.umber, shoes: T.black, hair: HR.dark } },
+  prue: { row: { head: .185, hem: .4, skirtHem: .1, hairLen: .04, belt: true }, c: { skin: SK.tan, top: T.wine, skirt: T.umber, legs: T.umber, shoes: T.black, hair: HR.brown } },
+  winnie: { row: { head: .185, hem: .4, skirtHem: .12, hairLen: .12 }, c: { skin: SK.tan, top: T.ochre, skirt: T.wine, legs: T.umber, shoes: T.black, hair: HR.dark } },
+  clara: { row: { head: .185, hem: .4, skirtHem: .1, hairLen: .14 }, c: { skin: SK.tan, top: T.crimson, skirt: T.umber, legs: T.umber, shoes: T.black, hair: HR.brown } },
+  giles: { row: { build: 1.02, head: .18, hem: .34, belt: true }, c: { skin: SK.tan, top: T.rust, legs: T.umber, shoes: T.black, hair: HR.brown } },
+  tove: { row: { head: .185, hem: .34, hairLen: .12, belt: true }, c: { skin: SK.fair, top: T.deepteal, legs: T.umber, shoes: T.black, hair: HR.brown } },
+  oldasta: { row: { build: .95, head: .185, hem: .16, hairLen: .1, belt: true, skirtHem: .1 }, c: { skin: SK.fair, top: T.teal, skirt: T.deepteal, legs: T.slate, shoes: T.umber, hair: HR.white } },
+  oldcora: { row: { build: 1, head: .18, hem: .32, belt: true, hairLen: .05 }, c: { skin: SK.tan, top: T.crimson, legs: T.umber, shoes: T.black, hair: HR.grey, over: T.ochre } },
+  oldelna: { row: { build: .92, head: .19, hem: .24, skirtHem: .12, hairLen: .08 }, c: { skin: SK.fair, top: T.cream, skirt: T.sea, legs: T.umber, shoes: T.umber, hair: HR.white } },
   cyrus: { row: { build: 1.05, head: .18, hem: .32, hood: 'up', drape: { ramp: 'cloak', length: 'knee' } }, c: { skin: SK.deep, top: T.cream, legs: T.umber, shoes: T.black, hair: HR.dark, cloak: T.rust } },
 };
 const pick = (a, n) => a[Math.abs(n) % a.length];
