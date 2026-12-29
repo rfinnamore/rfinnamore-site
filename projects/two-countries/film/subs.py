@@ -2,6 +2,8 @@
 usage: subs.py <folder of voiced lines> [short]  -> phrases.json, subs.srt, world/subs.js (or short-…)"""
 import json, re, sys, os, numpy as np, soundfile as sf
 H = os.path.dirname(os.path.abspath(__file__)); D = sys.argv[1]; SH = 'short-' if len(sys.argv) > 2 else ''; L = [l for l in json.load(open(f'{H}/{SH}timing.json')) if 'text' in l]
+WORDS = {f'{int(k):03d}': v for k, v in json.load(open(D + '/words.json')).items()} if os.path.exists(D + '/words.json') else None
+if WORDS: from align import words as spoken
 def pauses(a, sr):
     n = int(sr * .01); e = np.sqrt(np.convolve(a ** 2, np.ones(n * 2) / (n * 2), 'same')[::n]); q = e < max(.006, e.max() * .04); r = []; s = None
     for i, v in enumerate(list(q) + [False]):
@@ -13,6 +15,11 @@ def pauses(a, sr):
 W = lambda s: sum({'0': 3, '1': 3, '2': 3, '3': 3, '4': 3, '5': 3, '6': 3, '7': 3, '8': 3, '9': 3, ' ': .6}.get(c, 1) for c in s)
 def times(text, wav):
     """[(phrase, start, end)] for the phrases between punctuation"""
+    if WORDS: # exact, from align.py
+        ph = [x for x in re.split(r'(?<=[.,?!…:;]) ', text) if x]; o = []; k = 0
+        for p in ph: n = len(spoken(p)); o.append((p, WORDS[wav[-7:-4]][k][1], WORDS[wav[-7:-4]][k + n - 1][2])); k += n
+        assert k == len(WORDS[wav[-7:-4]]), text
+        return o
     a, sr = sf.read(wav); P = pauses(a, sr); d = len(a) / sr; t0 = P[0][1] if P and P[0][0] < .05 else 0; t1 = P[-1][0] if P and P[-1][1] > d - .06 else d
     P = [p for p in P if p[0] > t0 + .1 and p[1] < t1 - .02]; ph = [x for x in re.split(r'(?<=[.,?!…:;]) ', text) if x]; n = len(ph)
     if n == 1: return [(ph[0], t0, t1)]
@@ -46,9 +53,14 @@ def times(text, wav):
 MAX = 40 if SH else 38; out = []; subs = []
 for l in L:
     T = times(l['text'], f"{D}/{l['i']:03d}.wav"); out.append({'i': l['i'], 'who': l['who'], 'ph': [[p, round(l['t'] + a, 2), round(l['t'] + b, 2)] for p, a, b in T]})
-    words = []
+    words = []; k = 0
     for p, a, b in T:
-        ws = p.split(); w = np.cumsum([0] + [W(x) + .6 for x in ws]); w = w / w[-1] * (b - a) + a; words += [(x, w[i], w[i + 1], i == len(ws) - 1) for i, x in enumerate(ws)]
+        ws = p.split(); w = np.cumsum([0] + [W(x) + .6 for x in ws]); w = w / w[-1] * (b - a) + a
+        if WORDS: # a word stands from its own start to the next one's
+            q = WORDS[f"{l['i']:03d}"]; w = []
+            for x in ws: w.append(q[min(k, len(q) - 1)][1]); k += len(spoken(x))
+            w.append(b)
+        words += [(x, w[i], w[i + 1], i == len(ws) - 1) for i, x in enumerate(ws)]
     # phrases join while they fit and no sentence ends; one that is too long is cut into even parts
     groups = []; cur = []; txt = lambda ws: ' '.join(x[0] for x in ws)
     for x in words:
