@@ -1,4 +1,5 @@
 // What stands on the picture: name cards with a family line, years, counters, captions. Exact colours, whole px.
+import { portrait, crack } from './portrait.js'; let FACE_RUNS;
 import { draw, measure, scaleFont, FONT_UI, FONT_BOLD, FONT_TINY } from './engine/ui/font.js';
 const U2 = scaleFont(FONT_UI, 2), B2 = scaleFont(FONT_BOLD, 2), B3 = scaleFont(FONT_BOLD, 3), B4 = scaleFont(FONT_BOLD, 4), B5 = scaleFont(FONT_BOLD, 5), INK = 0x14121c, PAPER = 0xf6ead0, C = { O: 0x58b8a8, C: 0xe88848, N: 0xf4d078 };
 let FW = 480, FH = 270, CX = 240;
@@ -19,8 +20,17 @@ const KIND = {
   tag(ui, name, role, x, y, side) { draw(ui, name, x, y, { font: FONT_BOLD, color: PAPER, align: 'center' }); draw(ui, role, x, y + 12, { color: C[side], align: 'center' }); },
   bar(ui, y, h) { ui.rect(0, y, 480, h, INK, .9); },
   swatch(ui, cols, x, y, w = 18, h = 14) { cols.forEach((c, i) => ui.rect(x + i * w, y, w, h, c)); },
+  /** the thumbnail's split face, and a wash of colour over part of the picture */
+  face(ui, o) { (FACE_RUNS ??= portrait(o)).forEach(([x, y, n, c]) => ui.rect(x, y, n, 1, c)); },
+  crack(ui, cx) { crack(FH, (x, y, c) => ui.rect(cx + x, y, 1, 1, c)); },
+  wash(ui, x, y, w, h, c, a) { ui.rect(x, y, w, h, c, a); },
+  /** a computer's question box, and the arrow about to answer it: px of n */
+  ask(ui, title, words, x, y, w, h) { ui.rect(x + 5, y + 5, w, h, INK, .55); ui.rect(x - 3, y - 3, w + 6, h + 6, INK); ui.rect(x, y, w, h, 0xe8e0d0); ui.rect(x, y, w, 2, 0xffffff); ui.rect(x, y, 2, h, 0xffffff); ui.rect(x, y + h - 2, w, 2, 0x9c9488); ui.rect(x + w - 2, y, 2, h, 0x9c9488);
+    ui.rect(x + 4, y + 4, w - 8, 24, 0xc82820); draw(ui, title, x + 11, y + 8, { font: B2, color: PAPER }); draw(ui, 'X', x + w - 15, y + 8, { font: B2, color: PAPER, align: 'center' }); draw(ui, words, x + (w >> 1), y + 40, { font: B5, color: 0xd82818, outline: INK, align: 'center' });
+    [['YES', 0xffd860], ['NO', 0xc8c0b0]].forEach(([s, c], i) => { const bw = (w - 48) >> 1, bx = x + 16 + i * (bw + 16), by = y + h - 50; ui.rect(bx - 2, by - 2, bw + 4, 40, INK); ui.rect(bx, by, bw, 36, c); ui.rect(bx, by, bw, 3, 0xffffff, .6); ui.rect(bx, by + 33, bw, 3, INK, .3); draw(ui, s, bx + (bw >> 1), by + 7, { font: B3, color: INK, align: 'center' }); }); },
+  arrow(ui, x, y, n) { ['#', '##', '#.#', '#..#', '#...#', '#....#', '#.....#', '#......#', '#.......#', '#........#', '#.....#####', '#..#..#', '#.# #..#', '##  #..#', '#    #..#', '     #..#', '      ##'].forEach((r, j) => [...r].forEach((c, i) => c !== ' ' && ui.rect(x + i * n, y + j * n, n, n, c === '#' ? INK : 0xffffff))); },
   /** a thumbnail's words: few and huge */
-  shout(ui, s, x, y, n, color = PAPER) { draw(ui, s, x, y, { font: n === 5 ? B5 : n === 4 ? B4 : B3, color, outline: INK, align: 'center' }); },
+  shout(ui, s, x, y, n, color = PAPER) { draw(ui, s, x, y, { font: n === 5 ? B5 : n === 4 ? B4 : n === 2 ? B2 : B3, color, outline: INK, align: 'center' }); },
   split(ui, x) { ui.rect(x - 2, 0, 4, 270, INK); },
   dim(ui, a = .5) { ui.rect(0, 0, FW, FH, INK, a); },
   table(ui, head, rows, x, y, cols) { const w = cols.reduce((a, b) => a + b, 0) + 16; panel(ui, x, y, w, rows.length * 17 + 30, C.N); let cx = x + 10; head.forEach((h, i) => { draw(ui, h, i ? cx + cols[i] - 8 : cx, y + 9, { font: FONT_BOLD, color: C.N, align: i ? 'right' : 'left' }); cx += cols[i]; });

@@ -44,4 +44,4 @@ Description: Year 117. Four days of food left. Would you have stayed? One run of
 
 # Notes
 - Subtitles: upload `film/subs.srt` with the video and `film/short-subs.srt` with the Short.
-- Thumbnails: `thumbnail-A-border.png` and `thumbnail-B-four-days.png`, for the A/B test.
+- Thumbnails: `thumbnail-C-who-starves.png` first, against `thumbnail-D-delete.png` in the A/B test. The earlier pair, `thumbnail-A-border.png` and `thumbnail-B-four-days.png`, is kept as spares.
