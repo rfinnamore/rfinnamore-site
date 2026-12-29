@@ -22,8 +22,9 @@ def go(j):
     for k in range(5):
         try: b = urllib.request.urlopen(q, timeout=180).read(); break
         except urllib.error.HTTPError as e:
-            if e.code not in (429, 500, 502, 503) or k == 4: return f'{f} {e.code} {e.read()[:200]}'
-            time.sleep(3 * (k + 1))
+            t = e.read(); busy = b'in_flight' in t # credit held for requests still settling
+            if not (busy or e.code in (429, 500, 502, 503)) or k == 4: return f'{f} {e.code} {t[:200]}'
+            time.sleep(125 if busy else 3 * (k + 1))
     open(f + '.mp3', 'wb').write(b); subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f + '.mp3', '-ar', '44100', '-ac', '1', f + '.wav'], check=True); open(f + '.tag', 'w').write(tag)
-with ThreadPoolExecutor(5) as p: bad = [r for r in p.map(go, jobs) if r]
+with ThreadPoolExecutor(int(os.environ.get("AT_ONCE", 5))) as p: bad = [r for r in p.map(go, jobs) if r]
 print('voiced', len(jobs) - len(bad)); [print('FAILED', b) for b in bad]; sys.exit(bool(bad))
