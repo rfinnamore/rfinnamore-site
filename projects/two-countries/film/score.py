@@ -97,7 +97,7 @@ for s in FILM:
         if not isinstance(u[0], (int, float)): continue
         t, k, r = a + u[0], u[2], u[3:]
         if k in ('label', 'big') and u[0] > 0: put(fx, t, blip(), .05)
-        if k == 'crowd' and u[0] < 5: [put(fx, t + j * .08, pulse('E6', .02, .5, .02), .03) for j in range(20)]
+        if k == 'crowd' and len(r) < 5: [put(fx, t + j * .08, pulse('E6', .02, .5, .02), .03) for j in range(20)]
         if k == 'grid': [put(fx, t + j * .066, pulse('C6', .02, .5, .02), .03) for j in range(25)]; put(fx, t + 2.4, pulse('D3', .5, .25, .2), .10)
         if k == 'strike': put(fx, t + r[3], band(rng.standard_normal(9000), 1500, 6000) * env(9000, .01, .05), .22)
         if k == 'print': [put(fx, t + j * .07, pulse('A5', .015, .5, .02), .03) for j in range(16)]; put(fx, t + 1.2, drum(), .3)

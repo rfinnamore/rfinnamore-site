@@ -9,3 +9,7 @@
 - **People:** one body kit, each lead with their own outline (hood, hat and pack, long robe, cloak, apron) and one main colour.
 - **Drawing a shot:** `node ~/.claude/skills/pixelcore/scripts/preview.mjs main.js --params shot=s01 --t 1 --out shots/s01.png`
 - **Engine:** `engine/` is pixelcore 0.4.0 (MIT, see `engine/LICENSE`). It has its own renderer and camera, so PixiJS isn't used.
+- **Moving shots:** `film.js` holds the timed shots (`from`, `to` in film seconds). People step on twos (12 poses a second) and the picture runs at 24. The camera pans and cuts; it never scales, so pixels stay square.
+- **Choices:** the narrator is voice A. Thumbnails A and B go to an A/B test.
+- **Making the film**, from `film/`: `subs.py <voiced lines>` times the subtitles; `look.sh out.png f01@1.5 g05@2` previews moments; `node render.mjs <clips> [shots]` draws clips, all of them or only the shots named; `score.py <voiced lines> <from> <to> out.wav` writes music, effects and voice; `join.sh <clips> <shot prefix> out.wav out.mp4` joins them.
+- **Sound:** everything but the voice is made from code. The music is gone before Asta speaks in year 117, and stays gone until the harvest fails.

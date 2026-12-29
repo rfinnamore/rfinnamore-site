@@ -81,7 +81,7 @@ function air(ui, t, cx, cy) {
   const h = (i, k) => valueNoise(i * 7.7, k, 3);
   if (river) for (let i = 0; i < (S.glints ?? 26); i++) { const sp = 7 + h(i, 1) * 9, y = TOP + 6 + ((i * 41.3 + t * sp) % (WH - TOP - 6)), w = river.w(y) - 4; if (w < 2) continue; const x = river.at(0, y) + (h(i, 2) - .5) * 1.7 * w, on = Math.sin(t * 2 + i * 2.1); if (on > -.2) ui.rect(Math.round(x), Math.round(y), 2 + Math.round(w * .12 * h(i, 4)), 1, 0xe4f8f0, .3 + .35 * on); }
   if (S.rain) for (let i = 0; i < S.rain; i++) { const k = h(i, 1), x = (i * 97.3 + t * 60) % W, y = (i * 53.1 + t * 300) % H, n = 4 + Math.round(k * 5); ui.rect(cx + Math.round(x), cy + Math.round(y), 1, n, k > .6 ? 0xc4dce0 : 0x84a4b0, k > .6 ? .6 : .4); }
-  if (S.dust) for (let i = 0; i < S.dust; i++) { const k = h(i, 1), x = (i * 83.7 + t * (18 + k * 34)) % (W + 20) - 10, y = TOP + (i * 29.3 % (H - TOP)) + Math.sin(t * 1.3 + i) * 4; ui.rect(cx + Math.round(x), cy + Math.round(y), k > .7 ? 3 : 2, 1, 0xf4dca4, .22 + .3 * k); }
+  if (S.dust) for (let i = 0; i < S.dust * 2; i++) { const k = h(i, 1), x = (i * 83.7 + t * (24 + k * 60)) % (W + 20) - 10, y = TOP + (i * 29.3 % (H - TOP)) + Math.sin(t * 1.3 + i) * 4; ui.rect(cx + Math.round(x), cy + Math.round(y), k > .8 ? 11 : k > .4 ? 6 : 3, 1, k > .4 ? 0xfff6dc : 0x9c7040, .35 + .35 * k); }
   for (let i = 0; i < (S.birds ?? 0); i++) { const x = (i * 37 + (S.birdx ?? 40) + t * (15 + i % 3)) % (W + 60) - 30, y = 28 + i * 7 % 23 + Math.sin(t * .7 + i) * 3, f = Math.floor(t * 7 + i * 1.7) % 4, d = f === 0 ? -1 : f === 2 ? 1 : 0, X = cx + Math.round(x), Y = Math.round(y); ui.rect(X - 2, Y + d, 2, 1, 0x28304c, .85); ui.rect(X, Y, 1, 1, 0x28304c, .85); ui.rect(X + 1, Y + d, 2, 1, 0x28304c, .85); }
   if (S.border) { const [a, b] = S.border, gone = t > b; if (!gone || (t < b + .9 && Math.floor(t * 9) % 2)) for (let y = TOP + 4; y < WH; y += 9) { const x = Math.round(river.at(0, y)); ui.rect(x - 1, y, 3, 6, gone ? 0xffffff : 0xff5a48, .95); } }
   if (S.sway) for (const z of (S.zones ?? []).filter((z) => z.crop === 'wheat' && !z.dry)) for (let i = 0; i < z.at[2] * z.at[3] / 90; i++) { const [a, b] = at(z.at[0], z.at[1]), u = h(i, 7) * z.at[2], v = h(i, 9) * z.at[3], on = Math.sin(t * 2.2 - (u + v) * .06); if (on > .55) { const [x, y] = V.pt(a + u, b + v, 9); ui.rect(Math.round(x), Math.round(y), 2, 1, 0xfff0a8, .7); } }
@@ -108,7 +108,7 @@ const scene = (app) => ({
     air(ui, t, cx, cy);
     for (const f of S.flames ?? []) flame(ui, f[0], f[1], f[2] ?? 14, f[3] ?? 18, t);
     for (const [x, y, n = 6] of S.smoke ?? []) for (let i = 0; i < n * 3; i++) { const k = i / n / 3, q = valueNoise(i * 1.3 + t, 4, 2); ui.rect(Math.round(x + k * 14 + (q - .5) * 8), Math.round(y - k * 34), 2 + Math.round(k * 4), 2, 0xd8d0c8, .34 * (1 - k)); }
-    overlay(ui0, S.ui ?? [], t); if (S.from !== undefined) subtitle(ui0, SUBS, START + t); },
+    overlay(ui0, S.ui ?? [], t); if (S.from !== undefined) subtitle(ui0, SUBS, START + t, S.tag); },
   inspect: () => ({ shot: id }), boxes: () => people.map(({ p }, i) => ({ name: 'p' + i, x: p.x - 12, y: p.y - (p.size ?? S.size ?? 34), w: 24, h: p.size ?? S.size ?? 34 })),
 });
 const app = await createApp({ canvas: document.getElementById('view'), width: W, height: H, seed: 7, rendererOptions: { depth: stack.depth }, scenes: { main: scene }, initial: 'main' });

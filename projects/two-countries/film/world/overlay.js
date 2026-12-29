@@ -28,7 +28,7 @@ const tiny = (ui, x, y, c, a = 1) => ICON.forEach((b, j) => { for (let i = 0; i 
 /** what moves by itself: t = seconds since it came up */
 const LIVE = {
   /** two crowds of n fill up; hungry: how many of each go out, from when */
-  crowd(ui, t, n, hungry = 0, when = 0) { [['OSTREL', 'O', 24], ['CALDER', 'C', 252]].forEach(([s, c, x]) => { panel(ui, x, 40, 204, 150, C[c]); const k = Math.min(n, Math.floor(t / 1.6 * n)); draw(ui, s, x + 10, 49, { font: B2, color: C[c] }); draw(ui, String(k), x + 194, 49, { font: B2, color: PAPER, align: 'right' });
+  crowd(ui, t, n, hungry = 0, when = 0, full = 0) { [['OSTREL', 'O', 24], ['CALDER', 'C', 252]].forEach(([s, c, x]) => { panel(ui, x, 40, 204, 150, C[c]); const k = full ? n : Math.min(n, Math.floor(t / 1.6 * n)); draw(ui, s, x + 10, 49, { font: B2, color: C[c] }); draw(ui, String(k), x + 194, 49, { font: B2, color: PAPER, align: 'right' });
     for (let i = 0; i < k; i++) { const out = hungry && t > when && (i * 37 + 11) % n < hungry * Math.min(1, (t - when) / 1); tiny(ui, x + 10 + (i % 15) * 12.4 | 0, 76 + Math.floor(i / 15) * 11, out ? 0xe05038 : C[c]); } }); },
   /** a hundred years, four of them bad */
   grid(ui, t) { panel(ui, 106, 34, 268, 154, C.N); for (let i = 0; i < 100; i++) { const bad = [17, 42, 68, 91].includes(i), on = i < t * 60, x = 140 + (i % 20) * 10, y = 48 + Math.floor(i / 20) * 19; if (on) ui.rect(x, y, 8, 15, bad && t > 2.4 ? 0xe05038 : 0x74b050); }
@@ -55,6 +55,6 @@ export function overlay(ui, list, t = 0) { for (const row of list) {
   const dy = Math.max(0, 5 - Math.floor((t - a) * 24) * 2); KIND[k](dy ? { rect: (x, y, ...q) => ui.rect(x, y + dy, ...q), bitmap: (p, w, h, x, y, ...q) => ui.bitmap(p, w, h, x, y + dy, ...q) } : ui, ...arg); } }
 const SIDE = { ASTA: 'O', AUD: 'O', HALE: 'O', SIV: 'O', CORA: 'C', DELIA: 'C', MARCUS: 'C', GILES: 'C', EFFIE: 'C' };
 /** the words being said, one line at a time, twice the size of the small print */
-export function subtitle(ui, subs, T) { const s = subs.find(([a, b]) => T >= a && T < b); if (!s) return; const [, , text, who] = s, name = who.replace('*', ''), side = SIDE[name], w = measure(text, U2);
-  ui.rect(240 - (w >> 1) - 7, 243, w + 14, 21, INK, .84); if (side) { const tag = name + (who.endsWith('*') ? ' (THINKING)' : ''), tw = measure(tag, FONT_BOLD) + 10; ui.rect(240 - (w >> 1) - 7, 230, tw, 13, C[side]); draw(ui, tag, 240 - (w >> 1) - 2, 233, { font: FONT_BOLD, color: INK }); }
+export function subtitle(ui, subs, T, end) { const s = subs.find(([a, b]) => T >= a && T < b); if (!s) return; const [, , text, who] = s, name = who.replace('*', ''), side = SIDE[name], w = measure(text, U2);
+  ui.rect(240 - (w >> 1) - 7, 243, w + 14, 21, INK, .84); if (side) { const tag = name + (who.endsWith('*') ? ' (THINKING)' : ''), tw = measure(tag, FONT_BOLD) + 10, x = end === 'right' ? 247 + (w >> 1) - tw : 240 - (w >> 1) - 7; ui.rect(x, 230, tw, 13, C[side]); draw(ui, tag, x + 5, 233, { font: FONT_BOLD, color: INK }); }
   draw(ui, text, 240, 246, { font: U2, color: side ? C[side] : PAPER, align: 'center' }); }
