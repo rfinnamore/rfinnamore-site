@@ -1,14 +1,22 @@
 // One page for every shot of the film: ?shot=<id>. The shots are data (shots.js), the things are the kit (kit.js).
-import { createApp, setFrame, setStyle, withUrlEnv, bakeScene, layerStack, keyLight, mergeEnv, hexToLinear, rampFrom, skyGradient, Plate, starField, createSlantView, createYSort, valueNoise, bakeOcclusion, paintSurfaces, Z } from './engine/pixelcore.js';
+import './frame.js'; // first: the kit sizes itself by the frame
+import { createApp, setStyle, withUrlEnv, bakeScene, layerStack, keyLight, mergeEnv, hexToLinear, rampFrom, skyGradient, Plate, starField, createSlantView, createYSort, valueNoise, bakeOcclusion, paintSurfaces, Z } from './engine/pixelcore.js';
 import { paintLobes } from './engine/lobes.js';
 import { mottled } from './engine/lobes/mottled.js';
 import { RAMP, BUILD, CAST, M, folk, person, place, tree, ground, crop } from './kit.js';
 import { SHOTS } from './shots.js';
-import { overlay } from './overlay.js';
+import { FILM } from './film.js';
+import { SUBS } from './subs.js';
+import { overlay, subtitle } from './overlay.js';
 
-const W = 480, H = 270; setFrame(W, H); setStyle({ seed: 7 });
+const W = 480, H = 270; setStyle({ seed: 7 });
+for (const f of FILM) SHOTS[f.id] = f;
 const id = new URLSearchParams(globalThis.location?.search ?? '').get('shot') ?? Object.keys(SHOTS)[0];
 const S = typeof SHOTS[id] === 'function' ? SHOTS[id]() : SHOTS[id]; if (!S) throw new Error('no shot ' + id);
+const [WW, WH] = S.world ?? [W, H], START = S.from ?? 0;
+/** a value along keys [[t, a, b…], …]: straight between them, soft at both ends of a move */
+const along = (keys, t, soft = true) => { let i = 0; while (i < keys.length - 1 && t >= keys[i + 1][0]) i++; const p = keys[i], q = keys[i + 1]; if (!q || t <= p[0]) return p.slice(1); let k = (t - p[0]) / (q[0] - p[0]); if (soft) k = k < .5 ? 2 * k * k * (1 - .0) : 1 - 2 * (1 - k) * (1 - k); return p.slice(1).map((v, j) => v + (q[j + 1] - v) * k); };
+const camAt = (t) => (S.cam ? along(S.cam, t, S.soft ?? false).map(Math.round) : [0, 0]);
 const lin = hexToLinear, ramp = rampFrom;
 
 const MOOD = {
@@ -46,8 +54,8 @@ const stages = [
   { name: 'ground', paint(c) { const L = c.layers[PLAY];
     if (m.inside) { // turn 0: one back wall across the picture, a floor of boards before it
       const wy = S.wallY ?? 128, [, wb] = at(0, wy); ground(L, V, { top: 0, seed: 3, zones: [{ kind: 'floor', dir: 'b', poly: [[-900, -900], [900, -900], [900, 900], [-900, 900]] }] });
-      const wall = S.wall ?? 'plaster', put = (rows, x) => place(L, V, rows, [x, wb]); put([{ kind: 'box', at: [-10, -6, 500, 0], h: 150, material: wall }], 0);
-      put([{ kind: 'box', at: [-10, 0, 500, 2], h: [0, 5], material: 'beam' }, { kind: 'box', at: [-10, 0, 500, 3], h: [86, 92], material: 'beam' }], 0);
+      const wall = S.wall ?? 'plaster', put = (rows, x) => place(L, V, rows, [x, wb]); put([{ kind: 'box', at: [-10, -6, WW + 20, 0], h: 150, material: wall }], 0);
+      put([{ kind: 'box', at: [-10, 0, WW + 20, 2], h: [0, 5], material: 'beam' }, { kind: 'box', at: [-10, 0, WW + 20, 3], h: [86, 92], material: 'beam' }], 0);
       for (const x of S.posts ?? [8, 118, 236, 354, 464]) put([{ kind: 'box', at: [0, 0, 7, 3], h: [0, 150], material: 'beam' }], x);
       for (const [x, lit] of S.windows ?? []) put([{ kind: 'box', at: [0, 0, 40, 2], h: [38, 76], material: 'beam' }, { kind: 'opening', face: 'b+', at: [3, 3, 18, 35], deep: 1, material: 'beam', back: lit ? 'glow' : 'nightpane' }, { kind: 'opening', face: 'b+', at: [22, 3, 37, 35], deep: 1, material: 'beam', back: lit ? 'glow' : 'nightpane' }], x);
       return; }
@@ -65,24 +73,42 @@ const ENV = withUrlEnv(stack.apply(mergeEnv(base, keyLight({ azimuth: m.az, elev
 const order = createYSort((it) => it.row, V.floor.z, { rise: true });
 
 /** nobody stands in a strict profile: a third of the way round to us */
-const turned = (d) => (d < 0 || d > 180 ? d : d < 90 ? Math.max(d, 38) : Math.min(d, 142));
+const turned = (d, walk) => { const lo = walk ? 18 : 38; return d < 0 || d > 180 ? d : d < 90 ? Math.max(d, lo) : Math.min(d, 180 - lo); };
 function flame(ui, x, y, w, h, t) { const T = [0xb8381c, 0xf07028, 0xffb03c, 0xfff0a0]; T.forEach((c, i) => { const k = 1 - i * .24, ww = w * k; for (let dx = -ww / 2; dx <= ww / 2; dx++) { const n = valueNoise((dx + i * 9) * .35, t * 5 + 3, 6), hh = h * k * (1 - (dx / (ww / 2 + 1)) ** 2) * (.55 + n * .75); ui.rect(Math.round(x + dx), Math.round(y - hh), 1, Math.max(1, Math.round(hh)), c, 1); } }); }
 
+/** what drifts, falls and glints: drawn over the picture in world px */
+function air(ui, t, cx, cy) {
+  const h = (i, k) => valueNoise(i * 7.7, k, 3);
+  if (river) for (let i = 0; i < (S.glints ?? 26); i++) { const sp = 7 + h(i, 1) * 9, y = TOP + 6 + ((i * 41.3 + t * sp) % (WH - TOP - 6)), w = river.w(y) - 4; if (w < 2) continue; const x = river.at(0, y) + (h(i, 2) - .5) * 1.7 * w, on = Math.sin(t * 2 + i * 2.1); if (on > -.2) ui.rect(Math.round(x), Math.round(y), 2 + Math.round(w * .12 * h(i, 4)), 1, 0xe4f8f0, .3 + .35 * on); }
+  if (S.rain) for (let i = 0; i < S.rain; i++) { const k = h(i, 1), x = (i * 97.3 + t * 60) % W, y = (i * 53.1 + t * 300) % H, n = 4 + Math.round(k * 5); ui.rect(cx + Math.round(x), cy + Math.round(y), 1, n, k > .6 ? 0xc4dce0 : 0x84a4b0, k > .6 ? .6 : .4); }
+  if (S.dust) for (let i = 0; i < S.dust; i++) { const k = h(i, 1), x = (i * 83.7 + t * (18 + k * 34)) % (W + 20) - 10, y = TOP + (i * 29.3 % (H - TOP)) + Math.sin(t * 1.3 + i) * 4; ui.rect(cx + Math.round(x), cy + Math.round(y), k > .7 ? 3 : 2, 1, 0xf4dca4, .22 + .3 * k); }
+  for (let i = 0; i < (S.birds ?? 0); i++) { const x = (i * 37 + (S.birdx ?? 40) + t * (15 + i % 3)) % (W + 60) - 30, y = 28 + i * 7 % 23 + Math.sin(t * .7 + i) * 3, f = Math.floor(t * 7 + i * 1.7) % 4, d = f === 0 ? -1 : f === 2 ? 1 : 0, X = cx + Math.round(x), Y = Math.round(y); ui.rect(X - 2, Y + d, 2, 1, 0x28304c, .85); ui.rect(X, Y, 1, 1, 0x28304c, .85); ui.rect(X + 1, Y + d, 2, 1, 0x28304c, .85); }
+  if (S.border) { const [a, b] = S.border, gone = t > b; if (!gone || (t < b + .9 && Math.floor(t * 9) % 2)) for (let y = TOP + 4; y < WH; y += 9) { const x = Math.round(river.at(0, y)); ui.rect(x - 1, y, 3, 6, gone ? 0xffffff : 0xff5a48, .95); } }
+  if (S.sway) for (const z of (S.zones ?? []).filter((z) => z.crop === 'wheat' && !z.dry)) for (let i = 0; i < z.at[2] * z.at[3] / 90; i++) { const [a, b] = at(z.at[0], z.at[1]), u = h(i, 7) * z.at[2], v = h(i, 9) * z.at[3], on = Math.sin(t * 2.2 - (u + v) * .06); if (on > .55) { const [x, y] = V.pt(a + u, b + v, 9); ui.rect(Math.round(x), Math.round(y), 2, 1, 0xfff0a8, .7); } }
+}
+
 const scene = (app) => ({
-  camera: { x: 0, y: 0 },
-  enter() { const baked = bakeScene({ layers: LAYERS, stages, view: [W, H], size: [W, H], seed: 7 }); app.renderer.setEnvironment(ENV); app.setLayers(baked); },
+  camera: { x: 0, y: 0, interp(_, out) { [out.x, out.y] = camAt(app.renderer?.time ?? 0); } },
+  enter() { const baked = bakeScene({ layers: LAYERS, stages, view: [W, H], size: [WW, WH], seed: 7 }); app.renderer.setEnvironment(ENV); app.setLayers(baked); },
   render(r) {
-    for (const l of S.lamps ?? []) r.addLight({ x: l[0], y: l[1], color: lin(l[3] ?? 0xffb060), intensity: l[4] ?? 1, radius: l[2] ?? 90, kind: 'point', soft: true, lift: l[5] ?? 14 });
-    const items = people.map(({ p, R }) => { const [a, b] = at(p.x, p.y); return { row: V.row(a, b), draw(rr) {
-      R.heading = turned(p.face ?? 0) * Math.PI / 180; R.set(p.legs ?? 'stand', p.stride ?? .12); for (const g of p.do ? [p.do].flat() : []) R.set(g, p.amt ?? 1, { aim: p.aim, side: p.arm ?? 1 });
-      Object.assign(R.pose, p.pose ?? {}); R.build(); R.draw(rr, p.x, p.y); } }; });
+    for (const l of S.lamps ?? []) r.addLight({ x: l[0], y: l[1], color: lin(l[3] ?? 0xffb060), intensity: (l[4] ?? 1) * (l[6] ? 1 + l[6] * (valueNoise(Math.floor(r.time * 12) * .55, l[0], 4) - .5) : 1), radius: l[2] ?? 90, kind: 'point', soft: true, lift: l[5] ?? 14 });
+    const t = r.time, tq = Math.floor(t * 12 + 1e-4) / 12; // people move on twos
+    const items = people.map(({ p, R }, i) => { const now = { ...p }; let act0 = 0, was = null; for (const [t0, v] of p.acts ?? []) if (t >= t0) { was = now.do; Object.assign(now, v); act0 = t0; }
+      let x = p.x, y = p.y, walk = false, dist = 0;
+      if (p.path) { [x, y] = along(p.path, t, false).map(Math.round); const [x2, y2] = along(p.path, tq + .1, false), [x1, y1] = along(p.path, tq, false); walk = Math.hypot(x2 - x1, y2 - y1) > .15; if (walk) { const [xs, ys] = p.path[0].slice(1), [xn, yn] = along(p.path, tq, false); dist = Math.hypot(xn - xs, yn - ys); now.face = x2 >= x1 ? 0 : 180; } }
+      if (now.gone) return null;
+      const [a, b] = at(x, y), sz = p.size ?? S.size ?? 34; return { row: V.row(a, b), draw(rr) {
+      R.heading = turned(now.face ?? 0, walk) * Math.PI / 180; R.set(walk ? 'walk' : now.legs ?? 'stand', walk ? (dist / (sz * (p.kid ? .5 : .72)) + i * .37) % 1 : now.stride ?? .12);
+      const beat = Math.sin((tq * (now.do === 'clap' ? 2.4 : .8) + i * .31) * 6.283), k = (now.amt ?? 1) * (p.acts && act0 ? Math.min(1, (tq - act0 + .083) * 4) : 1); for (const g of now.do ? [now.do].flat() : []) R.set(g, k, { aim: now.aim, side: now.arm ?? 1, beat });
+      Object.assign(R.pose, now.pose ?? {}); R.pose.breath = Math.sin(tq * 1.9 + i * 1.7); R.pose.blink = (tq + i * 1.13) % 3.7 < .1 ? 1 : 0; if (now.talk) R.pose.nod = (now.pose?.nod ?? 0) + .07 * Math.max(0, Math.sin(tq * 9)) * (Math.sin(tq * 2.3) > -.3 ? 1 : 0);
+      R.build(); R.draw(rr, x, y); } }; }).filter(Boolean);
     order.draw(r, items);
-    if (S.rain) for (let i = 0; i < S.rain; i++) { const k = valueNoise(i * 7.7, 1, 3), x = (i * 97.3 + r.time * 60) % W, y = (i * 53.1 + r.time * 300) % H, n = 4 + Math.round(k * 5); r.ui.rect(Math.round(x), Math.round(y), 1, n, k > .6 ? 0xc4dce0 : 0x84a4b0, k > .6 ? .6 : .4); }
   },
-  drawUi(ui) { const t = app.renderer?.time ?? 0;
+  drawUi(ui0) { const t = app.renderer?.time ?? 0, [cx, cy] = camAt(t), ui = { rect: (x, y, w, h, c, a = 1) => { if (x - cx < W && x - cx + w > 0) ui0.rect(x - cx, y - cy, w, h, c, a); } };
+    air(ui, t, cx, cy);
     for (const f of S.flames ?? []) flame(ui, f[0], f[1], f[2] ?? 14, f[3] ?? 18, t);
     for (const [x, y, n = 6] of S.smoke ?? []) for (let i = 0; i < n * 3; i++) { const k = i / n / 3, q = valueNoise(i * 1.3 + t, 4, 2); ui.rect(Math.round(x + k * 14 + (q - .5) * 8), Math.round(y - k * 34), 2 + Math.round(k * 4), 2, 0xd8d0c8, .34 * (1 - k)); }
-    overlay(ui, S.ui ?? [], t); },
+    overlay(ui0, S.ui ?? [], t); if (S.from !== undefined) subtitle(ui0, SUBS, START + t); },
   inspect: () => ({ shot: id }), boxes: () => people.map(({ p }, i) => ({ name: 'p' + i, x: p.x - 12, y: p.y - (p.size ?? S.size ?? 34), w: 24, h: p.size ?? S.size ?? 34 })),
 });
 const app = await createApp({ canvas: document.getElementById('view'), width: W, height: H, seed: 7, rendererOptions: { depth: stack.depth }, scenes: { main: scene }, initial: 'main' });

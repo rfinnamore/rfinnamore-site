@@ -1,0 +1,2431 @@
+1
+00:00:00,000 --> 00:00:01,750
+Two countries, same land,
+
+2
+00:00:01,750 --> 00:00:03,170
+same weather odds.
+
+3
+00:00:03,580 --> 00:00:04,990
+One shares its food.
+
+4
+00:00:05,540 --> 00:00:07,300
+One lets you keep what you earn.
+
+5
+00:00:07,770 --> 00:00:08,990
+For a hundred years,
+
+6
+00:00:08,990 --> 00:00:11,010
+neither knows the other exists.
+
+7
+00:00:12,540 --> 00:00:13,550
+Then they meet.
+
+8
+00:00:14,050 --> 00:00:15,720
+And ten years after that,
+
+9
+00:00:15,720 --> 00:00:17,940
+I force them to become one country,
+
+10
+00:00:18,270 --> 00:00:19,490
+with no warning,
+
+11
+00:00:19,960 --> 00:00:21,700
+right before the worst drought
+
+12
+00:00:21,700 --> 00:00:23,470
+either of them has ever seen.
+
+13
+00:00:24,030 --> 00:00:25,820
+Quick bit on how this works.
+
+14
+00:00:26,240 --> 00:00:27,860
+Both countries start with a
+
+15
+00:00:27,860 --> 00:00:29,510
+hundred and fifty people.
+
+16
+00:00:29,960 --> 00:00:32,580
+The land's just as good on both sides.
+
+17
+00:00:32,980 --> 00:00:35,580
+The odds of a bad year are the same,
+
+18
+00:00:35,580 --> 00:00:37,030
+four in a hundred.
+
+19
+00:00:37,520 --> 00:00:39,010
+And if you don't get enough to eat,
+
+20
+00:00:39,010 --> 00:00:39,810
+you can die.
+
+21
+00:00:40,350 --> 00:00:41,520
+This is Ostrel.
+
+22
+00:00:41,910 --> 00:00:43,520
+It's our socialist country.
+
+23
+00:00:44,140 --> 00:00:45,810
+Everybody's harvest goes
+
+24
+00:00:45,810 --> 00:00:47,730
+into one big storehouse,
+
+25
+00:00:47,730 --> 00:00:50,020
+and it gets shared out almost evenly.
+
+26
+00:00:50,750 --> 00:00:51,630
+The catch is,
+
+27
+00:00:51,630 --> 00:00:53,140
+I'm assuming that when
+
+28
+00:00:53,140 --> 00:00:54,910
+everything's shared,
+
+29
+00:00:54,910 --> 00:00:57,350
+people work about ten percent less,
+
+30
+00:00:57,350 --> 00:00:59,310
+and new ideas come slower.
+
+31
+00:00:59,900 --> 00:01:01,340
+And this is Calder,
+
+32
+00:01:01,340 --> 00:01:02,660
+our capitalist country.
+
+33
+00:01:03,310 --> 00:01:04,040
+Here,
+
+34
+00:01:04,040 --> 00:01:05,600
+your family keeps whatever
+
+35
+00:01:05,600 --> 00:01:07,000
+your fields grow,
+
+36
+00:01:07,000 --> 00:01:08,890
+and you pass it on to your kids.
+
+37
+00:01:09,410 --> 00:01:10,880
+People work flat out,
+
+38
+00:01:10,880 --> 00:01:12,750
+and they come up with new ideas
+
+39
+00:01:12,750 --> 00:01:15,040
+about one and a half times as often.
+
+40
+00:01:15,650 --> 00:01:17,070
+The catch here is that
+
+41
+00:01:17,070 --> 00:01:18,650
+some barns are full,
+
+42
+00:01:18,650 --> 00:01:19,910
+and some are empty.
+
+43
+00:01:20,460 --> 00:01:21,930
+Everyone you're going
+
+44
+00:01:21,930 --> 00:01:23,140
+to see has a name,
+
+45
+00:01:23,140 --> 00:01:24,590
+a family, a temper,
+
+46
+00:01:24,590 --> 00:01:27,090
+and memories that change what they do.
+
+47
+00:01:27,770 --> 00:01:29,260
+That's mostly just code.
+
+48
+00:01:29,930 --> 00:01:30,980
+But the leaders,
+
+49
+00:01:30,980 --> 00:01:32,280
+the explorers and a few
+
+50
+00:01:32,280 --> 00:01:33,880
+others are played by an AI,
+
+51
+00:01:33,880 --> 00:01:35,580
+and they only know what
+
+52
+00:01:35,580 --> 00:01:37,430
+that person would know.
+
+53
+00:01:38,110 --> 00:01:40,160
+I never used the words socialist
+
+54
+00:01:40,160 --> 00:01:42,270
+or capitalist with any of them.
+
+55
+00:01:42,880 --> 00:01:44,360
+In between the two countries
+
+56
+00:01:44,360 --> 00:01:45,700
+there's a river valley.
+
+57
+00:01:46,290 --> 00:01:48,460
+Good soil, plenty of water,
+
+58
+00:01:48,460 --> 00:01:50,090
+and nobody's farming it.
+
+59
+00:01:50,620 --> 00:01:51,660
+You can probably see
+
+60
+00:01:51,660 --> 00:01:52,780
+where that's going.
+
+61
+00:01:53,380 --> 00:01:55,130
+I did hundreds of practice
+
+62
+00:01:55,130 --> 00:01:56,720
+runs to tune all this,
+
+63
+00:01:57,050 --> 00:01:58,440
+then locked the rules
+
+64
+00:01:58,440 --> 00:01:59,950
+before the real ones.
+
+65
+00:02:00,390 --> 00:02:01,800
+Same with the merger.
+
+66
+00:02:02,330 --> 00:02:03,520
+Oh, and the drought.
+
+67
+00:02:04,100 --> 00:02:05,820
+I put that in on purpose.
+
+68
+00:02:06,290 --> 00:02:08,360
+Somewhere around year 115,
+
+69
+00:02:08,360 --> 00:02:11,410
+the rain stops for four to six years,
+
+70
+00:02:11,410 --> 00:02:14,120
+and nobody in there knows it's coming.
+
+71
+00:02:14,720 --> 00:02:16,730
+There are rules for war as well.
+
+72
+00:02:17,230 --> 00:02:19,990
+Armies, generals, sieges, all of it.
+
+73
+00:02:20,380 --> 00:02:22,270
+Keep that in the back of your mind.
+
+74
+00:02:29,840 --> 00:02:31,450
+So, I'll tell you now,
+
+75
+00:02:31,450 --> 00:02:32,650
+people starve in both
+
+76
+00:02:32,650 --> 00:02:33,880
+of these countries.
+
+77
+00:02:34,280 --> 00:02:35,830
+It just doesn't look the same.
+
+78
+00:02:36,460 --> 00:02:38,150
+Ostrel's first leader is a
+
+79
+00:02:38,150 --> 00:02:39,920
+woman called Greta Aasen,
+
+80
+00:02:40,400 --> 00:02:42,610
+and her explorer is Minna Torvund.
+
+81
+00:02:43,350 --> 00:02:44,530
+Over in Calder,
+
+82
+00:02:44,530 --> 00:02:46,810
+the leader is Conrad Langley,
+
+83
+00:02:46,810 --> 00:02:49,490
+and his explorer is Cyrus Hobbs.
+
+84
+00:02:49,490 --> 00:02:51,500
+You don't have to memorise that,
+
+85
+00:02:51,500 --> 00:02:52,990
+but we are going to meet
+
+86
+00:02:52,990 --> 00:02:54,790
+some of their descendants.
+
+87
+00:02:55,300 --> 00:02:55,870
+Early on,
+
+88
+00:02:55,870 --> 00:02:58,380
+sharing looks like the obvious winner.
+
+89
+00:02:58,950 --> 00:03:00,900
+In the first twenty-seven years,
+
+90
+00:03:00,900 --> 00:03:03,080
+Ostrel loses one person to hunger.
+
+91
+00:03:03,580 --> 00:03:04,030
+One.
+
+92
+00:03:04,440 --> 00:03:06,340
+Calder loses thirty-five.
+
+93
+00:03:06,890 --> 00:03:08,980
+And it's never one big disaster,
+
+94
+00:03:08,980 --> 00:03:10,640
+it's a few people at a time.
+
+95
+00:03:11,280 --> 00:03:13,580
+Even Conrad, who runs the place,
+
+96
+00:03:13,580 --> 00:03:15,230
+loses his son Victor.
+
+97
+00:03:15,680 --> 00:03:17,270
+Then we get to year 28.
+
+98
+00:03:17,860 --> 00:03:19,410
+Ostrel's harvest fails,
+
+99
+00:03:19,410 --> 00:03:21,380
+and the storehouse is empty.
+
+100
+00:03:23,970 --> 00:03:26,550
+And this is the thing about sharing.
+
+101
+00:03:26,550 --> 00:03:27,770
+When it runs out,
+
+102
+00:03:27,770 --> 00:03:29,650
+it runs out for everybody.
+
+103
+00:03:29,650 --> 00:03:31,590
+A third of the country goes
+
+104
+00:03:31,590 --> 00:03:33,340
+hungry at the same time,
+
+105
+00:03:33,340 --> 00:03:34,730
+and there's no rich
+
+106
+00:03:34,730 --> 00:03:36,480
+neighbour to go and ask,
+
+107
+00:03:36,480 --> 00:03:37,980
+because there aren't
+
+108
+00:03:37,980 --> 00:03:39,480
+any rich neighbours.
+
+109
+00:03:39,480 --> 00:03:40,570
+Ten people die.
+
+110
+00:03:40,570 --> 00:03:41,980
+One of them is a boy
+
+111
+00:03:41,980 --> 00:03:43,400
+called Ivar Brekke.
+
+112
+00:03:43,400 --> 00:03:44,290
+He's twelve.
+
+113
+00:03:44,290 --> 00:03:46,830
+His mum, Elna, dies that same year.
+
+114
+00:03:50,360 --> 00:03:51,310
+After that, though,
+
+115
+00:03:51,770 --> 00:03:53,620
+nobody in Ostrel starves for
+
+116
+00:03:53,620 --> 00:03:55,550
+the next twenty-nine years.
+
+117
+00:03:55,950 --> 00:03:58,160
+Calder never has a year that bad.
+
+118
+00:03:58,740 --> 00:04:00,570
+What happens there is quieter,
+
+119
+00:04:00,900 --> 00:04:03,230
+and it tends to hit the same families.
+
+120
+00:04:03,650 --> 00:04:05,030
+Take the Fairburns.
+
+121
+00:04:05,390 --> 00:04:07,580
+Prue Fairburn starves in year 12,
+
+122
+00:04:07,580 --> 00:04:09,170
+and she leaves four kids.
+
+123
+00:04:09,600 --> 00:04:10,620
+Nine years later,
+
+124
+00:04:10,620 --> 00:04:12,490
+one of those kids starves too.
+
+125
+00:04:12,800 --> 00:04:13,630
+That's Harriet.
+
+126
+00:04:14,030 --> 00:04:14,910
+She's eleven.
+
+127
+00:04:15,630 --> 00:04:17,340
+Or take the explorers.
+
+128
+00:04:17,740 --> 00:04:18,980
+In year 44,
+
+129
+00:04:18,980 --> 00:04:21,410
+Calder's explorer dies of hunger.
+
+130
+00:04:21,890 --> 00:04:24,060
+That's Cyrus Hobbs's son,
+
+131
+00:04:24,060 --> 00:04:26,180
+and he'd only had the job a year.
+
+132
+00:04:26,750 --> 00:04:28,910
+So his sister Vera takes over.
+
+133
+00:04:29,400 --> 00:04:30,770
+Six years later there's
+
+134
+00:04:30,770 --> 00:04:32,330
+another bad harvest,
+
+135
+00:04:32,330 --> 00:04:34,170
+and Vera starves as well.
+
+136
+00:04:34,780 --> 00:04:36,980
+That same year, so does Winnie,
+
+137
+00:04:36,980 --> 00:04:38,780
+another one of Prue's daughters.
+
+138
+00:04:39,130 --> 00:04:40,350
+And here's what gets me.
+
+139
+00:04:40,930 --> 00:04:41,830
+There was food.
+
+140
+00:04:42,490 --> 00:04:44,140
+The best-off house in Calder
+
+141
+00:04:44,140 --> 00:04:45,740
+had more than two and a half
+
+142
+00:04:45,740 --> 00:04:47,100
+times what it needed.
+
+143
+00:04:47,570 --> 00:04:49,250
+It just wasn't Vera's house,
+
+144
+00:04:49,250 --> 00:04:50,750
+and it wasn't Winnie's.
+
+145
+00:04:54,170 --> 00:04:56,700
+Now, Vera had a daughter called Lena,
+
+146
+00:04:57,070 --> 00:04:57,940
+and Winnie had a
+
+147
+00:04:57,940 --> 00:04:59,290
+daughter called Clara.
+
+148
+00:04:59,920 --> 00:05:01,450
+Try to remember those two,
+
+149
+00:05:01,450 --> 00:05:02,940
+because their kids end up
+
+150
+00:05:02,940 --> 00:05:04,580
+in the middle of all this.
+
+151
+00:05:04,970 --> 00:05:07,420
+But Calder's not just the sad one.
+
+152
+00:05:07,420 --> 00:05:09,150
+Look at what they build.
+
+153
+00:05:09,150 --> 00:05:11,340
+By year 99 they've come up
+
+154
+00:05:11,340 --> 00:05:13,130
+with ten big inventions,
+
+155
+00:05:13,130 --> 00:05:14,510
+and Ostrel has six.
+
+156
+00:05:14,510 --> 00:05:16,420
+Calder gets the seed drill
+
+157
+00:05:16,420 --> 00:05:18,240
+forty-one years earlier.
+
+158
+00:05:18,240 --> 00:05:19,900
+And in an average year,
+
+159
+00:05:19,900 --> 00:05:22,450
+people there actually eat better.
+
+160
+00:05:22,960 --> 00:05:24,870
+What Ostrel does is grow.
+
+161
+00:05:25,460 --> 00:05:28,570
+They're up to 421 people by now,
+
+162
+00:05:28,890 --> 00:05:31,660
+and Calder's at 296.
+
+163
+00:05:31,970 --> 00:05:33,870
+So, ninety-nine years in.
+
+164
+00:05:34,490 --> 00:05:37,150
+Sixteen people have starved in Ostrel,
+
+165
+00:05:37,150 --> 00:05:39,390
+and that all happened in three years.
+
+166
+00:05:39,860 --> 00:05:42,140
+In Calder it's seventy-nine,
+
+167
+00:05:42,140 --> 00:05:43,720
+spread across thirty-nine
+
+168
+00:05:43,720 --> 00:05:44,880
+different years.
+
+169
+00:05:45,390 --> 00:05:47,770
+And when somebody in Ostrel finally
+
+170
+00:05:47,770 --> 00:05:50,290
+does figure out that seed drill,
+
+171
+00:05:50,290 --> 00:05:51,870
+she's twenty-three,
+
+172
+00:05:51,870 --> 00:05:53,780
+and her name is Asta Isdal.
+
+173
+00:05:54,370 --> 00:05:55,100
+She's Greta's
+
+174
+00:05:55,100 --> 00:05:56,680
+great-great-granddaughter.
+
+175
+00:05:57,110 --> 00:05:58,660
+You'll be seeing a lot of her.
+
+176
+00:06:04,570 --> 00:06:05,310
+Okay.
+
+177
+00:06:05,310 --> 00:06:06,490
+Year 100.
+
+178
+00:06:07,060 --> 00:06:08,820
+Two people walk into the same
+
+179
+00:06:08,820 --> 00:06:10,630
+valley from opposite sides.
+
+180
+00:06:14,120 --> 00:06:16,380
+The one from Ostrel is Aud Ekholt.
+
+181
+00:06:16,960 --> 00:06:18,830
+She's Minna's great-granddaughter.
+
+182
+00:06:19,260 --> 00:06:20,870
+She's curious about everything,
+
+183
+00:06:20,870 --> 00:06:22,560
+and she's got a bit of a temper.
+
+184
+00:06:23,190 --> 00:06:25,290
+The one from Calder is Delia Merrick,
+
+185
+00:06:25,290 --> 00:06:26,980
+and that's Lena's daughter.
+
+186
+00:06:27,570 --> 00:06:30,000
+Delia's calm, she's loyal,
+
+187
+00:06:30,000 --> 00:06:32,650
+and she's honestly not that curious,
+
+188
+00:06:32,650 --> 00:06:34,830
+which is a funny thing in an explorer.
+
+189
+00:06:35,410 --> 00:06:36,810
+Neither of them has ever
+
+190
+00:06:36,810 --> 00:06:38,240
+met a stranger before.
+
+191
+00:06:38,730 --> 00:06:40,230
+They share a fire,
+
+192
+00:06:40,230 --> 00:06:41,630
+they manage to talk,
+
+193
+00:06:41,630 --> 00:06:42,780
+and then they both go
+
+194
+00:06:42,780 --> 00:06:44,080
+home and tell people.
+
+195
+00:06:44,630 --> 00:06:45,590
+Here's Aud.
+
+196
+00:06:45,980 --> 00:06:47,110
+Aud: Between us lies black
+
+197
+00:06:47,110 --> 00:06:48,350
+Aud: soil and deep water,
+
+198
+00:06:48,350 --> 00:06:49,570
+Aud: and nobody farms it.
+
+199
+00:06:49,930 --> 00:06:50,720
+Aud: Nobody!
+
+200
+00:06:50,720 --> 00:06:51,690
+Aud: I say we put a plough in
+
+201
+00:06:51,690 --> 00:06:52,810
+Aud: it before they think to.
+
+202
+00:06:53,250 --> 00:06:54,550
+And here's Delia.
+
+203
+00:06:55,050 --> 00:06:56,880
+Delia: They're well fed, good harvest,
+
+204
+00:06:56,880 --> 00:06:58,470
+Delia: big storehouses they all share.
+
+205
+00:06:58,910 --> 00:07:01,000
+Delia: I saw a few spears, nine or so.
+
+206
+00:07:01,480 --> 00:07:04,150
+Okay, so well fed, nine or so spears.
+
+207
+00:07:04,150 --> 00:07:06,070
+Then Delia tells someone,
+
+208
+00:07:06,070 --> 00:07:08,120
+and they tell someone else,
+
+209
+00:07:08,120 --> 00:07:10,300
+and by the time it's about to
+
+210
+00:07:10,300 --> 00:07:12,870
+reach the guy in charge of Calder,
+
+211
+00:07:12,870 --> 00:07:14,510
+it sounds like this.
+
+212
+00:07:14,820 --> 00:07:16,740
+Giles: Some three hundred and fifty souls,
+
+213
+00:07:16,740 --> 00:07:17,900
+Giles: fat and content,
+
+214
+00:07:17,900 --> 00:07:19,350
+Giles: sharing great storehouses,
+
+215
+00:07:19,350 --> 00:07:20,770
+Giles: with hardly a spear among them.
+
+216
+00:07:21,700 --> 00:07:23,090
+See what happened there?
+
+217
+00:07:23,600 --> 00:07:24,940
+And that's the version
+
+218
+00:07:24,940 --> 00:07:26,360
+Calder's leader gets.
+
+219
+00:07:26,790 --> 00:07:28,460
+His name's Marcus Harker.
+
+220
+00:07:28,460 --> 00:07:29,800
+He sends some families
+
+221
+00:07:29,800 --> 00:07:31,060
+to start ploughing,
+
+222
+00:07:31,060 --> 00:07:33,100
+and he asks Ostrel for sixty
+
+223
+00:07:33,100 --> 00:07:34,870
+percent of the valley.
+
+224
+00:07:35,580 --> 00:07:37,040
+Ostrel's leader is a man
+
+225
+00:07:37,040 --> 00:07:38,480
+called Hale Granlund.
+
+226
+00:07:39,210 --> 00:07:41,100
+He sends families too,
+
+227
+00:07:41,100 --> 00:07:42,930
+and he says no to the sixty.
+
+228
+00:07:43,320 --> 00:07:45,080
+Hale: I have answered: half each,
+
+229
+00:07:45,080 --> 00:07:46,050
+Hale: as neighbours.
+
+230
+00:07:46,050 --> 00:07:48,190
+Hale: We go with ploughs, not spears.
+
+231
+00:07:48,660 --> 00:07:50,340
+And Marcus takes the deal.
+
+232
+00:07:50,660 --> 00:07:52,000
+He's not happy about it.
+
+233
+00:07:52,520 --> 00:07:54,910
+Marcus (thinking): I wanted sixty, and it galls me.
+
+234
+00:07:55,300 --> 00:07:56,420
+Marcus (thinking): But fifty is far more
+
+235
+00:07:56,420 --> 00:07:57,800
+Marcus (thinking): than we plough now,
+
+236
+00:07:57,800 --> 00:07:59,190
+Marcus (thinking): I've seven guards,
+
+237
+00:07:59,190 --> 00:08:00,650
+Marcus (thinking): and nobody wants blood.
+
+238
+00:08:01,150 --> 00:08:02,610
+So that's the first day this
+
+239
+00:08:02,610 --> 00:08:04,150
+could've turned into a war,
+
+240
+00:08:04,520 --> 00:08:05,220
+and it didn't.
+
+241
+00:08:10,110 --> 00:08:12,470
+It's another six years before anybody
+
+242
+00:08:12,470 --> 00:08:14,450
+gets killed over that valley.
+
+243
+00:08:15,010 --> 00:08:16,030
+For a while it's
+
+244
+00:08:16,030 --> 00:08:17,570
+actually kind of nice.
+
+245
+00:08:17,920 --> 00:08:18,710
+They trade.
+
+246
+00:08:19,280 --> 00:08:20,970
+People start moving across,
+
+247
+00:08:20,970 --> 00:08:22,290
+in both directions.
+
+248
+00:08:22,710 --> 00:08:24,940
+There's a dad from Ostrel called Bo
+
+249
+00:08:24,940 --> 00:08:27,360
+Vesterby who goes to live in Calder.
+
+250
+00:08:27,810 --> 00:08:29,080
+And there's Ida Harker,
+
+251
+00:08:29,080 --> 00:08:30,720
+who goes the other way.
+
+252
+00:08:31,400 --> 00:08:33,110
+Ida is Marcus's daughter,
+
+253
+00:08:33,110 --> 00:08:35,250
+so now Calder's leader has a kid
+
+254
+00:08:35,250 --> 00:08:37,290
+living in the other country.
+
+255
+00:08:37,780 --> 00:08:39,260
+Then Hale dies,
+
+256
+00:08:39,260 --> 00:08:40,840
+and Ostrel picks a new leader,
+
+257
+00:08:40,840 --> 00:08:41,710
+and it's Asta.
+
+258
+00:08:42,320 --> 00:08:43,720
+The seed drill one.
+
+259
+00:08:44,290 --> 00:08:45,480
+She's twenty-eight,
+
+260
+00:08:45,480 --> 00:08:47,160
+and there's about a month of
+
+261
+00:08:47,160 --> 00:08:48,980
+food left in the storehouse.
+
+262
+00:08:49,450 --> 00:08:51,010
+So she sends more families
+
+263
+00:08:51,010 --> 00:08:52,370
+out to the valley,
+
+264
+00:08:52,370 --> 00:08:53,800
+and she's really clear
+
+265
+00:08:53,800 --> 00:08:55,560
+about how far they can go.
+
+266
+00:08:56,020 --> 00:08:58,400
+Asta: Up to our half and not a furrow past.
+
+267
+00:08:58,860 --> 00:09:00,080
+And they go past it.
+
+268
+00:09:00,480 --> 00:09:02,060
+So that's the deal broken.
+
+269
+00:09:02,570 --> 00:09:03,550
+Two years later
+
+270
+00:09:03,550 --> 00:09:05,060
+Ostrel's harvest fails,
+
+271
+00:09:05,060 --> 00:09:06,720
+and eight people starve.
+
+272
+00:09:09,360 --> 00:09:10,980
+The year after that,
+
+273
+00:09:10,980 --> 00:09:13,040
+eight people from Ostrel go and try
+
+274
+00:09:13,040 --> 00:09:15,180
+to take food from Calder's stores.
+
+275
+00:09:15,590 --> 00:09:17,000
+Nobody told them to.
+
+276
+00:09:17,620 --> 00:09:18,980
+One of them is a woman
+
+277
+00:09:18,980 --> 00:09:20,400
+called Tove Nesheim.
+
+278
+00:09:20,910 --> 00:09:22,240
+And one of them is Aud.
+
+279
+00:09:22,810 --> 00:09:25,000
+The same Aud who found this place,
+
+280
+00:09:25,000 --> 00:09:26,960
+and sat by a fire with Delia.
+
+281
+00:09:30,450 --> 00:09:31,430
+It doesn't work.
+
+282
+00:09:31,890 --> 00:09:33,850
+They get driven back with nothing,
+
+283
+00:09:33,850 --> 00:09:34,880
+and two men on the
+
+284
+00:09:34,880 --> 00:09:36,230
+Calder side are dead.
+
+285
+00:09:36,800 --> 00:09:38,880
+One's called Edwin Jessop.
+
+286
+00:09:39,430 --> 00:09:41,490
+The other one's Bo Vesterby,
+
+287
+00:09:41,490 --> 00:09:43,830
+the dad who moved over from Ostrel.
+
+288
+00:09:44,410 --> 00:09:46,060
+He got killed by people from
+
+289
+00:09:46,060 --> 00:09:47,760
+the country he was born in.
+
+290
+00:09:52,390 --> 00:09:55,010
+If I had to bet on when a war starts,
+
+291
+00:09:55,010 --> 00:09:56,250
+I'd say right here.
+
+292
+00:09:56,840 --> 00:09:58,660
+Marcus (thinking): Two dead, and I want blood.
+
+293
+00:09:58,970 --> 00:10:00,510
+Marcus (thinking): But Ida is over there,
+
+294
+00:10:00,510 --> 00:10:01,870
+Marcus (thinking): and hunger drives them.
+
+295
+00:10:02,450 --> 00:10:03,830
+His daughter's over there.
+
+296
+00:10:04,240 --> 00:10:05,350
+So he doesn't do it.
+
+297
+00:10:05,850 --> 00:10:07,770
+Instead he trains more guards,
+
+298
+00:10:07,770 --> 00:10:09,040
+and he offers them a
+
+299
+00:10:09,040 --> 00:10:10,420
+new line on the map.
+
+300
+00:10:10,730 --> 00:10:12,130
+Marcus: We bury our own,
+
+301
+00:10:12,130 --> 00:10:13,700
+Marcus: and no one robs us again.
+
+302
+00:10:14,030 --> 00:10:15,710
+Marcus: I will have more guards.
+
+303
+00:10:15,710 --> 00:10:18,040
+Marcus: I will also offer Ostrel one line.
+
+304
+00:10:18,510 --> 00:10:20,420
+And this is what Asta's thinking.
+
+305
+00:10:21,120 --> 00:10:23,330
+Asta (thinking): A war would starve my children too.
+
+306
+00:10:23,330 --> 00:10:25,190
+Asta (thinking): Take the peace, then ask for bread.
+
+307
+00:10:25,660 --> 00:10:27,010
+So she says yes.
+
+308
+00:10:27,450 --> 00:10:28,700
+Then she asks if they
+
+309
+00:10:28,700 --> 00:10:30,410
+can start trading again,
+
+310
+00:10:30,410 --> 00:10:31,740
+and he says yes to that.
+
+311
+00:10:32,320 --> 00:10:34,900
+Three years later Marcus steps down,
+
+312
+00:10:34,900 --> 00:10:37,490
+and Calder picks his other daughter,
+
+313
+00:10:37,490 --> 00:10:38,520
+Cora Fairburn.
+
+314
+00:10:38,520 --> 00:10:39,720
+Her mum is Clara.
+
+315
+00:10:39,720 --> 00:10:40,830
+Remember Clara?
+
+316
+00:10:40,830 --> 00:10:43,450
+So Cora's an ex-soldier, she's brave,
+
+317
+00:10:43,450 --> 00:10:44,630
+she's ambitious,
+
+318
+00:10:44,630 --> 00:10:46,940
+and both her grandmother and her
+
+319
+00:10:46,940 --> 00:10:49,650
+great-grandmother starved to death.
+
+320
+00:10:50,140 --> 00:10:51,200
+That same year she
+
+321
+00:10:51,200 --> 00:10:52,680
+starts building a wall.
+
+322
+00:10:53,090 --> 00:10:54,580
+She never gets to finish it.
+
+323
+00:10:59,420 --> 00:11:01,740
+Because in year 110,
+
+324
+00:11:01,740 --> 00:11:03,980
+a decree shows up out of nowhere,
+
+325
+00:11:03,980 --> 00:11:05,000
+and it says you're
+
+326
+00:11:05,000 --> 00:11:06,250
+all one country now.
+
+327
+00:11:06,840 --> 00:11:08,210
+Nobody voted for it.
+
+328
+00:11:08,720 --> 00:11:10,100
+Nobody won a war.
+
+329
+00:11:14,470 --> 00:11:16,200
+So, yeah, that was me.
+
+330
+00:11:16,830 --> 00:11:18,410
+I'd already run two of these
+
+331
+00:11:18,410 --> 00:11:20,280
+worlds all the way to the end,
+
+332
+00:11:20,280 --> 00:11:21,990
+and neither of them went to war.
+
+333
+00:11:22,580 --> 00:11:24,620
+So I went back to the first one,
+
+334
+00:11:24,620 --> 00:11:25,850
+to year 110,
+
+335
+00:11:25,850 --> 00:11:27,270
+and I took the border away.
+
+336
+00:11:27,270 --> 00:11:29,620
+And I picked that year on purpose,
+
+337
+00:11:29,620 --> 00:11:32,000
+because I wanted them to have to
+
+338
+00:11:32,000 --> 00:11:34,570
+go through the drought together.
+
+339
+00:11:34,960 --> 00:11:36,380
+People have opinions.
+
+340
+00:11:36,720 --> 00:11:39,140
+This is Aud, at home in Ostrel.
+
+341
+00:11:39,560 --> 00:11:41,880
+Aud: One country, Per, and nobody asked us.
+
+342
+00:11:42,440 --> 00:11:43,610
+Which, fair enough.
+
+343
+00:11:43,960 --> 00:11:46,230
+And this is Delia, over in Calder.
+
+344
+00:11:46,710 --> 00:11:48,970
+Delia: I haven't forgotten the stolen food,
+
+345
+00:11:48,970 --> 00:11:49,720
+Delia: or the hurt.
+
+346
+00:11:49,720 --> 00:11:51,290
+Delia: Still, we can't undo it.
+
+347
+00:11:51,840 --> 00:11:53,530
+They have to pick one
+
+348
+00:11:53,530 --> 00:11:55,300
+leader for everybody,
+
+349
+00:11:55,300 --> 00:11:56,430
+and Asta wins.
+
+350
+00:11:56,430 --> 00:11:59,830
+She gets 152 votes out of 548,
+
+351
+00:11:59,830 --> 00:12:02,410
+so it's not exactly a landslide.
+
+352
+00:12:02,410 --> 00:12:04,330
+And more than a third of
+
+353
+00:12:04,330 --> 00:12:06,520
+Calder wants out already.
+
+354
+00:12:07,100 --> 00:12:08,540
+And the first thing she's
+
+355
+00:12:08,540 --> 00:12:09,630
+got to sort out is,
+
+356
+00:12:09,630 --> 00:12:10,710
+whose food is it?
+
+357
+00:12:11,250 --> 00:12:13,470
+She could just make everybody share.
+
+358
+00:12:13,990 --> 00:12:15,010
+Ostrel's bigger,
+
+359
+00:12:15,010 --> 00:12:16,760
+and that's how she grew up.
+
+360
+00:12:17,200 --> 00:12:18,640
+But she goes for the middle.
+
+361
+00:12:19,050 --> 00:12:20,380
+Asta: Half of each harvest goes
+
+362
+00:12:20,380 --> 00:12:21,530
+Asta: to the common barns,
+
+363
+00:12:21,530 --> 00:12:22,520
+Asta: shared evenly.
+
+364
+00:12:23,070 --> 00:12:24,510
+Asta: Half stays with your family.
+
+365
+00:12:24,860 --> 00:12:26,220
+Asta: And Cora Fairburn will have
+
+366
+00:12:26,220 --> 00:12:27,500
+Asta: an equal say beside me.
+
+367
+00:12:27,960 --> 00:12:30,140
+So they open up the barns in Calder,
+
+368
+00:12:30,140 --> 00:12:32,040
+and they carry the grain out.
+
+369
+00:12:32,660 --> 00:12:34,540
+Delia's barn is one of them.
+
+370
+00:12:35,060 --> 00:12:36,200
+And now Cora has to
+
+371
+00:12:36,200 --> 00:12:37,680
+answer for her people.
+
+372
+00:12:38,100 --> 00:12:39,570
+She's allowed to say no.
+
+373
+00:12:40,050 --> 00:12:41,210
+She can just leave.
+
+374
+00:12:41,780 --> 00:12:43,260
+Cora: Half to the common barns,
+
+375
+00:12:43,260 --> 00:12:44,520
+Cora: half to our own hearths,
+
+376
+00:12:44,520 --> 00:12:45,490
+Cora: and our voice weighed
+
+377
+00:12:45,490 --> 00:12:46,400
+Cora: even with theirs.
+
+378
+00:12:46,870 --> 00:12:47,850
+Cora: Calder stays.
+
+379
+00:12:48,290 --> 00:12:49,780
+Cora: I'll hold you to it, Asta.
+
+380
+00:12:50,300 --> 00:12:52,110
+And you know what, it works.
+
+381
+00:12:52,540 --> 00:12:54,600
+For four years nobody starves,
+
+382
+00:12:54,600 --> 00:12:56,670
+and the number of people in Calder
+
+383
+00:12:56,670 --> 00:12:59,030
+who want out drops by more than half.
+
+384
+00:12:59,450 --> 00:13:00,930
+Then the rain stops.
+
+385
+00:13:06,720 --> 00:13:09,310
+This is the drought I told you about.
+
+386
+00:13:09,310 --> 00:13:11,360
+It's going to last six years,
+
+387
+00:13:11,360 --> 00:13:13,840
+which is as long as my rules let it.
+
+388
+00:13:13,840 --> 00:13:15,340
+They don't know that.
+
+389
+00:13:15,340 --> 00:13:16,740
+As far as they know,
+
+390
+00:13:16,740 --> 00:13:18,510
+it could rain tomorrow.
+
+391
+00:13:19,110 --> 00:13:21,000
+The fields at home are growing less
+
+392
+00:13:21,000 --> 00:13:22,740
+than half of what they should.
+
+393
+00:13:23,350 --> 00:13:25,650
+Nine people die in the first year.
+
+394
+00:13:26,070 --> 00:13:28,070
+And Asta's been hungry before,
+
+395
+00:13:28,070 --> 00:13:29,710
+so she doesn't wait around.
+
+396
+00:13:30,150 --> 00:13:32,280
+She drops the half-and-half deal.
+
+397
+00:13:32,750 --> 00:13:34,090
+Asta: Nine of ours are buried.
+
+398
+00:13:34,580 --> 00:13:36,000
+Asta: Until the rains return,
+
+399
+00:13:36,000 --> 00:13:37,090
+Asta: every harvest goes to
+
+400
+00:13:37,090 --> 00:13:38,250
+Asta: the common stores,
+
+401
+00:13:38,250 --> 00:13:39,870
+Asta: Ostrel's and Calder's alike.
+
+402
+00:13:40,400 --> 00:13:41,390
+Now think about that
+
+403
+00:13:41,390 --> 00:13:42,600
+if you're from Calder.
+
+404
+00:13:43,130 --> 00:13:44,830
+Keeping what you grow was the
+
+405
+00:13:44,830 --> 00:13:46,430
+whole idea of your country,
+
+406
+00:13:46,430 --> 00:13:47,480
+and now it's gone,
+
+407
+00:13:47,480 --> 00:13:49,160
+in the middle of a drought.
+
+408
+00:13:49,840 --> 00:13:51,100
+The number of people who
+
+409
+00:13:51,100 --> 00:13:52,640
+want out more than doubles.
+
+410
+00:13:52,990 --> 00:13:54,730
+It's nearly one in three.
+
+411
+00:13:55,190 --> 00:13:56,810
+So it's down to Cora.
+
+412
+00:13:57,190 --> 00:13:59,530
+Cora: Calder stays, and our harvest goes in.
+
+413
+00:14:00,000 --> 00:14:01,030
+Cora: Count it openly, Asta,
+
+414
+00:14:01,030 --> 00:14:03,480
+Cora: with Calder eyes beside yours.
+
+415
+00:14:04,010 --> 00:14:05,160
+Cora: When the rains return,
+
+416
+00:14:05,160 --> 00:14:06,160
+Cora: we talk again about
+
+417
+00:14:06,160 --> 00:14:07,340
+Cora: what a family keeps.
+
+418
+00:14:07,760 --> 00:14:09,410
+And that year, it's enough.
+
+419
+00:14:09,410 --> 00:14:10,750
+Nobody starves.
+
+420
+00:14:14,200 --> 00:14:15,780
+The next year starts with one
+
+421
+00:14:15,780 --> 00:14:17,430
+month of food in the stores.
+
+422
+00:14:17,820 --> 00:14:19,640
+So Asta asks for more.
+
+423
+00:14:20,180 --> 00:14:22,300
+Asta: We all eat less this year and save,
+
+424
+00:14:22,300 --> 00:14:24,130
+Asta: my household the same as yours.
+
+425
+00:14:24,580 --> 00:14:26,550
+And this time it isn't enough.
+
+426
+00:14:31,160 --> 00:14:32,550
+Thirty-three people die.
+
+427
+00:14:33,030 --> 00:14:34,300
+Seventeen from Ostrel,
+
+428
+00:14:34,300 --> 00:14:36,000
+sixteen from Calder.
+
+429
+00:14:36,390 --> 00:14:38,240
+Tove Nesheim is one of them.
+
+430
+00:14:38,740 --> 00:14:39,830
+She's the one who went
+
+431
+00:14:39,830 --> 00:14:41,040
+on that raid with Aud.
+
+432
+00:14:41,670 --> 00:14:44,220
+Her son Per dies too, and he's nine.
+
+433
+00:14:44,890 --> 00:14:46,460
+A woman called Siv Sandvik
+
+434
+00:14:46,460 --> 00:14:47,650
+loses her husband,
+
+435
+00:14:47,650 --> 00:14:49,980
+Jens, and their little boy.
+
+436
+00:14:50,570 --> 00:14:52,620
+And Asta said her own family would
+
+437
+00:14:52,620 --> 00:14:54,630
+eat the same as everybody else.
+
+438
+00:14:55,090 --> 00:14:57,140
+Her daughter Pella dies that year.
+
+439
+00:14:57,500 --> 00:14:58,420
+She's fifteen.
+
+440
+00:15:04,960 --> 00:15:06,260
+That same year,
+
+441
+00:15:06,260 --> 00:15:07,680
+three couples get married,
+
+442
+00:15:08,210 --> 00:15:10,160
+and every one of them is somebody
+
+443
+00:15:10,160 --> 00:15:12,510
+from Ostrel and somebody from Calder.
+
+444
+00:15:16,050 --> 00:15:18,640
+So then it's year 117,
+
+445
+00:15:18,640 --> 00:15:19,920
+and Asta and Cora have
+
+446
+00:15:19,920 --> 00:15:21,040
+to do this again.
+
+447
+00:15:21,720 --> 00:15:23,930
+Sharing everything was Asta's idea,
+
+448
+00:15:23,930 --> 00:15:26,100
+and she's just lost her daughter.
+
+449
+00:15:26,780 --> 00:15:28,980
+Cora's lost sixteen of her people.
+
+450
+00:15:29,480 --> 00:15:31,470
+And every single year of this,
+
+451
+00:15:31,470 --> 00:15:32,830
+Cora gets asked what
+
+452
+00:15:32,830 --> 00:15:34,260
+Calder's going to do,
+
+453
+00:15:34,260 --> 00:15:35,730
+and one of the answers
+
+454
+00:15:35,730 --> 00:15:37,210
+she can give is,
+
+455
+00:15:37,210 --> 00:15:37,880
+we're leaving.
+
+456
+00:15:38,310 --> 00:15:40,260
+Asta: I buried my Pella and my sister.
+
+457
+00:15:40,600 --> 00:15:41,720
+Asta: The stores are empty.
+
+458
+00:15:42,070 --> 00:15:43,320
+Asta: We share still, all of us,
+
+459
+00:15:43,320 --> 00:15:44,360
+Asta: and eat sparingly.
+
+460
+00:15:49,700 --> 00:15:50,530
+Cora: We stay.
+
+461
+00:15:53,900 --> 00:15:55,650
+Cora: But Calder buried sixteen,
+
+462
+00:15:55,650 --> 00:15:57,140
+Cora: so no one asks our weakest to
+
+463
+00:15:57,140 --> 00:15:58,720
+Cora: eat less than they can bear.
+
+464
+00:15:59,310 --> 00:16:01,520
+Cora: Count every sack before us, Asta.
+
+465
+00:16:01,950 --> 00:16:03,080
+And this is what she
+
+466
+00:16:03,080 --> 00:16:04,420
+doesn't say out loud.
+
+467
+00:16:04,950 --> 00:16:06,420
+Cora (thinking): The stores are bare and Calder
+
+468
+00:16:06,420 --> 00:16:07,850
+Cora (thinking): went hungrier than Ostrel.
+
+469
+00:16:08,470 --> 00:16:10,060
+Cora (thinking): Alone we'd starve faster…
+
+470
+00:16:10,360 --> 00:16:12,010
+Cora (thinking): I want my own hearth back,
+
+471
+00:16:12,010 --> 00:16:13,020
+Cora (thinking): but not this year.
+
+472
+00:16:16,530 --> 00:16:18,530
+And then the harvest fails again.
+
+473
+00:16:19,130 --> 00:16:21,160
+This is as bad as it gets.
+
+474
+00:16:21,620 --> 00:16:23,820
+There are 731 people left,
+
+475
+00:16:23,820 --> 00:16:25,280
+and they've got about
+
+476
+00:16:25,280 --> 00:16:26,640
+four days of food.
+
+477
+00:16:33,190 --> 00:16:34,910
+Seventeen more people die.
+
+478
+00:16:35,390 --> 00:16:37,760
+One of them is Nils, Asta's husband.
+
+479
+00:16:43,410 --> 00:16:44,700
+So in two years she's
+
+480
+00:16:44,700 --> 00:16:45,910
+lost her daughter,
+
+481
+00:16:45,910 --> 00:16:47,330
+her sister and her husband.
+
+482
+00:16:47,890 --> 00:16:48,940
+And it's her rule.
+
+483
+00:16:49,470 --> 00:16:50,540
+She could change it
+
+484
+00:16:50,540 --> 00:16:51,750
+whenever she wants.
+
+485
+00:16:52,260 --> 00:16:53,530
+Then the next year she
+
+486
+00:16:53,530 --> 00:16:55,030
+has to decide again,
+
+487
+00:16:55,030 --> 00:16:56,820
+and this is what's in her head.
+
+488
+00:16:57,250 --> 00:16:58,610
+Asta (thinking): Nils, Pella, Birla…
+
+489
+00:16:58,610 --> 00:16:59,960
+Asta (thinking): Elna is six and thin.
+
+490
+00:17:00,320 --> 00:17:01,550
+Asta (thinking): Splitting now would leave
+
+491
+00:17:01,550 --> 00:17:02,750
+Asta (thinking): the unluckiest to die.
+
+492
+00:17:03,250 --> 00:17:04,780
+Elna's her youngest.
+
+493
+00:17:04,780 --> 00:17:06,360
+And Asta keeps the rule.
+
+494
+00:17:06,830 --> 00:17:08,960
+Asta: Everything goes to the common stores,
+
+495
+00:17:08,960 --> 00:17:10,030
+Asta: shared as before,
+
+496
+00:17:10,030 --> 00:17:11,550
+Asta: Ostrel and Calder alike.
+
+497
+00:17:12,020 --> 00:17:13,880
+Cora's lost both her parents
+
+498
+00:17:13,880 --> 00:17:15,580
+in those same two years.
+
+499
+00:17:15,990 --> 00:17:17,960
+They were old, it wasn't hunger.
+
+500
+00:17:18,380 --> 00:17:19,950
+She doesn't walk away either.
+
+501
+00:17:20,330 --> 00:17:21,300
+Cora: We buried nine,
+
+502
+00:17:21,300 --> 00:17:22,870
+Cora: so we count the sacks together,
+
+503
+00:17:22,870 --> 00:17:23,650
+Cora: door by door.
+
+504
+00:17:24,180 --> 00:17:25,920
+Cora: Now, what grows without rain?
+
+505
+00:17:30,420 --> 00:17:32,160
+Nobody starves that year.
+
+506
+00:17:32,570 --> 00:17:34,390
+Two people do the year after.
+
+507
+00:17:34,830 --> 00:17:36,770
+And then it's year 120,
+
+508
+00:17:36,770 --> 00:17:39,200
+and there's one month of food left.
+
+509
+00:17:39,810 --> 00:17:40,620
+This is Siv,
+
+510
+00:17:40,620 --> 00:17:41,990
+who lost her husband
+
+511
+00:17:41,990 --> 00:17:43,420
+and her little boy.
+
+512
+00:17:43,870 --> 00:17:45,810
+Siv: I've buried Jens, our Dorte,
+
+513
+00:17:45,810 --> 00:17:46,830
+Siv: my little one.
+
+514
+00:17:46,830 --> 00:17:48,890
+Siv: Sharing evenly kept most alive,
+
+515
+00:17:48,890 --> 00:17:50,360
+Siv: I'll grant Asta that.
+
+516
+00:17:50,360 --> 00:17:52,060
+Siv: But sharing grows nothing.
+
+517
+00:17:53,100 --> 00:17:54,260
+And that's when Cora
+
+518
+00:17:54,260 --> 00:17:55,960
+finally asks for something.
+
+519
+00:17:56,350 --> 00:17:57,450
+It isn't to leave.
+
+520
+00:17:57,930 --> 00:17:59,490
+She wants to go back to half.
+
+521
+00:18:00,140 --> 00:18:01,220
+Cora: Let each family keep
+
+522
+00:18:01,220 --> 00:18:02,820
+Cora: half its harvest again,
+
+523
+00:18:02,820 --> 00:18:04,510
+Cora: and half go to the common store.
+
+524
+00:18:05,090 --> 00:18:06,700
+Cora: No Ostrel child goes without
+
+525
+00:18:06,700 --> 00:18:08,010
+Cora: while I have a voice.
+
+526
+00:18:12,450 --> 00:18:14,840
+And then, after six years, it rains.
+
+527
+00:18:24,730 --> 00:18:26,000
+One harvest,
+
+528
+00:18:26,000 --> 00:18:27,770
+and they go from almost nothing
+
+529
+00:18:27,770 --> 00:18:29,460
+to more than a year of food.
+
+530
+00:18:30,100 --> 00:18:31,590
+So now Asta doesn't have
+
+531
+00:18:31,590 --> 00:18:33,100
+to give Cora anything.
+
+532
+00:18:33,680 --> 00:18:35,400
+The stores are full, she's in charge,
+
+533
+00:18:35,400 --> 00:18:36,850
+and she could just
+
+534
+00:18:36,850 --> 00:18:38,580
+leave it all shared.
+
+535
+00:18:39,120 --> 00:18:40,330
+Asta: Cora, yes.
+
+536
+00:18:40,330 --> 00:18:41,610
+Asta: Half to the common stores,
+
+537
+00:18:41,610 --> 00:18:42,320
+Asta: shared evenly,
+
+538
+00:18:42,320 --> 00:18:44,020
+Asta: and half stays with each family.
+
+539
+00:18:47,480 --> 00:18:49,260
+And nobody ever changes
+
+540
+00:18:49,260 --> 00:18:50,510
+that rule again.
+
+541
+00:18:50,510 --> 00:18:52,510
+Cora lives to seventy-six.
+
+542
+00:18:52,510 --> 00:18:54,100
+Asta lives to eighty.
+
+543
+00:18:54,100 --> 00:18:56,890
+And little Elna, who was six and thin,
+
+544
+00:18:56,890 --> 00:18:59,100
+she makes it to seventy-four.
+
+545
+00:18:59,100 --> 00:19:01,510
+From the year the rain came back
+
+546
+00:19:01,510 --> 00:19:03,670
+to the day I stopped the run,
+
+547
+00:19:03,670 --> 00:19:05,540
+that's eighty-one years,
+
+548
+00:19:05,540 --> 00:19:08,080
+and not one more person starved.
+
+549
+00:19:08,540 --> 00:19:10,750
+So was I right to force them together?
+
+550
+00:19:11,240 --> 00:19:12,400
+We can sort of check,
+
+551
+00:19:12,790 --> 00:19:14,740
+because I've still got the version
+
+552
+00:19:14,740 --> 00:19:16,580
+where I left the border alone.
+
+553
+00:19:17,130 --> 00:19:18,400
+If they stay apart,
+
+554
+00:19:18,400 --> 00:19:20,240
+a couple more people starve
+
+555
+00:19:20,240 --> 00:19:22,230
+in Ostrel during the drought,
+
+556
+00:19:22,230 --> 00:19:24,040
+but fewer starve in Calder.
+
+557
+00:19:24,040 --> 00:19:26,070
+So the drought looks harder on
+
+558
+00:19:26,070 --> 00:19:27,940
+Calder when they're joined,
+
+559
+00:19:27,940 --> 00:19:29,870
+and you can't skip over that.
+
+560
+00:19:29,870 --> 00:19:31,360
+But after the drought,
+
+561
+00:19:31,360 --> 00:19:32,630
+if they stay apart,
+
+562
+00:19:32,630 --> 00:19:33,920
+another forty-nine
+
+563
+00:19:33,920 --> 00:19:35,570
+people starve in Calder,
+
+564
+00:19:35,570 --> 00:19:36,600
+a few at a time,
+
+565
+00:19:36,600 --> 00:19:38,060
+same as it always was.
+
+566
+00:19:38,060 --> 00:19:40,000
+Together, that number's zero.
+
+567
+00:19:40,000 --> 00:19:40,690
+And apart,
+
+568
+00:19:40,690 --> 00:19:43,170
+five more people get killed in raids.
+
+569
+00:19:43,170 --> 00:19:45,020
+Together, that's zero too.
+
+570
+00:19:45,570 --> 00:19:46,340
+But apart,
+
+571
+00:19:46,340 --> 00:19:47,420
+there are also more
+
+572
+00:19:47,420 --> 00:19:48,890
+people alive at the end.
+
+573
+00:19:49,550 --> 00:19:52,570
+It's 2,055, against 1,874.
+
+574
+00:19:52,570 --> 00:19:54,610
+And the weather didn't
+
+575
+00:19:54,610 --> 00:19:57,020
+come out the same in both,
+
+576
+00:19:57,020 --> 00:19:58,910
+so some of this is just luck.
+
+577
+00:19:59,590 --> 00:20:01,000
+This is one run.
+
+578
+00:20:01,500 --> 00:20:03,170
+I can tell you what happened in it.
+
+579
+00:20:03,660 --> 00:20:04,900
+I can't tell you it'd
+
+580
+00:20:04,900 --> 00:20:06,130
+happen every time.
+
+581
+00:20:06,790 --> 00:20:07,260
+Oh,
+
+582
+00:20:07,260 --> 00:20:08,610
+and remember how I said
+
+583
+00:20:08,610 --> 00:20:10,200
+there were rules for war?
+
+584
+00:20:10,740 --> 00:20:11,800
+Two hundred years,
+
+585
+00:20:11,800 --> 00:20:13,120
+and nobody in this
+
+586
+00:20:13,120 --> 00:20:14,780
+world ever used them.
+
+587
+00:20:18,320 --> 00:20:19,250
+And by the end,
+
+588
+00:20:19,810 --> 00:20:21,880
+more than half the people alive have
+
+589
+00:20:21,880 --> 00:20:24,140
+family from both sides of that river.
+
+590
+00:20:27,690 --> 00:20:28,430
+One last thing,
+
+591
+00:20:28,430 --> 00:20:29,980
+from right near the end.
+
+592
+00:20:30,680 --> 00:20:32,580
+Calder's had a great harvest,
+
+593
+00:20:32,950 --> 00:20:34,450
+Ostrel's had a bad one,
+
+594
+00:20:34,450 --> 00:20:36,540
+so Calder's the one paying in.
+
+595
+00:20:37,110 --> 00:20:39,080
+And the woman who speaks for Calder
+
+596
+00:20:39,080 --> 00:20:41,070
+by then is called Effie Cartwell.
+
+597
+00:20:41,590 --> 00:20:42,970
+She could complain about it.
+
+598
+00:20:43,490 --> 00:20:45,030
+This is what she says.
+
+599
+00:20:45,350 --> 00:20:47,300
+Effie: When our own fields fail, Ragna,
+
+600
+00:20:47,630 --> 00:20:49,880
+Effie: I'll expect the same open door,
+
+601
+00:20:49,880 --> 00:20:51,470
+Effie: and I'll come knocking loud.
+
+602
+00:20:54,910 --> 00:20:56,120
+So let me ask you.
+
+603
+00:20:56,640 --> 00:20:58,390
+It's year 115.
+
+604
+00:20:58,930 --> 00:20:59,880
+Your barn's full,
+
+605
+00:20:59,880 --> 00:21:01,690
+your neighbour's barn is empty,
+
+606
+00:21:01,690 --> 00:21:03,350
+and you've got no idea
+
+607
+00:21:03,350 --> 00:21:05,280
+when it's going to rain.
+
+608
+00:21:05,880 --> 00:21:07,490
+Would you open the door?
