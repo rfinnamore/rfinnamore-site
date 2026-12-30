@@ -70,4 +70,8 @@ export const SHOTS = {
     ui: [['wash', 0, 0, 240, 270, 0x00808c, .34], ['wash', 240, 0, 240, 270, 0xd83810, .42], ['face', {}], ['shout', 'WHO STARVES?', 240, 199, 5, 0xffd860], ['shout', 'SOCIALIST', 78, 10, 2], ['shout', 'CAPITALIST', 402, 10, 2]] },
   t5: { mood: 'day', top: 60, k: 1, seed: 5, things: [['store', 6, 190, { k: 1.1 }], ['ohome', 126, 226, { k: 1.1 }], ['ohome', 60, 96, { k: .9 }], ['chome', 396, 120, { w: 62, d: 34, h: 32, rh: 22, k: 1 }], ['barn', 396, 206, { w: 44, full: 1, k: 1.1 }], ['chome', 290, 232, { w: 36, wall: 'stone', k: 1 }]], trees: [], people: [],
     ui: [['wash', 0, 0, 240, 270, 0x00808c, .34], ['wash', 240, 0, 240, 270, 0xd83810, .42], ['crack', 240], ['ask', 'THE BORDER', 'DELETE?', 98, 58, 284, 142], ['arrow', 196, 172, 5]] },
+  // the second Short's cover, upright: the score over the split face
+  vt1: { mood: 'day', top: 150, turn: 24, slant: .62, seed: 5, k: .62, hill: 1.2, river: { pts: [[150, 138], [270, 124], [480, 146]], w: [4, 26], bank: 5 },
+    things: [['store', 36, 206, { k: .8 }], ['ohome', 2, 252], ['ohome', 34, 290], ['chome', 176, 178, { w: 62, d: 34, h: 32, rh: 22 }], ['barn', 222, 204, { w: 44, full: 1 }], ['chome', 214, 254, { w: 50 }]], trees: [[10, 232, { h: 30 }], [258, 236, { h: 34 }]], people: [],
+    ui: [['wash', 0, 0, 135, 480, 0x00808c, .34], ['wash', 135, 0, 135, 480, 0xd83810, .42], ['face', { cx: 135, cy: 258, W: 270, H: 480 }], ['label', 'IN THE FIRST 27 YEARS', 135, 10, 'N'], ['shout', 'STARVED', 135, 34, 5], ['shout', '1', 58, 86, 5, 0xffd860], ['shout', '35', 212, 86, 5, 0xffd860], ['shout', 'VS', 135, 98, 2], ['label', 'SOCIALIST', 58, 134, 'O'], ['label', 'CAPITALIST', 212, 134, 'C'], ['shout', 'WHO WINS?', 135, 392, 3, 0xffd860]] },
 };
