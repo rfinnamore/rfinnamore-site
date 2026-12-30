@@ -10,11 +10,13 @@ import { SUBS as FILM_SUBS } from './subs.js';
 import { SUBS as SHORT_SUBS } from './short-subs.js';
 import { SHORT } from './short.js';
 import { SHORTB } from './short-b.js';
+import { SHORTC } from './short-c.js';
+import { SUBS as SHORTC_SUBS } from './shortc-subs.js';
 import { SUBS as SHORTB_SUBS } from './shortb-subs.js';
 import { overlay, subtitle, frameSize } from './overlay.js';
 
-const SUBS = !TALL ? FILM_SUBS : (new URLSearchParams(globalThis.location?.search ?? '').get('shot') ?? '').startsWith('vb') ? SHORTB_SUBS : SHORT_SUBS; setStyle({ seed: 7 }); frameSize(W, H);
-for (const f of [...FILM, ...SHORT, ...SHORTB]) SHOTS[f.id] = f;
+const SUBS = !TALL ? FILM_SUBS : (new URLSearchParams(globalThis.location?.search ?? '').get('shot') ?? '').startsWith('vb') ? SHORTB_SUBS : (new URLSearchParams(globalThis.location?.search ?? '').get('shot') ?? '').startsWith('vc') ? SHORTC_SUBS : SHORT_SUBS; setStyle({ seed: 7 }); frameSize(W, H);
+for (const f of [...FILM, ...SHORT, ...SHORTB, ...SHORTC]) SHOTS[f.id] = f;
 const id = new URLSearchParams(globalThis.location?.search ?? '').get('shot') ?? Object.keys(SHOTS)[0];
 const S = typeof SHOTS[id] === 'function' ? SHOTS[id]() : SHOTS[id]; if (!S) throw new Error('no shot ' + id);
 const [WW, WH] = S.world ?? [W, H], START = S.from ?? 0;

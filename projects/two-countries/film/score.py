@@ -1,9 +1,9 @@
 """The film's sound: an 8-bit score, effects placed from the shot list, and the voice on top.
 usage: score.py <folder of voiced lines> <from> <to> <out.wav> [parts.wav] [--short]     film seconds, or the Short's"""
 import json, subprocess, sys, os, numpy as np, soundfile as sf
-SECOND = '--shortb' in sys.argv; SHORT = SECOND or '--short' in sys.argv; sys.argv = [a for a in sys.argv if a not in ('--short', '--shortb')]; H = os.path.dirname(os.path.abspath(__file__)); D, A, B, OUT = sys.argv[1], float(sys.argv[2]), float(sys.argv[3]), sys.argv[4]
+THIRD = '--shortc' in sys.argv; SECOND = '--shortb' in sys.argv; SHORT = THIRD or SECOND or '--short' in sys.argv; sys.argv = [a for a in sys.argv if a not in ('--short', '--shortb', '--shortc')]; H = os.path.dirname(os.path.abspath(__file__)); D, A, B, OUT = sys.argv[1], float(sys.argv[2]), float(sys.argv[3]), sys.argv[4]
 SR = 48000; N = int((B - A) * SR); mus, fx, vox = (np.zeros(N + SR) for _ in range(3)); rng = np.random.default_rng(7)
-KEYS = not SECOND and json.load(open(H + '/keys.json')).get('short' if SHORT else 'film') or [[0, 0], [1, 1]] # the score is written on the first voice's clock
+KEYS = not (SECOND or THIRD) and json.load(open(H + '/keys.json')).get('short' if SHORT else 'film') or [[0, 0], [1, 1]] # the score is written on the first voice's clock
 CLOCK = lambda t: float(np.interp(t, *zip(*KEYS))) if KEYS[-1][0] > 1 else t
 def put(bus, t, a, g=1.):
     i = int((t - A) * SR)
@@ -51,7 +51,12 @@ def part(t0, t1, bpm, chords, arp=0., bass=0., hats=0., pad=0., tune=None, tg=.0
     e = np.ones(L); k = int(fade[0] * SR); e[:k] = np.linspace(0, 1, k); j = int((t1 - t0) * SR); k = int(fade[1] * SR); e[max(0, j - k):j] = np.linspace(1, 0, min(j, k)); e[j:] = 0; put(mus, t0, m * e)
 
 MINOR = [('D5', 2), ('A4', 2), ('F4', 2), ('D4', 2), ('G4', 3), ('F4', 1), ('D4', 4)]
-if SECOND:
+if THIRD:
+    part(0, 10.5, 66, ['Am', 'Em', 'F', 'Am'], pad=.07, bass=.14, arp=.04, fade=(.05, .3))
+    part(10.5, 20.1, 104, ['Am', 'Dm', 'Am', 'Em'], arp=.08, bass=.18, hats=.028, fade=(.1, .2))
+    part(20.15, 25.7, 66, ['Dm', 'A'], bass=.18, drums=.3, pad=.05, fade=(.05, .15))
+    part(25.75, 30.6, 72, ['F', 'C', 'Dm'], pad=.075, bass=.13, tune=OSTREL, tg=.05, duty=.5, fade=(.1, 1.2))
+elif SECOND:
     part(0, 14.5, 104, ['Dm', 'Bb', 'F', 'C'], arp=.075, bass=.19, hats=.028, fade=(.02, .1))
     part(14.6, 18.2, 60, ['Dm'], pad=.1, bass=.15, fade=(.05, .2))
     part(18.2, 24.5, 112, ['C', 'Am', 'F', 'G'], arp=.075, bass=.18, hats=.028, tune=CALDER, tg=.055, fade=(.05, .2))
@@ -146,7 +151,7 @@ else:
     part(1254.8, 1275.5, 60, ['F', 'Dm', 'Bb', 'C'], pad=.08, bass=.12, tune=OSTREL, tg=.05, duty=.5, fade=(.6, 2.2)) # ends on C, still asking
 
 # ---- effects, from what each shot holds
-FILM = json.loads(subprocess.run(['node', '--input-type=module', '-e', f"console.log(JSON.stringify((await import('{H}/world/{'short-b' if SECOND else 'short' if SHORT else 'film'}.js')).{'SHORTB' if SECOND else 'SHORT' if SHORT else 'FILM'}))"], capture_output=True, text=True, check=True).stdout)
+FILM = json.loads(subprocess.run(['node', '--input-type=module', '-e', f"console.log(JSON.stringify((await import('{H}/world/{'short-c' if THIRD else 'short-b' if SECOND else 'short' if SHORT else 'film'}.js')).{'SHORTC' if THIRD else 'SHORTB' if SECOND else 'SHORT' if SHORT else 'FILM'}))"], capture_output=True, text=True, check=True).stdout)
 def bed(t0, t1, make, g):
     n = int((t1 - t0 + .3) * SR); a = make(n); a = a / (np.abs(a).max() + 1e-9); k = int(.3 * SR); a[:k] *= np.linspace(0, 1, k); a[-k:] *= np.linspace(1, 0, k); put(fx, t0, a, g)
 slow = lambda n, f, lo: lo + (1 - lo) * np.interp(np.arange(n) / SR, np.arange(int(n / SR * f) + 3) / f, rng.random(int(n / SR * f) + 3))
@@ -203,7 +208,7 @@ for s in FILM:
 
 # ---- voice, and the music stepping back under it
 duck = np.zeros(N + SR)
-for l in json.load(open(f'{H}/{"shortb-" if SECOND else "short-" if SHORT else ""}timing.json')):
+for l in json.load(open(f'{H}/{"shortc-" if THIRD else "shortb-" if SECOND else "short-" if SHORT else ""}timing.json')):
     if 'text' not in l or l['t'] + l['d'] < A or l['t'] > B: continue
     a, sr = sf.read(f"{D}/{l['i']:03d}.wav"); n = len(a) * SR // sr; X = np.fft.rfft(a); Y = np.zeros(n // 2 + 1, complex); Y[:len(X)] = X[:len(Y)]; a = np.fft.irfft(Y, n) * SR / sr
     a *= .11 / np.sqrt(np.mean(a[np.abs(a) > .01] ** 2)) # every line as loud as the next

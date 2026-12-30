@@ -12,7 +12,7 @@ if (args[0] === '--one') { // child: one part of one shot, raw frames into ffmpe
   for (let f = +a; f < +b; f++) { await p.frame({ t: f / FPS - +from }); const v = p.view('final'); if (!ff.stdin.write(Buffer.from(v.data))) await new Promise((r) => ff.stdin.once('drain', r)); }
   ff.stdin.end(); await new Promise((r) => ff.on('close', r)); await p.stop(); process.exit(0);
 }
-const out = path.resolve(args[0]), want = args.slice(1).filter((a) => a[0] !== '-'), keep = args.includes('--keep'), FILM = [...(await import('./world/film.js')).FILM, ...(await import('./world/short.js')).SHORT, ...(await import('./world/short-b.js')).SHORTB]; fs.mkdirSync(out, { recursive: true });
+const out = path.resolve(args[0]), want = args.slice(1).filter((a) => a[0] !== '-'), keep = args.includes('--keep'), FILM = [...(await import('./world/film.js')).FILM, ...(await import('./world/short.js')).SHORT, ...(await import('./world/short-b.js')).SHORTB, ...(await import('./world/short-c.js')).SHORTC]; fs.mkdirSync(out, { recursive: true });
 const PART = 72, jobs = []; for (const s of FILM) { if (want.length ? !want.some((w) => s.id.startsWith(w)) : s.id[0] === 'v') continue; const a = Math.round(s.from * FPS), b = Math.round(s.to * FPS); for (let i = a, n = 0; i < b; i += PART, n++) { const f = path.join(out, `${s.id}.${n}.mkv`); if (!keep || !fs.existsSync(f)) jobs.push({ id: s.id, from: s.from, a: i, b: Math.min(b, i + PART), f }); } if (!keep) for (const f of fs.readdirSync(out)) if (f.startsWith(s.id + '.')) fs.unlinkSync(path.join(out, f)); }
 const total = jobs.reduce((s, j) => s + j.b - j.a, 0); let done = 0, bad = 0; const t0 = Date.now(), N = Math.max(1, Math.min(4, os.cpus().length));
 console.log(`${jobs.length} parts, ${total} frames, ${N} at once`);

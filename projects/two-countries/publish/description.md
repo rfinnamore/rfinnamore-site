@@ -48,6 +48,11 @@ Description: One country shares its food, one lets you keep what you earn. So wh
 Related video: set it to the full film in YouTube Studio, after the film is up.
 Thumbnail: `thumbnail-short-2.png`.
 
+# The third Short (the rumour)
+Title: She Saw 9 Spears. Then the Rumour Spread.
+Description: Nine spears became "hardly a spear". Then their leader asked for 60% of the valley. Does it end in war? Watch the full video. One run of a toy model with rules we chose, not proof about real economies. Voices are synthetic.
+Related video: set it to the full film.
+
 # Notes
 - Subtitles: upload `film/subs.srt` with the video and `film/short-subs.srt` with the Short.
 - Thumbnails: `thumbnail-C-who-starves.png` first, against `thumbnail-D-delete.png` in the A/B test. The earlier pair, `thumbnail-A-border.png` and `thumbnail-B-four-days.png`, is kept as spares.
