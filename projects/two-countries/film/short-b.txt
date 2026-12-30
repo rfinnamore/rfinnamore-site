@@ -1,0 +1,14 @@
+# THE SECOND SHORT: the scoreboard. Upright. Hook, turn, twist, then five seconds sending people to the film.
+
+## SHORTB
+HOLD: 0.1
+N: Same land. Same weather odds. After twenty-seven years, one country lost one person to hunger. The other lost thirty-five.
+N: Ostrel shares its food. In Calder, you keep what you earn.
+HOLD: 0.2
+N: So sharing wins? Not so fast.
+N: Calder got the seed drill forty-one years earlier. In an average year, its people ate better.
+N: And when Ostrel's harvest failed, one in three went hungry at once.
+N: A hundred years in, they meet. Ten years after that, I delete the border, right before the worst drought either has seen.
+HOLD: 0.3
+N: So who starves? Tap the link and watch the full video.
+HOLD: 1.6

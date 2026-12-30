@@ -1,7 +1,7 @@
 """Subtitles and phrase times. Finds the pauses inside each voiced line and pins the punctuation to them.
 usage: subs.py <folder of voiced lines> [short]  -> phrases.json, subs.srt, world/subs.js (or short-…)"""
 import json, re, sys, os, numpy as np, soundfile as sf
-H = os.path.dirname(os.path.abspath(__file__)); D = sys.argv[1]; SH = 'short-' if len(sys.argv) > 2 else ''; L = [l for l in json.load(open(f'{H}/{SH}timing.json')) if 'text' in l]
+H = os.path.dirname(os.path.abspath(__file__)); D = sys.argv[1]; SH = sys.argv[2] + '-' if len(sys.argv) > 2 else ''; L = [l for l in json.load(open(f'{H}/{SH}timing.json')) if 'text' in l]
 WORDS = {f'{int(k):03d}': v for k, v in json.load(open(D + '/words.json')).items()} if os.path.exists(D + '/words.json') else None
 if WORDS: from align import words as spoken
 def pauses(a, sr):

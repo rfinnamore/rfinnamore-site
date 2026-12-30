@@ -1,9 +1,9 @@
 """The film's sound: an 8-bit score, effects placed from the shot list, and the voice on top.
 usage: score.py <folder of voiced lines> <from> <to> <out.wav> [parts.wav] [--short]     film seconds, or the Short's"""
 import json, subprocess, sys, os, numpy as np, soundfile as sf
-SHORT = '--short' in sys.argv; sys.argv = [a for a in sys.argv if a != '--short']; H = os.path.dirname(os.path.abspath(__file__)); D, A, B, OUT = sys.argv[1], float(sys.argv[2]), float(sys.argv[3]), sys.argv[4]
+SECOND = '--shortb' in sys.argv; SHORT = SECOND or '--short' in sys.argv; sys.argv = [a for a in sys.argv if a not in ('--short', '--shortb')]; H = os.path.dirname(os.path.abspath(__file__)); D, A, B, OUT = sys.argv[1], float(sys.argv[2]), float(sys.argv[3]), sys.argv[4]
 SR = 48000; N = int((B - A) * SR); mus, fx, vox = (np.zeros(N + SR) for _ in range(3)); rng = np.random.default_rng(7)
-KEYS = json.load(open(H + '/keys.json')).get('short' if SHORT else 'film') or [[0, 0], [1, 1]] # the score is written on the first voice's clock
+KEYS = not SECOND and json.load(open(H + '/keys.json')).get('short' if SHORT else 'film') or [[0, 0], [1, 1]] # the score is written on the first voice's clock
 CLOCK = lambda t: float(np.interp(t, *zip(*KEYS))) if KEYS[-1][0] > 1 else t
 def put(bus, t, a, g=1.):
     i = int((t - A) * SR)
@@ -51,7 +51,13 @@ def part(t0, t1, bpm, chords, arp=0., bass=0., hats=0., pad=0., tune=None, tg=.0
     e = np.ones(L); k = int(fade[0] * SR); e[:k] = np.linspace(0, 1, k); j = int((t1 - t0) * SR); k = int(fade[1] * SR); e[max(0, j - k):j] = np.linspace(1, 0, min(j, k)); e[j:] = 0; put(mus, t0, m * e)
 
 MINOR = [('D5', 2), ('A4', 2), ('F4', 2), ('D4', 2), ('G4', 3), ('F4', 1), ('D4', 4)]
-if SHORT:
+if SECOND:
+    part(0, 14.5, 104, ['Dm', 'Bb', 'F', 'C'], arp=.075, bass=.19, hats=.028, fade=(.02, .1))
+    part(14.6, 18.2, 60, ['Dm'], pad=.1, bass=.15, fade=(.05, .2))
+    part(18.2, 24.5, 112, ['C', 'Am', 'F', 'G'], arp=.075, bass=.18, hats=.028, tune=CALDER, tg=.055, fade=(.05, .2))
+    part(24.55, 38.7, 60, ['Dm', 'Bb', 'Gm', 'A'], pad=.08, bass=.17, drums=.18, arp=.04, fade=(.3, .4))
+    part(38.75, 44.6, 72, ['F', 'C', 'Dm', 'Bb'], pad=.075, bass=.13, tune=OSTREL, tg=.055, duty=.5, fade=(.1, 1.2))
+elif SHORT:
     part(0, 5.25, 96, ['F', 'C'], arp=.08, bass=.19, hats=.025, tune=OSTREL, tg=.06, duty=.5, fade=(.02, .06))
     part(6.4, 26.2, 60, ['Dm', 'Bb', 'Gm', 'A'], pad=.08, bass=.16, drums=.16, arp=.04, fade=(.3, .5))
     part(47.3, 56.5, 50, ['Dm', 'Gm'], pad=.085, bass=.19, drums=.2, fade=(.3, .8))
@@ -140,7 +146,7 @@ else:
     part(1254.8, 1275.5, 60, ['F', 'Dm', 'Bb', 'C'], pad=.08, bass=.12, tune=OSTREL, tg=.05, duty=.5, fade=(.6, 2.2)) # ends on C, still asking
 
 # ---- effects, from what each shot holds
-FILM = json.loads(subprocess.run(['node', '--input-type=module', '-e', f"console.log(JSON.stringify((await import('{H}/world/{'short' if SHORT else 'film'}.js')).{'SHORT' if SHORT else 'FILM'}))"], capture_output=True, text=True, check=True).stdout)
+FILM = json.loads(subprocess.run(['node', '--input-type=module', '-e', f"console.log(JSON.stringify((await import('{H}/world/{'short-b' if SECOND else 'short' if SHORT else 'film'}.js')).{'SHORTB' if SECOND else 'SHORT' if SHORT else 'FILM'}))"], capture_output=True, text=True, check=True).stdout)
 def bed(t0, t1, make, g):
     n = int((t1 - t0 + .3) * SR); a = make(n); a = a / (np.abs(a).max() + 1e-9); k = int(.3 * SR); a[:k] *= np.linspace(0, 1, k); a[-k:] *= np.linspace(1, 0, k); put(fx, t0, a, g)
 slow = lambda n, f, lo: lo + (1 - lo) * np.interp(np.arange(n) / SR, np.arange(int(n / SR * f) + 3) / f, rng.random(int(n / SR * f) + 3))
@@ -181,6 +187,7 @@ for s in FILM:
         if k == 'line': [put(fx, t + x[0], pulse('D3' if len(x) > 4 else 'G5', .3, .25, .12), .10 if len(x) > 4 else .04) for x in r[1]]
         if k == 'menu': [put(fx, t + x[0], pulse('A3' if x[1] == 3 else 'E5', .12, .25, .08), .06) for x in r[5]]
         if k == 'who': put(fx, t + .02, blip('G5', 'D6'), .05); [put(fx, t + r[6] + j * .35 if len(r) > 6 else t + 1 + j * .35, pulse('D3' if '*' in x else 'A5', .12, .5, .06), .035 if '*' not in x else .09) for j, x in enumerate(r[3] if len(r) > 3 else [])]
+        if k == 'score': [put(fx, t + t0 + j / max(6, n / 1.2), pulse('D4', .04, .25, .03), .045) for t0, n in r for j in range(n)]
         if k == 'toll': [put(fx, t + t0 + j * d, pulse('D4', .04, .25, .03), .035) for t0, n, *q in (r[1], r[2]) for d in [min(1 / 6, (q or [1.6])[0] / n)] for j in range(n)]
         if k == 'pops': [put(fx, t + j * .06, pulse('C6', .02, .5, .02), .025) for j in range(40)]
         if k == 'part': put(fx, t + r[4], pulse('D3', .6, .25, .3), .12)
@@ -196,7 +203,7 @@ for s in FILM:
 
 # ---- voice, and the music stepping back under it
 duck = np.zeros(N + SR)
-for l in json.load(open(f'{H}/{"short-" if SHORT else ""}timing.json')):
+for l in json.load(open(f'{H}/{"shortb-" if SECOND else "short-" if SHORT else ""}timing.json')):
     if 'text' not in l or l['t'] + l['d'] < A or l['t'] > B: continue
     a, sr = sf.read(f"{D}/{l['i']:03d}.wav"); n = len(a) * SR // sr; X = np.fft.rfft(a); Y = np.zeros(n // 2 + 1, complex); Y[:len(X)] = X[:len(Y)]; a = np.fft.irfft(Y, n) * SR / sr
     a *= .11 / np.sqrt(np.mean(a[np.abs(a) > .01] ** 2)) # every line as loud as the next

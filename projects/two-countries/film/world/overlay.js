@@ -29,6 +29,7 @@ const KIND = {
     ui.rect(x + 4, y + 4, w - 8, 24, 0xc82820); draw(ui, title, x + 11, y + 8, { font: B2, color: PAPER }); draw(ui, 'X', x + w - 15, y + 8, { font: B2, color: PAPER, align: 'center' }); draw(ui, words, x + (w >> 1), y + 40, { font: B5, color: 0xd82818, outline: INK, align: 'center' });
     [['YES', 0xffd860], ['NO', 0xc8c0b0]].forEach(([s, c], i) => { const bw = (w - 48) >> 1, bx = x + 16 + i * (bw + 16), by = y + h - 50; ui.rect(bx - 2, by - 2, bw + 4, 40, INK); ui.rect(bx, by, bw, 36, c); ui.rect(bx, by, bw, 3, 0xffffff, .6); ui.rect(bx, by + 33, bw, 3, INK, .3); draw(ui, s, bx + (bw >> 1), by + 7, { font: B3, color: INK, align: 'center' }); }); },
   arrow(ui, x, y, n) { ['#', '##', '#.#', '#..#', '#...#', '#....#', '#.....#', '#......#', '#.......#', '#........#', '#.....#####', '#..#..#', '#.# #..#', '##  #..#', '#    #..#', '     #..#', '      ##'].forEach((r, j) => [...r].forEach((c, i) => c !== ' ' && ui.rect(x + i * n, y + j * n, n, n, c === '#' ? INK : 0xffffff))); },
+  arrowDown(ui, x, y) { for (const [c, g] of [[INK, 2], [0xffd860, 0]]) { ui.rect(x - 7 - g, y - g, 14 + 2 * g, 18 + 2 * g, c); for (let i = 0; i < 16; i++) ui.rect(x - 16 + i - g, y + 18 + i, 32 - 2 * i + 2 * g, 1 + g, c); } },
   /** a thumbnail's words: few and huge */
   shout(ui, s, x, y, n, color = PAPER) { draw(ui, s, x, y, { font: n === 5 ? B5 : n === 4 ? B4 : n === 2 ? B2 : B3, color, outline: INK, align: 'center' }); },
   split(ui, x) { ui.rect(x - 2, 0, 4, 270, INK); },
@@ -43,6 +44,10 @@ const LIVE = {
   /** two crowds of n fill up; hungry: how many of each go out, from when */
   crowd(ui, t, n, hungry = 0, when = 0, full = 0) { [['OSTREL', 'O', 24], ['CALDER', 'C', 252]].forEach(([s, c, x]) => { panel(ui, x, 40, 204, 150, C[c]); const k = full ? n : Math.min(n, Math.floor(t / 1.6 * n)); draw(ui, s, x + 10, 49, { font: B2, color: C[c] }); draw(ui, String(k), x + 194, 49, { font: B2, color: PAPER, align: 'right' });
     for (let i = 0; i < k; i++) { const out = hungry && t > when && (i * 37 + 11) % n < hungry * Math.min(1, (t - when) / 1); tiny(ui, x + 10 + (i % 15) * 12.4 | 0, 76 + Math.floor(i / 15) * 11, out ? 0xe05038 : C[c]); } }); },
+  /** upright: the two counts side by side, each [when, how many] */
+  score(ui, t, o, c) { [['OSTREL', 'O', 8, ...o], ['CALDER', 'C', 139, ...c]].forEach(([s, side, x, t0, n]) => { panel(ui, x, 100 + 34, 123, 150, C[side]); draw(ui, s, x + 61, 144, { font: B2, color: C[side], align: 'center' }); const k = t < t0 ? 0 : Math.min(n, Math.ceil((t - t0) * Math.max(6, n / 1.2))); draw(ui, t < t0 ? '?' : String(k), x + 61, 166, { font: B5, color: PAPER, outline: INK, align: 'center' }); for (let i = 0; i < k; i++) tiny(ui, x + 12 + (i % 9) * 11.5 | 0, 218 + Math.floor(i / 9) * 12, 0xf06848); }); },
+  /** an arrow bobbing down at where the app puts the link to the film */
+  tap(ui, t, x, y) { const d = Math.floor(t * 4) % 2 * 4; KIND.arrowDown(ui, x, y + d); },
   /** a hundred years, four of them bad */
   grid(ui, t) { panel(ui, 106, 34, 268, 154, C.N); for (let i = 0; i < 100; i++) { const bad = [17, 42, 68, 91].includes(i), on = i < t * 60, x = 140 + (i % 20) * 10, y = 48 + Math.floor(i / 20) * 19; if (on) ui.rect(x, y, 8, 15, bad && t > 2.4 ? 0xe05038 : 0x74b050); }
     draw(ui, t > 2.4 ? '4 BAD YEARS IN 100' : '100 YEARS', 240, 158, { font: B2, color: PAPER, align: 'center' }); },

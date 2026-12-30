@@ -42,6 +42,11 @@ Simulation: Mesa. Pixel art: drawn by code with pixelcore by xikhar (MIT). Voice
 Title: I deleted the border between a socialist and a capitalist country
 Description: Year 117. Four days of food left. Would you have stayed? One run of a toy model with rules we chose, not proof about real economies. Full video on the channel.
 
+# The second Short (the scoreboard)
+Title: Same Land. 1 Starved vs 35.
+Description: One country shares its food, one lets you keep what you earn. So who starves? One run of a toy model with rules we chose, not proof about real economies. Full video linked.
+Related video: set it to the full film in YouTube Studio, after the film is up.
+
 # Notes
 - Subtitles: upload `film/subs.srt` with the video and `film/short-subs.srt` with the Short.
 - Thumbnails: `thumbnail-C-who-starves.png` first, against `thumbnail-D-delete.png` in the A/B test. The earlier pair, `thumbnail-A-border.png` and `thumbnail-B-four-days.png`, is kept as spares.
