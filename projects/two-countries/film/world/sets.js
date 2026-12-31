@@ -1,0 +1,40 @@
+// The film's places, reused with other people, weather and light. cut() puts a shot together from them.
+import { row, mapShot } from './shots.js';
+export { row };
+/** Times over 100 anywhere in a shot are film seconds and become the shot's own. '+people' and the like add to a set's. pan: [x0, x1] */
+export const cut = (id, from, to, ...parts) => {
+  const o = {}; for (const p of parts) for (const [k, v] of Object.entries(p)) if (k[0] === '+') o[k.slice(1)] = [...(o[k.slice(1)] ?? []), ...v]; else o[k] = v;
+  const rel = (v, base) => (Array.isArray(v) ? (typeof v[0] === 'number' && v[0] > 100 ? [+(v[0] - base).toFixed(3), ...v.slice(1)] : v).map((q) => (Array.isArray(q) ? rel(q, base) : q)) : v);
+  if (o.ui) o.ui = o.ui.map((u) => { const abs = typeof u[0] === 'number' && u[0] > 100, a = abs ? u[0] : from + (typeof u[0] === 'number' ? u[0] : 0); return [...(abs ? [+(u[0] - from).toFixed(3), u[1] > 100 ? +(u[1] - from).toFixed(3) : u[1]] : typeof u[0] === 'number' ? [u[0], u[1]] : [u[0], u[1]]), ...u.slice(2).map((q) => rel(q, a))]; });
+  o.people = (o.people ?? []).map((p) => ({ ...p, ...(p.acts ? { acts: p.acts.map((a) => rel(a, from)) } : {}), ...(p.path ? { path: p.path.map((a) => rel(a, from)), x: p.path[0][1], y: p.path[0][2] } : {}) }));
+  if (o.pan) { const [a, b] = o.pan, d = to - from; o.world = [Math.max(480 + Math.max(a, b), o.world?.[0] ?? 0), 270]; o.cam = [[0, a, 0], [d, b, 0]]; }
+  if (o.border) o.border = o.border.map((v) => (v > 100 ? v - from : v));
+  return { id, from, to, ...o };
+};
+/** n people walking one behind another, all shot long */
+export const walk = (side, n, x0, y0, x1, y1, d, gap, o = {}) => Array.from({ length: n }, (_, i) => { const s = Math.sign(x1 - x0); return { side, k: i * 3 + (o.k0 ?? 0), ...o, path: [[0, x0 - i * gap * s, y0 + (i % 2) * (o.zig ?? 0)], [d, x1 - i * gap * s, y1 + (i % 2) * (o.zig ?? 0)]] }; });
+export const graves = (n, x, y, dx, dy, per, k = 1.5) => Array.from({ length: n }, (_, i) => ['grave', x + (i % per) * dx - Math.floor(i / per) * 14, y + Math.floor(i / per) * dy, { k }]);
+/** the same place in the drought */
+export const dried = (s, mood = 'drought') => ({ ...s, mood, dry: 1, dust: 34, sway: 0, birds: 0, zones: (s.zones ?? []).filter((z) => z.kind !== 'green').map((z) => ({ ...z, dry: 1 })), trees: (s.trees ?? []).map(([x, y, o]) => [x, y, { ...o, dead: 1 }]) });
+const EAST = [[500, 96, { h: 20 }], [516, 150, { h: 22 }], [538, 118, { h: 18 }], [506, 214, { h: 28 }], [544, 190, { h: 24 }], [570, 110, { h: 22 }], [590, 160, { h: 24 }], [612, 128, { h: 20 }]];
+export const MAP = (mood, ui, o = {}) => { const m = mapShot(ui, { mood }); return { ...m, trees: [...m.trees, ...EAST], ...o }; };
+/** Ostrel's town, and Calder's: 620 wide */
+export const OST = { mood: 'day', top: 92, size: 40, seed: 5, sway: 1, birds: 4, zones: [{ kind: 'path', px: [[0, 226], [170, 196], [380, 178], [620, 206], [620, 236], [380, 214], [90, 256], [0, 262]] }, { kind: 'wheat', at: [420, 214, 200, 40], dir: 'a', crop: 'wheat' }], things: [['ohome', 30, 118], ['ohome', 122, 132], ['store', 296, 100, { k: 1.05 }], ['ohome', 464, 112], ['ohome', 40, 176], ['flag', 244, 170], ['ohome', 560, 130]], trees: [[20, 112], [226, 112, { h: 40 }], [446, 116, { h: 50 }], [606, 128, { h: 56 }]] };
+export const CAL = { mood: 'day', top: 92, size: 40, seed: 8, sway: 1, birds: 3, birdx: 200, zones: [{ kind: 'path', px: [[0, 218], [200, 204], [620, 218], [620, 246], [210, 232], [0, 246]] }, { kind: 'wheat', at: [20, 152, 80, 40], dir: 'a', crop: 'wheat' }, { kind: 'green', at: [336, 168, 90, 34], dir: 'a', crop: 'green', h: 5 }], things: [['chome', 30, 106, { w: 62, d: 34, h: 32, rh: 22 }], ['barn', 116, 116, { w: 44, d: 30, full: 1 }], ['fence', 18, 146, { n: 9 }], ['chome', 226, 116, { w: 38, wall: 'stone' }], ['shed', 290, 134], ['chome', 360, 108, { w: 46, h: 20 }], ['fence', 330, 162, { n: 8 }], ['barn', 430, 132, { w: 26, d: 20 }], ['chome', 510, 112, { w: 54, h: 28 }], ['fence', 490, 158, { n: 8 }]], trees: [[206, 114, { h: 44 }], [340, 110, { h: 38 }], [490, 118, { h: 46 }]], smoke: [[73, 58], [388, 78], [540, 66]] };
+/** both kinds of home on one street, after the merger */
+export const MIX = { mood: 'day', top: 92, size: 44, seed: 9, birds: 4, zones: [{ kind: 'path', px: [[0, 214], [300, 206], [620, 200], [620, 232], [300, 240], [0, 248]] }], things: [['ohome', 24, 114, { k: 1.1 }], ['chome', 112, 112, { w: 48, k: 1.1 }], ['store', 206, 100, { k: .9 }], ['chome', 316, 106, { w: 40, wall: 'stone', k: 1.1 }], ['ohome', 392, 114, { k: 1.1 }], ['barn', 484, 116, { w: 44, full: 1, k: 1.1 }], ['chome', 560, 110, { w: 44 }]], trees: [[96, 112, { h: 42 }], [300, 112, { h: 46 }], [470, 116, { h: 44 }]] };
+/** the valley with a river down the middle, fields on both banks */
+export const VAL = { mood: 'day', top: 92, size: 44, seed: 11, birds: 3, birdx: 120, river: { pts: [[92, 236], [150, 250], [270, 236]], w: [6, 30], bank: 6 }, zones: [{ kind: 'soil', at: [20, 132, 160, 80], dir: 'b' }, { kind: 'soil', at: [316, 108, 150, 80], dir: 'b' }], trees: [[14, 116, { h: 44 }], [464, 112, { h: 46 }]] };
+export const WILD = { mood: 'dawn', top: 100, size: 60, seed: 11, zones: [{ kind: 'fallow', px: [[0, 146], [620, 146], [620, 300], [0, 300]] }], river: { pts: [[100, 262], [160, 226], [270, 250]], w: [8, 46], bank: 8 }, trees: [[60, 128, { h: 50 }], [420, 128, { h: 56 }], [456, 150, { h: 64 }], [20, 160, { h: 70 }]] };
+/** indoors: a home with a hearth, a long hall, the storehouse, and a face close up on either side */
+export const HOME = (wall = 'plaster') => ({ mood: 'room', wall, wallY: 126, size: 84, things: [['hearth', 28, 130, { k: 1.15 }], ['table', 196, 188, { k: 1.45 }]], flames: [[48, 127, 18, 16]], lamps: [[50, 146, 230, 0xffc080, 1.5, 12, .12], [300, 96, 170, 0xffc070, .8, 50]] });
+export const HALL = (o = {}) => ({ mood: 'room', wallY: 112, size: 112, posts: [0, 236, 473], windows: [[80, 1], [360, 1]], light: { i: .5, amb: 0x5c5458, sun: 0xffe4c0 }, lamps: [[240, 110, 260, 0xffd8a0, 1.1, 60]], ...o });
+export const NIGHT = (x, y, o = {}) => ({ mood: 'room', wallY: 112, size: 132, light: { amb: 0x34303c, sun: 0x7c90c8, i: .3 }, posts: [0, 236, 473], flames: [[x, y, 5, 12]], lamps: [[x, y + 24, 220, 0xffb870, 1.3, 26, .22]], ...o });
+export const STORE = (level, sacks = 0) => ({ mood: 'room', wall: 'board', wallY: 128, size: 72, light: { i: .5, amb: 0x5c5860, sun: 0xd8d0c8 }, posts: [0, 120, 240, 360, 473, 590], things: [['bin', 30, 150, { k: 2, level }], ['bin', 194, 150, { k: 2, level }], ['bin', 358, 150, { k: 2, level }], ['bin', 516, 150, { k: 2, level }], ...(sacks ? [['sacks', 230, 216, { n: sacks, k: 1.3 }]] : [])], lamps: [[240, 110, 220, 0xe0d8d0, .8, 60]] });
+/** one face, close. at: 'L' looks right, 'R' looks left; light: candle, day, night */
+export const FACE = (who, at = 'L', light = 'candle', acts = [], o = {}) => { const L = at === 'L', x = L ? 168 : 306; return { mood: 'room', wallY: 60, size: 290, posts: L ? [40, 380] : [90, 430], tag: L ? undefined : 'right',
+  ...(light === 'candle' ? { light: { amb: 0x2c2c40, sun: 0x7c90c8, i: .3 }, flames: [[L ? 330 : 140, 206, 5, 12]], lamps: [[L ? 330 : 140, 230, 260, 0xffb870, 1.5, 26, .22]], things: [['table', L ? 250 : 40, 214, { k: 2.6 }]] } : light === 'night' ? { light: { amb: 0x2c3450, sun: 0x90a8e0, i: .45 }, windows: [[L ? 330 : 90]], lamps: [[L ? 350 : 110, 40, 220, 0x88a4e8, 1.1, 40], [L ? 60 : 420, 200, 160, 0xffa860, .8, 20, .25]] } : { light: { amb: 0x645c5c, sun: 0xffe4c0, i: .55 }, windows: [[L ? 330 : 90, 1]], lamps: [[L ? 350 : 110, 90, 280, 0xffd8a0, 1.2, 50]] }),
+  people: [{ who, x, y: 366, face: L ? 35 : 145, acts }], ...o }; };
+/** one face, close, under the sky */
+export const OUT = (who, at, base, acts = [], o = {}) => ({ ...base, tag: at === 'R' ? 'right' : undefined, people: [{ who, x: at === 'L' ? 150 : 330, y: 330, size: 250, face: at === 'L' ? 38 : 142, acts }], ...o });
+export const talk = (...spans) => spans.flatMap(([a, b]) => [[a, { talk: 1 }], [b, { talk: 0 }]]);

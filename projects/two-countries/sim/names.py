@@ -1,0 +1,9 @@
+GIVEN = {
+ "O": {"f": "Asta Brenna Cilla Dagny Edda Frida Greta Hedda Inka Jorun Katla Liv Maren Nanna Oda Pella Runa Signe Tove Ulla Vigdis Ylva Aud Birla Dorte Elna Gunna Hilde Ragna Siv Thora Minna".split(),
+       "m": "Anders Bram Corin Dag Eskil Falk Gorm Hale Ivar Joren Kell Lars Magnus Nils Orm Per Rolf Sten Tarn Ulf Viggo Arne Bo Einar Finn Halvar Jens Leif Odd Sigurd Torsten Yngve".split()},
+ "C": {"f": "Adela Blanche Clara Delia Elsie Flora Grace Harriet Ida Jessamy Kitty Lena Mabel Nora Opal Pearl Rosa Sylvie Tess Una Vera Winnie Alma Bess Cora Dinah Effie Hester Lottie Maud Prue Zelda".split(),
+       "m": "Abel Basil Cyrus Dunstan Edwin Felix Gideon Hugh Isaac Jasper Kit Lucan Miles Noel Oscar Piers Quentin Rufus Silas Tobias Victor Walter Alden Bennet Conrad Elias Giles Jonas Marcus Nathan Rowan Wilf".split()}}
+SUR = {"O": "Aldvik Bergan Dahlrun Ekholt Fossby Granlund Havnes Isdal Kvern Lindmo Myrdal Norrby Oxhus Rydland Skarvik Tangen Ulven Vesterby Ostmark Brekke Hauge Solberg Torvund Eide Furulund Nesheim Kolstad Rosvold Sandvik Haugland Moen Birkeland Storli Tveit Aasen Lien".split(),
+       "C": "Ashdown Barrow Cartwell Dunmore Eastley Fairburn Garrick Holloway Ingram Jessop Kestrel Lockhart Marlow Northcott Oakes Pemberton Quill Redfern Stroud Thackery Underhill Vance Whitlock Yardley Brindle Colby Drummond Fenwick Harker Langley Merrick Prescott Rook Tilford Wexley Hobbs".split()}
+INVENTIONS = ["a heavier plough", "beans planted between the grain", "a water-lifting wheel", "iron sickles", "resting a third of the fields", "a seed drill",
+ "clay-lined grain pits", "a harness that does not choke the ox", "a windmill", "marling the sour fields", "hardened steel edges", "a threshing floor with rollers", "river-fed ditches", "grafted fruit trees", "a crop almanac", "a two-man seed press"]

@@ -1,0 +1,19 @@
+# THE SHORT: year 117, upright. New narration round the film's own lines (82, 83, 85, 86, 87)
+
+## SHORT
+HOLD: 0.15
+N: I made a socialist country and a capitalist country. Then I deleted the border.
+N: Now they're one country, four years into a drought, and people from both sides have starved.
+N: Asta's from the side that shares. She's just lost her daughter. Cora's from the side that keeps what it earns. She's buried sixteen people, and every year, she's allowed to walk out.
+HOLD: 0.3
+ASTA: I buried my Pella and my sister. The stores are empty. We share still, all of us, and eat sparingly.
+HOLD: 0.9
+CORA: We stay.
+HOLD: 0.7
+N: And this is what she doesn't say out loud.
+CORA (thought): The stores are bare and Calder went hungrier than Ostrel. Alone we'd starve faster… I want my own hearth back, but not this year.
+HOLD: 0.6
+N: And then the harvest fails again. There are 731 people left, and they've got about four days of food.
+HOLD: 0.9
+N: So if you were Cora, would you have stayed?
+HOLD: 2.6

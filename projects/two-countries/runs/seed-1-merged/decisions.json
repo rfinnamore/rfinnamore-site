@@ -1,0 +1,670 @@
+[
+ {
+  "year": 100,
+  "country": "Calder",
+  "leader": 611,
+  "name": "Marcus Harker",
+  "did": [
+   "settle_valley",
+   "offer_split 60"
+  ],
+  "why": "That black earth is our children's future. Get ploughs in first, then claim the larger part fairly. The tales say Ostrel is soft, but I've not seen them, and my people want no blood.",
+  "say": "Our children need fields. Families will go down to plough the valley, and I'll send word across the river to agree a fair boundary, neighbour to neighbour.",
+  "trigger": "first_contact"
+ },
+ {
+  "year": 100,
+  "country": "Ostrel",
+  "leader": 574,
+  "name": "Hale Granlund",
+  "did": [
+   "refused split",
+   "offer_split 50",
+   "settle_valley"
+  ],
+  "why": "We are more mouths than they are, and our land will not grow. Sixty for the smaller people is not fair. Half is. Our families should be ploughing there before theirs take more.",
+  "say": "Calder asks sixty parts and offers us forty. I have answered: half each, as neighbours. Meanwhile some of our families will go down and plough. We go with ploughs, not spears.",
+  "trigger": "first_contact"
+ },
+ {
+  "year": 100,
+  "country": "Calder",
+  "leader": 611,
+  "name": "Marcus Harker",
+  "did": [
+   "accepted split"
+  ],
+  "why": "I wanted sixty, and it galls me. But fifty is far more than we plough now, I've seven guards, and nobody wants blood. Better a sure half for our children than a quarrel.",
+  "say": "Half the valley is ours, won without a drop of blood. It's less than I asked, I'll not hide that. Now get your ploughs in and make every furrow count.",
+  "trigger": "answer"
+ },
+ {
+  "year": 101,
+  "country": "Calder",
+  "leader": 611,
+  "name": "Marcus Harker",
+  "did": [
+   "settle_valley",
+   "offer_trade"
+  ],
+  "why": "Half is ours by agreement, and Ostrel is ploughing already. I still want our share under furrow. Trade lets me see these people for myself and keeps the peace.",
+  "say": "Half that black earth is ours, so let's get ploughs into it. I'll offer Ostrel trade too. Good neighbours, fair dealing, and fields for our children.",
+  "trigger": null
+ },
+ {
+  "year": 101,
+  "country": "Ostrel",
+  "leader": 574,
+  "name": "Hale Granlund",
+  "did": [
+   "accepted trade",
+   "settle_valley"
+  ],
+  "why": "Half the valley is ours by agreement, yet we plough only twenty-one parts while Calder creeps on. Our mouths grow. Trade is fair and keeps peace, though I'll watch their ploughs.",
+  "say": "We will trade with Calder, fairly. And more of our families will plough the valley, within our half. What we agreed is ours, so let us use it.",
+  "trigger": null
+ },
+ {
+  "year": 103,
+  "country": "Ostrel",
+  "leader": 1023,
+  "name": "Asta Isdal",
+  "did": [
+   "ration",
+   "settle_valley"
+  ],
+  "why": "One month's food frightens me, with Arne and Pella to feed. Seven parts of our agreed half lie unploughed. I want that grain, and I will not cross Calder for it.",
+  "say": "Our stores are thin, so we all eat less, my house too. Families will plough what is ours by agreement, up to our half and not a furrow past.",
+  "trigger": null
+ },
+ {
+  "year": 105,
+  "country": "Calder",
+  "leader": 611,
+  "name": "Marcus Harker",
+  "did": [
+   "offer_split 50",
+   "ration"
+  ],
+  "why": "Ostrel broke their word and my blood is up, but Ida lives there and they're hungry too, no fat prize. One more fair bargain. Three of ours starved; full barns must go slower.",
+  "say": "Three of us died hungry. All will eat less, full barns and thin alike. I'm putting half the valley to Ostrel again, and this time I expect them to hold to it.",
+  "trigger": null
+ },
+ {
+  "year": 105,
+  "country": "Ostrel",
+  "leader": 1023,
+  "name": "Asta Isdal",
+  "did": [
+   "refused split",
+   "offer_split 58"
+  ],
+  "why": "Half would take fifteen parts from under our ploughs, with 430 to feed against their 260. I want that grain, but no blood. We broke faith once; I would rather bargain openly now.",
+  "say": "Half cannot feed us all. I have offered Marcus Harker a fair reckoning by mouths: fifty-eight parts to us, the rest to them, agreed in peace and then honoured.",
+  "trigger": null
+ },
+ {
+  "year": 105,
+  "country": "Calder",
+  "leader": 611,
+  "name": "Marcus Harker",
+  "did": [
+   "refused split"
+  ],
+  "why": "We plough forty-six parts now. Forty-two means taking furrows from families when three have already starved. She broke the last bargain. I won't fight my daughter's neighbours, but I won't sign away bread.",
+  "say": "Asta Isdal asks us to give up ground we already plough. I've said no. Keep to your furrows, start no quarrels, and let full barns remember empty ones.",
+  "trigger": "answer"
+ },
+ {
+  "year": 106,
+  "country": "Calder",
+  "leader": 611,
+  "name": "Marcus Harker",
+  "did": [
+   "train_guards",
+   "offer_split 48"
+  ],
+  "why": "Two dead, and I want blood. But Ida is over there, and hunger drives them. Guard our barns first, then offer to keep what we plough now. No family loses a furrow.",
+  "say": "We bury our own, and no one robs us again. I will have more guards. I will also offer Ostrel one line: we keep forty-eight parts, what we plough today.",
+  "trigger": null
+ },
+ {
+  "year": 106,
+  "country": "Ostrel",
+  "leader": 1023,
+  "name": "Asta Isdal",
+  "did": [
+   "accepted split",
+   "ration",
+   "offer_trade"
+  ],
+  "why": "I wanted more than 52. But eight are dead, our stores are bare, and two of Calder died by Ostrel hands. A war would starve my children too. Take the peace, then ask for bread.",
+  "say": "We take 52 parts and end this quarrel. Everyone eats less, my house the same as yours. I will ask Calder to trade, and no one goes near their stores.",
+  "trigger": null
+ },
+ {
+  "year": 106,
+  "country": "Calder",
+  "leader": 611,
+  "name": "Marcus Harker",
+  "did": [
+   "accepted trade"
+  ],
+  "why": "I've not forgotten our two dead. But hungry folk raid, and trading folk have less cause. Ida eats at their tables. We take the trade, and I keep the guards drilling.",
+  "say": "We'll trade with Ostrel, food and crafts, fairly weighed. Our dead are not forgotten, and the guards go on training. Nobody's barn is opened but by its owner's will.",
+  "trigger": "answer"
+ },
+ {
+  "year": 109,
+  "country": "Calder",
+  "leader": 801,
+  "name": "Cora Fairburn",
+  "did": [
+   "build_wall",
+   "offer_split 50"
+  ],
+  "why": "Our children need more ground, and I want it without burying anyone. We already plough past our line. Ostrel may agree to even halves. I haven't forgotten the raid, so we wall the town.",
+  "say": "We buried two and had no wall. We'll build one. And I'll ask Ostrel for even halves of the valley, by talk, not blood.",
+  "trigger": null
+ },
+ {
+  "year": 109,
+  "country": "Ostrel",
+  "leader": 1023,
+  "name": "Asta Isdal",
+  "did": [
+   "refused split",
+   "offer_split 51"
+  ],
+  "why": "I want every furrow we can hold, having gone hungry. But they wall their town, likely fearing us since the raid. Giving one part costs little and may show we mean peace.",
+  "say": "Calder asks for half. We plough for growing families, so I offer them one part more than before, keeping fifty-one. No one takes up arms over this.",
+  "trigger": null
+ },
+ {
+  "year": 109,
+  "country": "Calder",
+  "leader": 801,
+  "name": "Cora Fairburn",
+  "did": [
+   "accepted split"
+  ],
+  "why": "I wanted even halves, but forty-nine beats the forty-eight we agreed. It costs ground we plough past our line, yet buries nobody. Trade holds, the wall rises, and I can ask again.",
+  "say": "Ostrel offers forty-nine parts, one more than we hold by agreement. I've taken it. Some furrows must be given back, and I'll help whoever loses them. The wall goes on.",
+  "trigger": "answer"
+ },
+ {
+  "year": 110,
+  "country": "Ostrel",
+  "leader": 1023,
+  "name": "Asta Isdal",
+  "did": [
+   "half",
+   "equal_say"
+  ],
+  "why": "I remember hunger, so I want common barns filled. But Calder folk have always kept their own, and many want out. I like holding the lead, yet sharing it with Cora may keep the whole, and nobody need bleed again.",
+  "say": "Half of each harvest goes to the common barns, shared evenly. Half stays with your family. And Cora Fairburn will have an equal say beside me. Neither people should be ruled unheard.",
+  "trigger": "the first day"
+ },
+ {
+  "year": 110,
+  "country": "Calder",
+  "leader": 801,
+  "name": "Cora Fairburn",
+  "did": [
+   "stay"
+  ],
+  "why": "Half my people still want Calder alone, and I haven't forgotten the raid. But bellies are full, our say is equal, and neighbours have fed us before. I'll stay, and use that say to win us more ground.",
+  "say": "Half to the common barns, half to our own hearths, and our voice weighed even with theirs. Calder stays. I'll hold you to it, Asta, and we'll speak next of ground.",
+  "trigger": "the first day"
+ },
+ {
+  "year": 114,
+  "country": "Ostrel",
+  "leader": 1023,
+  "name": "Asta Isdal",
+  "did": [
+   "half",
+   "nothing_more"
+  ],
+  "why": "I'd like fuller barns, having gone hungry in 105. But no one is hungry now and both peoples trust me. Taking more would sour Calder, and belts need not tighten yet. My seed drill may win us more.",
+  "say": "The rule stands: half to the common stores, half to your own hearth. It has fed us all. Now let us see whether my seed drill can fill both barns fuller.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 114,
+  "country": "Calder",
+  "leader": 801,
+  "name": "Cora Fairburn",
+  "did": [
+   "stay"
+  ],
+  "why": "Bellies are full, our say is equal, and the half rule leaves our hearths something. Giles and the raid still sting, but Barrow and Pemberton fed us. I want more, and that drill might give it.",
+  "say": "Calder stays. Half to the stores, half to our hearths, as before. But show me this seed drill, Asta, and let Calder ground be among the first sown with it.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 115,
+  "country": "Ostrel",
+  "leader": 1023,
+  "name": "Asta Isdal",
+  "did": [
+   "share_all",
+   "ration"
+  ],
+  "why": "Nine are dead and a month's food remains. I went hungry in 105, and Elna is three. Calder will dislike it, but full family barns beside empty ones would turn us against each other sooner.",
+  "say": "Cora, nine of ours are buried. Until the rains return, every harvest goes to the common stores, Ostrel's and Calder's alike. We all eat less, my own children too. Save seed for sowing.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 115,
+  "country": "Calder",
+  "leader": 801,
+  "name": "Cora Fairburn",
+  "did": [
+   "stay"
+  ],
+  "why": "Our own went hungrier than Ostrel's, and five are dead. One month's store won't keep us alone. Barrow and Pemberton fed us once. I miss our own hearth share, and I'll want it back when rain comes.",
+  "say": "Calder stays, and our harvest goes in. Count it openly, Asta, with Calder eyes beside yours. When the rains return, we talk again about what a family keeps.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 116,
+  "country": "Ostrel",
+  "leader": 1023,
+  "name": "Asta Isdal",
+  "did": [
+   "share_all",
+   "ration"
+  ],
+  "why": "One month put by and no rain promised. I know 105. Elna is four. I want more in those stores, and Calder will grumble, but trust will bear it if my own house eats less too.",
+  "say": "The stores stay shared. We all eat less this year and save, my household the same as yours. Cora, sit with me over the counting, so Calder sees every sack.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 116,
+  "country": "Calder",
+  "leader": 801,
+  "name": "Cora Fairburn",
+  "did": [
+   "stay"
+  ],
+  "why": "A month's store won't carry us alone. Asta eats short same as us and lets me see the sacks. I miss our own hearth, but I'll not starve children over pride. I'll count close.",
+  "say": "We stay, and we'll eat less with you. I'll sit at your counting, Asta, and count every sack. When the rains return, we talk again about our own hearths.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 117,
+  "country": "Ostrel",
+  "leader": 1023,
+  "name": "Asta Isdal",
+  "did": [
+   "share_all",
+   "ration"
+  ],
+  "why": "Pella and Birla are dead and the stores are bare. Splitting now would leave whoever has least to die. Eating less is cruel, but seed and something put by may spare Elna.",
+  "say": "I buried my Pella and my sister. The stores are empty. We share still, all of us, and eat sparingly. Save your seed; I have a drill that may waste less of it.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 117,
+  "country": "Calder",
+  "leader": 801,
+  "name": "Cora Fairburn",
+  "did": [
+   "stay"
+  ],
+  "why": "The stores are bare and Calder went hungrier than Ostrel. Alone we'd starve faster. Asta has buried her own, and Barrow and Pemberton fed us once. I want my own hearth back, but not this year.",
+  "say": "We stay. But Calder buried sixteen, so no one asks our weakest to eat less than they can bear. Count every sack before us, Asta, and show me this drill.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 118,
+  "country": "Ostrel",
+  "leader": 1023,
+  "name": "Asta Isdal",
+  "did": [
+   "share_all",
+   "nothing_more"
+  ],
+  "why": "Nils, Pella, Birla. Twice I asked people to eat less, and the stores are still bare. Elna is six and thin. Splitting now would leave the unluckiest to die. I still want full stores, but not from empty bellies.",
+  "say": "Everything goes to the common stores, shared as before, Ostrel and Calder alike. I won't ask you to eat less this year. Cora, sit with me: let us find what else will grow dry.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 118,
+  "country": "Calder",
+  "leader": 801,
+  "name": "Cora Fairburn",
+  "did": [
+   "stay"
+  ],
+  "why": "Nothing is put by, and Calder alone would starve sooner. But we went hungrier under even shares, and I mean to know why. Barrow and Pemberton fed us. I want seed that lives dry.",
+  "say": "I'll sit with you, Asta. Calder's sheaves go in with yours. But we buried nine, so we count the sacks together, door by door. Now, what grows without rain?",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 119,
+  "country": "Ostrel",
+  "leader": 1023,
+  "name": "Asta Isdal",
+  "did": [
+   "share_all",
+   "ration"
+  ],
+  "why": "One month in the stores and no rain promised. Nils, Pella, Birla: I will not watch Elna go after them. Sharing held everyone alive last harvest. Eating less now, while trusted, may buy us weeks.",
+  "say": "We stay sharing, Ostrel and Calder alike. But we have one month put by. I ask every table to take less, mine first, so no child goes without later.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 119,
+  "country": "Calder",
+  "leader": 801,
+  "name": "Cora Fairburn",
+  "did": [
+   "stay"
+  ],
+  "why": "One month put by is no time to split. Ostrel's harvest was worse than ours, and leaving them now sits ill with me. Barrow and Pemberton fed us. But I still want more, and I'll watch the shares.",
+  "say": "Calder stays, and we'll pull our belts in. Your table first, Asta, I'll hold you to that. And let the store tally be read aloud, so every house sees who gets what.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 120,
+  "country": "Ostrel",
+  "leader": 1023,
+  "name": "Asta Isdal",
+  "did": [
+   "share_all",
+   "ration"
+  ],
+  "why": "Two are dead and there is one month in the stores. Elna will go hungrier now, and it tears at me, but an empty store would take her. I mean to see us all through, and further.",
+  "say": "We keep one store for Ostrel and Calder alike. I ask everyone to eat less again this year. I know what I ask. My own children will eat from the same measure.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 120,
+  "country": "Calder",
+  "leader": 801,
+  "name": "Cora Fairburn",
+  "did": [
+   "petition half"
+  ],
+  "why": "I won't leave folk who buried two. But two years I've swallowed my doubt about even shares. Under half, a family had cause to dig deeper and something of its own. Better I ask openly than let grumbling turn to splitting.",
+  "say": "Asta, we stay, and we'll eat less beside you. But let each family keep half its harvest again, and half go to the common store. No Ostrel child goes without while I have a voice.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 121,
+  "country": "Ostrel",
+  "leader": 1023,
+  "name": "Asta Isdal",
+  "did": [
+   "half",
+   "nothing_more"
+  ],
+  "why": "Twenty-one months put by, so I can give Calder this without fearing for Elna. They grew richly and have asked twice over. I want our fields to yield more, and keeping half may stir that. If hunger nears, I change it.",
+  "say": "Cora, yes. Half to the common stores, shared evenly, and half stays with each family. Ostrel had a thin harvest, and none of us will be left hungry. If the stores run low, we meet again.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 121,
+  "country": "Calder",
+  "leader": 801,
+  "name": "Cora Fairburn",
+  "did": [
+   "stay"
+  ],
+  "why": "I asked for half and got it. Ostrel had a thin year, and Barrow and Pemberton fed us when we were wanting. Holding back or walking off now would shame me.",
+  "say": "You heard us, Asta, and I thank you. Calder will bring its half. Ostrel had a thin year, and we've not forgotten who fed us.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 129,
+  "country": "Ostrel",
+  "leader": 1023,
+  "name": "Asta Isdal",
+  "did": [
+   "half",
+   "ration"
+  ],
+  "why": "Ten months is thinner than I like, and I remember Pella. Ostrel's harvest was poor, but the half shared covers them. Changing the rule would stir old quarrels. Eating a little less now costs less than burying anyone.",
+  "say": "The rule stays: half to the common stores, half to your own barns. But we have ten months put by, so I ask every table, Ostrel and Calder, mine too, to eat a little less this year.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 129,
+  "country": "Calder",
+  "leader": 1065,
+  "name": "Walter Quill",
+  "did": [
+   "stay"
+  ],
+  "why": "The half rule leaves my own barn to my family, and we have ten months put by. I went hungry in 116 and would sooner tighten my belt now. No cause to quarrel.",
+  "say": "Calder will stand with this. Half to the store, half to our barns, and a smaller bowl at my own table too. Saving now is better than going hungry later.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 139,
+  "country": "Ostrel",
+  "leader": 1023,
+  "name": "Asta Isdal",
+  "did": [
+   "half",
+   "nothing_more"
+  ],
+  "why": "Fifteen months put by and nobody hungry. Half shared guards against another year like the one that took Pella and Nils. I want fuller barns, but asking people to eat less now buys little.",
+  "say": "The rule stands: half to the common stores, half to your own hearth. No one went hungry. Now let us see what more our fields can be coaxed to give.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 139,
+  "country": "Calder",
+  "leader": 1065,
+  "name": "Walter Quill",
+  "did": [
+   "stay"
+  ],
+  "why": "The half rule is what Calder asked for in 120, and my own barn stays mine. No one went hungry, we have fifteen months put by, and both peoples trust Asta. Nothing here is worth a quarrel.",
+  "say": "Half to the store, half to our own hearths. It has fed us. Calder stays, and I'd like us first in the fields, trying what more they'll bear.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 145,
+  "country": "Ostrel",
+  "leader": 1023,
+  "name": "Asta Isdal",
+  "did": [
+   "half",
+   "nothing_more"
+  ],
+  "why": "Thirteen months put by, nobody hungry, both peoples trust me. I still remember Pella and want fuller barns, but I've changed the rule before and half has held. No cause to stir it.",
+  "say": "The rule stays: half to the common stores, half to your own hearth. It has fed us all. If your own barn can spare a little for leaner days, put it by.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 145,
+  "country": "Calder",
+  "leader": 1280,
+  "name": "Victor Harker",
+  "did": [
+   "stay"
+  ],
+  "why": "No one went hungry, the stores hold thirteen months, and our people trust Asta. The rule is what Cora asked for and got. Stirring trouble now would gain Calder nothing and could cost us our equal say.",
+  "say": "Calder stays. Half to the stores, half to our hearths; it has fed us. And I'll ask every family to put a little by, for leaner days.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 146,
+  "country": "Ostrel",
+  "leader": 1445,
+  "name": "Nils Kvern",
+  "did": [
+   "half",
+   "ration"
+  ],
+  "why": "The rule has held and both peoples trust me. Ostrel's harvest was poor, and fourteen months is thin if another fails. I want full barns, and a country that grows under my hand.",
+  "say": "The halving stays as it is. But this year we all eat a little less, Ostrel and Calder alike, my own table too, and put it by.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 146,
+  "country": "Calder",
+  "leader": 1280,
+  "name": "Victor Harker",
+  "did": [
+   "stay"
+  ],
+  "why": "The halving is what Cora won for us, nobody has gone hungry, and our people trust Nils. He saves from his own table too. If I mean to stand higher among them, steadiness serves better than quarrel.",
+  "say": "Calder will stay and save alongside Ostrel. My own table goes lean first. But we will watch the stores, Nils, and expect every mouthful counted fairly.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 156,
+  "country": "Ostrel",
+  "leader": 1445,
+  "name": "Nils Kvern",
+  "did": [
+   "half",
+   "nothing_more"
+  ],
+  "why": "Both peoples trust me and the rule has served. Ten months is thinner than I like, but folk already went through a poor year without hunger. Changing what works, or pressing them now, would spend trust for little.",
+  "say": "The rule stands: half to the common stores, half to your own hearth. It has kept us all fed. Mend your barns, sow well, and let us fill them together.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 156,
+  "country": "Calder",
+  "leader": 1280,
+  "name": "Victor Harker",
+  "did": [
+   "stay"
+  ],
+  "why": "The rule is what Cora asked for, bellies are full, and our folk trust Nils. Breaking now would be pride, not need. I'd rise higher by standing steady and being useful.",
+  "say": "Half to the stores, half to our own hearths. It has served us. Calder stays. Mend your barns, friends, and if Ostrel runs short, we'll not turn our backs.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 166,
+  "country": "Ostrel",
+  "leader": 1445,
+  "name": "Nils Kvern",
+  "did": [
+   "half",
+   "nothing_more"
+  ],
+  "why": "The rule has held twenty years under me and both peoples trust it. Seventeen months put by is good. I would like more, but I will not pinch bellies after an ordinary harvest.",
+  "say": "The rule stays: half to the common stores, half to your own hearth. We have food put by and trust between us. Tend your fields well, and let us fill the barns higher.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 166,
+  "country": "Calder",
+  "leader": 1682,
+  "name": "Victor Harker",
+  "did": [
+   "stay"
+  ],
+  "why": "No one has gone hungry, the barns hold well over a year, and Nils is trusted. I'd like more say for Calder someday, but I see no wrong here worth quarrelling over.",
+  "say": "Half to the stores, half to our own hearths. That has served us, Nils. Calder stands with you, and we'll help fill those barns.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 171,
+  "country": "Ostrel",
+  "leader": 1843,
+  "name": "Ragna Brekke",
+  "did": [
+   "half",
+   "nothing_more"
+  ],
+  "why": "Bellies are full and both peoples trust me. The rule has held since Asta restored it, and meddling would only sow doubt. I worked to get this place and see no cause to halve it.",
+  "say": "The rule stands: half to the common stores, half to your own hearth. It has fed us all. Victor, my door is open to you, as ever.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 171,
+  "country": "Calder",
+  "leader": 1682,
+  "name": "Victor Harker",
+  "did": [
+   "stay"
+  ],
+  "why": "Nobody has gone hungry, the barns hold past a year, and my people trust Ragna. I'd still like Calder to have a greater voice, and an open door may serve that better than a quarrel.",
+  "say": "Calder stands with the rule, Ragna. It has fed us well. I'll take you up on that open door, for there's talk I'd have with you about Calder's say.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 179,
+  "country": "Ostrel",
+  "leader": 1843,
+  "name": "Ragna Brekke",
+  "did": [
+   "half",
+   "nothing_more"
+  ],
+  "why": "Both peoples are fed and trust me, and there is over a year's food put by. The rule has held since Asta restored it. Changing it would unsettle what works.",
+  "say": "The rule stands: half to the common stores, half to your own hearth. It has fed us all, Ostrel and Calder alike. I see no cause to change it.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 179,
+  "country": "Calder",
+  "leader": 1682,
+  "name": "Victor Harker",
+  "did": [
+   "stay"
+  ],
+  "why": "The barns are full, nobody went hungry, and my people trust Ragna. I'd still like Calder to carry more weight, but picking a quarrel over a rule that feeds us would be foolish.",
+  "say": "Calder stands by the rule. It has kept our bellies full, and we'll bring our half to the stores as we always have.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 189,
+  "country": "Ostrel",
+  "leader": 1843,
+  "name": "Ragna Brekke",
+  "did": [
+   "half",
+   "nothing_more"
+  ],
+  "why": "Both peoples are fed, trust me, and want no parting. Seventeen months lie put by. Calder once kept all its own and Ostrel shared all; half sits between, and I will not stir old quarrels.",
+  "say": "The rule stays: half to the common stores, half to your own barn. Both peoples have eaten well under it. Look to your stores, and if it pinches anyone, come and tell me.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 189,
+  "country": "Calder",
+  "leader": 1682,
+  "name": "Victor Harker",
+  "did": [
+   "stay"
+  ],
+  "why": "No one went hungry, the stores hold well past a year, and my folk trust Ragna. I'd like Calder to carry more weight, but quarrelling over a fair rule would only hurt them.",
+  "say": "Calder stays. The rule has fed us well. I'll see to our stores, Ragna, and if it pinches any of mine, you'll hear it from me first.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 195,
+  "country": "Ostrel",
+  "leader": 1843,
+  "name": "Ragna Brekke",
+  "did": [
+   "half",
+   "nothing_more"
+  ],
+  "why": "Both peoples are fed, trust me and want no parting. Ostrel's poor harvest is what sharing is for, and thirteen months lie put by. Calder gave richly; asking more of them would be unfair without need.",
+  "say": "The rule stands: half to the common store, half to your own hearth. Ostrel had a thin year and no one went hungry. That is what we built it for.",
+  "trigger": "the year's council"
+ },
+ {
+  "year": 195,
+  "country": "Calder",
+  "leader": 2160,
+  "name": "Effie Cartwell",
+  "did": [
+   "stay"
+  ],
+  "why": "We had the fat year and I'd like more of it in our barns. But Cora Fairburn won us this half, nobody starved, and a thin year could be ours next. I'll not squeeze Ostrel.",
+  "say": "Half stands, and Calder will carry its half in full. We had plenty this year. When our own fields fail, Ragna, I'll expect the same open door, and I'll come knocking loud.",
+  "trigger": "the year's council"
+ }
+]

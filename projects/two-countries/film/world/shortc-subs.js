@@ -1,0 +1,15 @@
+// written by ../subs.py: [from, to, words, who] in film seconds; * marks a thought
+export const SUBS = [[0.1, 2.29, "She saw nine spears.", "N"],
+[2.61, 4.08, "Remember that number.", "N"],
+[4.08, 5.85, "Delia has just met the first", "N"],
+[5.85, 8.09, "stranger her country has ever seen.", "N"],
+[8.42, 10.28, "She goes home and tells someone.", "N"],
+[10.62, 11.92, "They tell someone else.", "N"],
+[11.92, 13.32, "And someone else.", "N"],
+[13.32, 15.55, "By the time her leader hears it,", "N"],
+[15.55, 17.63, "the neighbours are fat, content,", "N"],
+[17.63, 19.79, "and have hardly a spear among them.", "N"],
+[20.31, 22.1, "So he asks them for sixty", "N"],
+[22.1, 23.54, "percent of the valley.", "N"],
+[23.84, 24.86, "And they say...", "N"],
+[25.89, 28.38, "Tap the link to see if it ends in war.", "N"]];

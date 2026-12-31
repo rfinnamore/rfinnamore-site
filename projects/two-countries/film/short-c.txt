@@ -1,0 +1,13 @@
+# THE THIRD SHORT: the rumour. Upright. A number, watched changing, cut off before the answer.
+
+## SHORTC
+HOLD: 0.1
+N: She saw nine spears. Remember that number.
+N: Delia has just met the first stranger her country has ever seen. She goes home and tells someone.
+N: They tell someone else. And someone else.
+N: By the time her leader hears it, the neighbours are fat, content, and have hardly a spear among them.
+HOLD: 0.2
+N: So he asks them for sixty percent of the valley. And they say...
+HOLD: 0.8
+N: Tap the link to see if it ends in war.
+HOLD: 1.8
