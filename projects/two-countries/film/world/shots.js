@@ -74,4 +74,8 @@ export const SHOTS = {
   vt1: { mood: 'day', top: 150, turn: 24, slant: .62, seed: 5, k: .62, hill: 1.2, river: { pts: [[150, 138], [270, 124], [480, 146]], w: [4, 26], bank: 5 },
     things: [['store', 36, 206, { k: .8 }], ['ohome', 2, 252], ['ohome', 34, 290], ['chome', 176, 178, { w: 62, d: 34, h: 32, rh: 22 }], ['barn', 222, 204, { w: 44, full: 1 }], ['chome', 214, 254, { w: 50 }]], trees: [[10, 232, { h: 30 }], [258, 236, { h: 34 }]], people: [],
     ui: [['wash', 0, 0, 135, 480, 0x00808c, .34], ['wash', 135, 0, 135, 480, 0xd83810, .42], ['face', { cx: 135, cy: 258, W: 270, H: 480 }], ['label', 'IN THE FIRST 27 YEARS', 135, 10, 'N'], ['shout', 'STARVED', 135, 34, 5], ['shout', '1', 58, 86, 5, 0xffd860], ['shout', '35', 212, 86, 5, 0xffd860], ['shout', 'VS', 135, 98, 2], ['label', 'SOCIALIST', 65, 130, 'O', 'big'], ['label', 'CAPITALIST', 204, 130, 'C', 'big'], ['shout', 'WHO WINS?', 135, 392, 3, 0xffd860]] },
+  // the rumour Short's cover: what was seen over what was heard
+  vt2: { mood: 'room', wallY: 250, tall: 270, beam: 130, posts: [0, 263], light: { amb: 0x34303c, sun: 0x7c90c8, i: .35 }, lamps: [[60, 300, 260, 0xffb870, 1.5, 30]], things: [],
+    people: [{ who: 'delia', x: 72, y: 500, size: 300, face: 30 }, { who: 'marcus', x: 198, y: 500, size: 300, face: 150 }],
+    ui: [['wash', 0, 0, 270, 160, 0x14121c, .55], ['shout', 'SHE SAW 9', 135, 14, 4], ['spears', 9, 135, 58, 26, 90], ['shout', 'HE HEARD', 135, 370, 4], ['shout', 'ALMOST NONE', 135, 410, 3, 0xffd860], ['shout', 'WAR?', 135, 160, 5, 0xff6048]] },
 };

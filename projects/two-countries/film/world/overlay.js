@@ -30,6 +30,8 @@ const KIND = {
     [['YES', 0xffd860], ['NO', 0xc8c0b0]].forEach(([s, c], i) => { const bw = (w - 48) >> 1, bx = x + 16 + i * (bw + 16), by = y + h - 50; ui.rect(bx - 2, by - 2, bw + 4, 40, INK); ui.rect(bx, by, bw, 36, c); ui.rect(bx, by, bw, 3, 0xffffff, .6); ui.rect(bx, by + 33, bw, 3, INK, .3); draw(ui, s, bx + (bw >> 1), by + 7, { font: B3, color: INK, align: 'center' }); }); },
   arrow(ui, x, y, n) { ['#', '##', '#.#', '#..#', '#...#', '#....#', '#.....#', '#......#', '#.......#', '#........#', '#.....#####', '#..#..#', '#.# #..#', '##  #..#', '#    #..#', '     #..#', '      ##'].forEach((r, j) => [...r].forEach((c, i) => c !== ' ' && ui.rect(x + i * n, y + j * n, n, n, c === '#' ? INK : 0xffffff))); },
   arrowDown(ui, x, y) { for (const [c, g] of [[INK, 2], [0xffd860, 0]]) { ui.rect(x - 7 - g, y - g, 14 + 2 * g, 18 + 2 * g, c); for (let i = 0; i < 16; i++) ui.rect(x - 16 + i - g, y + 18 + i, 32 - 2 * i + 2 * g, 1 + g, c); } },
+  /** n spears standing in a row, x the middle, y the tip */
+  spears(ui, n, x, y, gap, h) { for (let i = 0; i < n; i++) { const X = Math.round(x + (i - (n - 1) / 2) * gap); ui.rect(X - 3, y + 14, 7, h - 12, INK); ui.rect(X - 1, y + 14, 3, h - 14, 0xc89050); for (let j = 0; j < 18; j++) { const w = j < 12 ? 1 + (j >> 1) : 6 - (j - 12); ui.rect(X - w - 2, y + j, 2 * w + 5, 1, INK); ui.rect(X - w, y + j, 2 * w + 1, 1, j < 6 ? 0xffffff : 0xc4ccd8); } } },
   /** a thumbnail's words: few and huge */
   shout(ui, s, x, y, n, color = PAPER) { draw(ui, s, x, y, { font: n === 5 ? B5 : n === 4 ? B4 : n === 2 ? B2 : B3, color, outline: INK, align: 'center' }); },
   split(ui, x) { ui.rect(x - 2, 0, 4, 270, INK); },

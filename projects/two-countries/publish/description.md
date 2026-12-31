@@ -52,6 +52,7 @@ Thumbnail: `thumbnail-short-2.png`.
 Title: She Saw 9 Spears. Then the Rumour Spread.
 Description: Nine spears became "hardly a spear". Then their leader asked for 60% of the valley. Does it end in war? Watch the full video. One run of a toy model with rules we chose, not proof about real economies. Voices are synthetic.
 Related video: set it to the full film.
+Thumbnail: `thumbnail-short-3.png`.
 
 # Notes
 - Subtitles: upload `film/subs.srt` with the video and `film/short-subs.srt` with the Short.
